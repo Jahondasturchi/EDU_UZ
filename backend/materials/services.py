@@ -15,6 +15,8 @@ def save_material(lesson: Lesson, data: dict, source: str, model_name: str = "")
         lesson=lesson,
         defaults={
             "slides": cleaned["slides"], "handout": cleaned["handout"],
+            "worksheet": cleaned["worksheet"],
+            "terms": cleaned["terms"],
             "cards": cleaned["cards"], "source": source, "model_name": model_name,
         },
     )

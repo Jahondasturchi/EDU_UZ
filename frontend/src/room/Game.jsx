@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react'
 import { Shuffle } from 'lucide-react'
 import { Tex } from '../components.jsx'
 import { useLang } from '../i18n.jsx'
+import Puzzles from './Puzzles.jsx'
 import { Sheet, SheetBar, Toggle } from './Sheet.jsx'
 
 function shuffled(items, seed) {
@@ -16,7 +17,7 @@ function shuffled(items, seed) {
   return out
 }
 
-export default function Game({ cards, title, heading }) {
+function Cards({ cards, title, heading }) {
   const { t } = useLang()
   const [seed, setSeed] = useState(1)
   const [answers, setAnswers] = useState(false)
@@ -52,6 +53,34 @@ export default function Game({ cards, title, heading }) {
           ))}
         </ul>
       </Sheet>
+    </>
+  )
+}
+
+/** Offline games of a lesson: cut-out matching cards and a sheet of logic puzzles. */
+export default function Game(props) {
+  const { t } = useLang()
+  const [view, setView] = useState('cards')
+  return (
+    <>
+      <div className="seg no-print" role="tablist">
+        {[
+          ['cards', t.cardsTab],
+          ['puzzles', t.puzzlesTab],
+        ].map(([key, label]) => (
+          <button
+            key={key}
+            type="button"
+            role="tab"
+            aria-selected={view === key}
+            className={view === key ? 'active' : ''}
+            onClick={() => setView(key)}
+          >
+            {label}
+          </button>
+        ))}
+      </div>
+      {view === 'cards' ? <Cards {...props} /> : <Puzzles {...props} />}
     </>
   )
 }

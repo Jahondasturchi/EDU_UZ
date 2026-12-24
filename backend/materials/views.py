@@ -31,8 +31,15 @@ def material_detail(request, pk: int):
             "ready": material is not None,
             "source": material.source if material else None,
             "slides": material.slides if material else [],
-            "handout": material.handout if material else [],
+            # Materials saved before worksheets existed have only the flat task list.
+            "worksheet": (
+                material.worksheet
+                or [{"kind": "calc", "title": "", "intro": "", "items": material.handout}]
+            )
+            if material
+            else [],
             "cards": material.cards if material else [],
+            "terms": material.terms if material else [],
             "question_count": {s: _pool(lesson, s).count() for s in ("lesson", "upto")},
         }
     )

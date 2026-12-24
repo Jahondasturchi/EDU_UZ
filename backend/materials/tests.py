@@ -46,6 +46,26 @@ class SchemaTests(TestCase):
         with self.assertRaises(MaterialError):
             clean_material(doc)
 
+    def test_old_flat_handout_becomes_one_block(self):
+        doc = copy.deepcopy(DOC)
+        doc.pop("worksheet")
+        blocks = clean_material(doc)["worksheet"]
+        self.assertEqual(len(blocks), 1)
+        self.assertEqual(blocks[0]["items"], clean_material(doc)["handout"])
+
+    def test_visuals_are_checked_and_bad_ones_dropped(self):
+        doc = copy.deepcopy(DOC)
+        doc["slides"][0]["visual"] = {"type": "plot", "curves": [{"fn": "2*SIN(x)+x^2"}], "x": [-2, 2]}
+        doc["slides"][1]["visual"] = {"type": "plot", "curves": [{"fn": "alert(1);x"}]}
+        doc["slides"][2]["visual"] = {"type": "scene", "name": "no-such-scene"}
+        slides = clean_material(doc)["slides"]
+        self.assertEqual(slides[0]["visual"]["curves"][0]["fn"], "2*sin(x)+x^2")
+        self.assertEqual(slides[0]["visual"]["xlabel"], "x")
+        self.assertIsNone(slides[1]["visual"])  # ";" is outside the formula alphabet
+        self.assertIsNone(slides[2]["visual"])
+        kinds = {s["visual"]["type"] for s in clean_material(DOC)["slides"] if s["visual"]}
+        self.assertEqual(kinds, {"scene", "numberline", "plot", "surface", "chart"})
+
     def test_rejects_bad_documents(self):
         self.broken(lambda d: d["questions"][0].update(answer=4))
         self.broken(lambda d: d["questions"][0].update(answer=True))
@@ -54,7 +74,9 @@ class SchemaTests(TestCase):
         self.broken(lambda d: d.update(slides=d["slides"][:1]))
         self.broken(lambda d: d["slides"][0].update(title=""))
         self.broken(lambda d: d["cards"][0].update(a=5))
-        self.broken(lambda d: d.pop("handout"))
+        self.broken(lambda d: (d.pop("handout"), d.pop("worksheet")))
+        self.broken(lambda d: d["worksheet"][0].update(items=[]))
+        self.broken(lambda d: d["worksheet"][2]["items"][0].pop("truth"))
         with self.assertRaises(MaterialError):
             clean_material([])
 

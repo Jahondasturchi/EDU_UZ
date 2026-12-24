@@ -12,7 +12,7 @@ import urllib.request
 from catalog.models import Language, Lesson
 
 from .models import Source, TextbookText
-from .schema import RESPONSE_SCHEMA
+from .schema import SCENES, RESPONSE_SCHEMA
 from .services import save_material
 
 EXCERPT_CHARS = 7000
@@ -65,16 +65,36 @@ def build_prompt(lesson: Lesson, excerpt: str = "") -> str:
     if previous:
         parts.append("Previous lessons, for continuity: " + "; ".join(reversed(previous)) + ".")
     parts += [
-        "Produce one JSON object with four parts:",
-        "1. slides: 7-10 slides for a 45-minute lesson. Start with a 'title' slide, then "
+        "Produce one JSON object with these parts:",
+        "1. slides: 8-11 slides for a 45-minute lesson. Start with a 'title' slide, then "
         "'content', 'formula' and 'example' slides, one or two 'question' slides that make "
         "the class think, and end with a 'summary' slide. Each slide has a short title and "
-        "2-5 short points a class can read from the back row. Put the main formula of a "
-        "'formula' slide in the formula field.",
-        "2. handout: 5-6 tasks for a printed worksheet, from easy to hard, each with a "
-        "worked answer.",
+        "2-4 short points a class can read from the back row. Put the main formula of a "
+        "'formula' slide in the formula field. Solve at least two examples step by step on "
+        "'example' slides, taken from the textbook excerpt when one is given.",
+        "At least three slides must carry a 'visual' that shows the idea. Choose the type that "
+        "fits the topic: "
+        "{type:'plot', curves:[{fn:'x^2-4', label:'...'}], x:[-4,4], xlabel, ylabel} for a 2D "
+        "graph; {type:'surface', fn:'sin(x)*cos(y)', range:[-3,3]} for a 3D surface; "
+        "{type:'numberline', range:[-5,5], marks:[{at:2,label:'a'}], intervals:[[-1,3]]} for a "
+        "1D picture; {type:'chart', labels:[...], values:[...], unit} for a bar chart of data, "
+        "dates or quantities; {type:'scene', name} for a ready animation, where name is one of "
+        + ", ".join(SCENES)
+        + ". In fn use only x (and y for a surface), numbers, + - * / ^, parentheses and "
+        "sin cos tan sqrt abs exp ln log, with pi and e. Give every visual a short caption. "
+        "Use a scene only when it truly matches the topic.",
+        "2. worksheet: 5-7 blocks for a colourful printed worksheet that helps pupils "
+        "understand the topic, from easy to hard. Each block has a kind, a short title, an "
+        "optional one-line intro and 3-5 items with a task and a short answer. Kinds: 'calc' "
+        "(compute or answer directly), 'find' (find the missing value or word), 'draw' (draw, "
+        "sketch, build a table or diagram), 'truefalse' (statements; set truth to true or "
+        "false), 'life' (real-life problems), 'logic' (thinking questions), 'create' (one or "
+        "two open creative tasks), 'match' (match two columns: task is the left item, answer "
+        "the right one). Always include a 'truefalse' block and a 'life' block.",
         "3. cards: 8-10 question-and-answer pairs for a matching game; answers of at most "
         "ten words.",
+        "Also give 'terms': 8-10 key terms of the lesson, each a single word of 4-12 letters "
+        "without spaces, digits or hyphens. They go into a word search puzzle.",
         "4. questions: 10 multiple-choice questions with exactly 4 different options, the "
         "0-based index of the correct one in 'answer', and a one-sentence explanation.",
         "Write mathematics in LaTeX between single dollar signs, for example $F = ma$. "

@@ -89,3 +89,9 @@ Dars sahifasining “Test” va “O‘yin” bo‘limlarida o‘qituvchi xona o
 - **Bellashuv**: har bir savolga alohida vaqt, tez va to‘g‘ri javobga ko‘proq ball.
 
 Yakunda o‘qituvchi ekranida o‘rinlar va har bir savol bo‘yicha sinf natijasi, o‘quvchida esa o‘z xatolari va to‘g‘ri javoblar ko‘rinadi. Holat har 2 soniyada so‘rov bilan yangilanadi, shuning uchun alohida WebSocket serveri kerak emas. Xona ochish va qo‘shilish so‘rovlari cheklangan (throttle); bir nechta server jarayoni ishlatilsa, Django `CACHES` sozlamasini umumiy keshga (masalan Redis) ulang.
+
+## Boyitilgan slayd va tarqatmalar
+
+- Slaydning `visual` maydoni jonli rasm beradi: `plot` (2D grafik), `surface` (aylanuvchi 3D sirt), `numberline` (1D son o‘qi), `chart` (ustunli diagramma) yoki `scene` (tayyor animatsiya: vectors, circular, projectile, pendulum, wave, orbit va boshqalar). Formulalar brauzerda maxsus parser bilan o‘qiladi, kod sifatida bajarilmaydi.
+- Tarqatma `worksheet` bloklaridan tuziladi: calc, find, draw, truefalse, life, logic, create, match. Har bir blok o‘z rangi bilan chop etiladi.
+- “O‘yin” bo‘limidagi “Boshqotirmalar” varag‘i darsning `terms` kalit so‘zlaridan so‘z qidiruv, harflarni joylash, shaklli sudoku va ketma-ketlik tuzadi; har bosishda yangi variant.

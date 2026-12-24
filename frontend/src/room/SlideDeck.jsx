@@ -3,27 +3,31 @@ import { ChevronLeft, ChevronRight, Maximize, Minimize } from 'lucide-react'
 import { Tex } from '../components.jsx'
 import { useLang } from '../i18n.jsx'
 import { useFullscreen } from './useFullscreen.js'
+import Visual from '../visual/Visual.jsx'
 
 function Slide({ slide, index, total }) {
   return (
-    <div className={`slide slide-${slide.kind}`}>
-      <h2>
-        <Tex>{slide.title}</Tex>
-      </h2>
-      {slide.formula && (
-        <div className="slide-formula">
-          <Tex>{slide.formula}</Tex>
-        </div>
-      )}
-      {slide.points.length > 0 && (
-        <ul>
-          {slide.points.map((point, i) => (
-            <li key={i}>
-              <Tex>{point}</Tex>
-            </li>
-          ))}
-        </ul>
-      )}
+    <div className={`slide slide-${slide.kind}${slide.visual ? ' has-visual' : ''}`}>
+      <div className="slide-text">
+        <h2>
+          <Tex>{slide.title}</Tex>
+        </h2>
+        {slide.formula && (
+          <div className="slide-formula">
+            <Tex>{slide.formula}</Tex>
+          </div>
+        )}
+        {slide.points.length > 0 && (
+          <ul>
+            {slide.points.map((point, i) => (
+              <li key={i} style={{ '--i': i }}>
+                <Tex>{point}</Tex>
+              </li>
+            ))}
+          </ul>
+        )}
+      </div>
+      {slide.visual && <Visual key={index} visual={slide.visual} />}
       <span className="slide-count">
         {index + 1} / {total}
       </span>
@@ -60,7 +64,7 @@ export default function SlideDeck({ slides }) {
       {/* Slides are shown, not handed out: no download, no text selection, no context menu. */}
       <div className="deck" ref={ref} onContextMenu={(e) => e.preventDefault()}>
         <div className="stage" onClick={() => go(1)}>
-          <Slide slide={slide} index={index} total={slides.length} />
+          <Slide key={index} slide={slide} index={index} total={slides.length} />
         </div>
         <div className="deck-bar" onClick={(e) => e.stopPropagation()}>
           <button type="button" onClick={() => go(-1)} disabled={index === 0} aria-label={t.previous}>

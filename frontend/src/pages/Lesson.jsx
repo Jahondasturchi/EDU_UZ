@@ -3,7 +3,7 @@ import {
   ArrowLeft, ArrowRight, ClipboardCheck, FileText, Gamepad2, PencilLine, Presentation,
 } from 'lucide-react'
 import { api } from '../api.js'
-import { Crumbs, Loader, Status } from '../components.jsx'
+import { Crumbs, Loader, Status, SubjectIcon } from '../components.jsx'
 import { useLang } from '../i18n.jsx'
 import { hueFor } from '../icons.js'
 import LiveHost from '../live/LiveHost.jsx'
@@ -80,10 +80,10 @@ function Room({ lesson }) {
                 {sample}
                 {tab === 'slides' && <SlideDeck slides={material.slides} />}
                 {tab === 'handout' && (
-                  <Handout tasks={material.handout} title={lesson.title} heading={heading} />
+                  <Handout blocks={material.worksheet} title={lesson.title} heading={heading} />
                 )}
                 {tab === 'game' && (
-                  <Game cards={material.cards} title={lesson.title} heading={heading} />
+                  <Game cards={material.cards} terms={material.terms} title={lesson.title} heading={heading} />
                 )}
               </>
             )
@@ -113,6 +113,8 @@ export default function Lesson() {
               ]}
             />
             <header className="lesson-head no-print">
+              <SubjectIcon slug={plan.subject.slug} size={30} />
+              <div>
               <p className="muted">
                 {t.lessonNo(lesson.number)}
                 {lesson.section && ` · ${lesson.section}`}
@@ -120,6 +122,7 @@ export default function Lesson() {
                 {lesson.is_assessment && <span className="badge warn">{t.assessment}</span>}
               </p>
               <h1>{lesson.title}</h1>
+              </div>
             </header>
 
             {/* Keyed so that tool state (current slide, drawn test) resets per lesson. */}

@@ -45,7 +45,12 @@
       "$\\vec{R} = 0$ bo‘lsa, jism tinch turadi yoki to‘g‘ri chiziqli tekis harakat qiladi"
      ],
      "formula": "$\\vec{R} = \\vec{F}_1 + \\vec{F}_2 + \\dots + \\vec{F}_n$",
-     "note": ""
+     "note": "",
+     "visual": {
+      "type": "scene",
+      "name": "vectors",
+      "caption": "Burchak o‘zgarsa, teng ta’sir etuvchi R ham o‘zgaradi"
+     }
     },
     {
      "kind": "content",
@@ -56,7 +61,35 @@
       "Teng va qarama-qarshi kuchlar: $R = 0$, kuchlar muvozanatlashadi"
      ],
      "formula": "",
-     "note": ""
+     "note": "",
+     "visual": {
+      "type": "numberline",
+      "range": [
+       0,
+       22
+      ],
+      "marks": [
+       {
+        "at": 12,
+        "label": "F₁ = 12 N"
+       },
+       {
+        "at": 20,
+        "label": "R = 20 N"
+       }
+      ],
+      "intervals": [
+       [
+        0,
+        12
+       ],
+       [
+        12,
+        20
+       ]
+      ],
+      "caption": "Bir yo‘nalishdagi kuchlar qo‘shiladi: 12 N + 8 N = 20 N"
+     }
     },
     {
      "kind": "formula",
@@ -67,7 +100,47 @@
       "$\\alpha = 90^\\circ$ bo‘lsa: $R = \\sqrt{F_1^2 + F_2^2}$"
      ],
      "formula": "$R = \\sqrt{F_1^2 + F_2^2 + 2F_1F_2\\cos\\alpha}$",
-     "note": ""
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "sqrt(36+64+96*cos(x))",
+        "label": "R(α), F₁ = 6 N, F₂ = 8 N"
+       }
+      ],
+      "x": [
+       0,
+       3.1416
+      ],
+      "y": [
+       0,
+       16
+      ],
+      "xlabel": "α, rad",
+      "ylabel": "R, N",
+      "caption": "Burchak 0 dan π gacha ortsa, R 14 N dan 2 N gacha kamayadi"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Perpendikulyar kuchlar manzarasi",
+     "points": [
+      "Sirtning har bir nuqtasi — $F_1$ va $F_2$ juftligi uchun $R$ qiymati",
+      "$R = \\sqrt{F_1^2 + F_2^2}$: kuchlar ortsa, sirt yuqoriga ko‘tariladi",
+      "$F_1 = 6$ N, $F_2 = 8$ N nuqtada $R = 10$ N"
+     ],
+     "formula": "",
+     "note": "3D grafik sekin aylanadi; o‘quvchilardan eng past va eng baland nuqtani so‘rang.",
+     "visual": {
+      "type": "surface",
+      "fn": "sqrt(x^2+y^2)",
+      "range": [
+       0,
+       10
+      ],
+      "caption": "R ning F₁ va F₂ ga bog‘liqligi (3D)"
+     }
     },
     {
      "kind": "example",
@@ -78,7 +151,22 @@
       "Javob: $R = 5\\ \\text{N}$"
      ],
      "formula": "",
-     "note": ""
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "F₁",
+       "F₂",
+       "R"
+      ],
+      "values": [
+       3,
+       4,
+       5
+      ],
+      "unit": "N",
+      "caption": "3 N va 4 N perpendikulyar kuchlar 5 N beradi, 7 N emas"
+     }
     },
     {
      "kind": "summary",
@@ -260,6 +348,130 @@
      "answer": 2,
      "explanation": "$\\sqrt{100 + 100 + 2\\cdot100\\cdot0{,}5} = \\sqrt{300} \\approx 17{,}3$ N."
     }
+   ],
+   "worksheet": [
+    {
+     "kind": "calc",
+     "title": "Hisoblang",
+     "intro": "Teng ta’sir etuvchi kuchni toping.",
+     "items": [
+      {
+       "task": "Jismga bir yo‘nalishda 12 N va 8 N kuchlar ta’sir qilmoqda. Teng ta’sir etuvchi kuchni toping.",
+       "answer": "$R = 12 + 8 = 20\\ \\text{N}$"
+      },
+      {
+       "task": "Jismga qarama-qarshi yo‘nalgan 15 N va 9 N kuchlar ta’sir qilmoqda. Teng ta’sir etuvchining moduli va yo‘nalishini aniqlang.",
+       "answer": "$R = 15 - 9 = 6\\ \\text{N}$, 15 N li kuch yo‘nalishida."
+      },
+      {
+       "task": "O‘zaro perpendikulyar 6 N va 8 N kuchlarning teng ta’sir etuvchisini toping.",
+       "answer": "$R = \\sqrt{6^2 + 8^2} = 10\\ \\text{N}$"
+      }
+     ]
+    },
+    {
+     "kind": "find",
+     "title": "Yetishmayotgan kuchni toping",
+     "intro": "Kuchlar bir to‘g‘ri chiziq bo‘ylab yo‘nalgan.",
+     "items": [
+      {
+       "task": "$F_1 = 7$ N, bir yo‘nalishda, $R = 19$ N. $F_2 = ?$",
+       "answer": "12 N"
+      },
+      {
+       "task": "$F_1 = 25$ N, qarama-qarshi, $R = 10$ N. $F_2 = ?$",
+       "answer": "15 N"
+      },
+      {
+       "task": "Perpendikulyar: $F_1 = 5$ N, $R = 13$ N. $F_2 = ?$",
+       "answer": "12 N"
+      }
+     ]
+    },
+    {
+     "kind": "truefalse",
+     "title": "To‘g‘ri yoki noto‘g‘ri?",
+     "intro": "Fikrlarni tekshiring va belgilang.",
+     "items": [
+      {
+       "task": "Kuch — vektor kattalik, uning yo‘nalishi bor.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Qarama-qarshi yo‘nalgan kuchlarning modullari qo‘shiladi.",
+       "answer": "",
+       "truth": false
+      },
+      {
+       "task": "Teng ta’sir etuvchi nolga teng bo‘lsa, jism albatta tinch turadi.",
+       "answer": "",
+       "truth": false
+      },
+      {
+       "task": "Kuchning o‘lchov birligi — nyuton.",
+       "answer": "",
+       "truth": true
+      }
+     ]
+    },
+    {
+     "kind": "life",
+     "title": "Hayotiy masalalar",
+     "intro": "",
+     "items": [
+      {
+       "task": "Ikki bola chanani bir tomonga 40 N va 55 N kuch bilan tortmoqda. Chanaga qanday kuch ta’sir qiladi?",
+       "answer": "95 N"
+      },
+      {
+       "task": "Arqon tortishda chap jamoa 900 N, o‘ng jamoa 870 N kuch bilan tortmoqda. Arqon qayoqqa va qanday kuch bilan siljiydi?",
+       "answer": "Chapga, 30 N"
+      },
+      {
+       "task": "Massasi 2 kg bo‘lgan jismga o‘zaro perpendikulyar 3 N va 4 N kuchlar ta’sir qiladi. Jismning tezlanishini toping.",
+       "answer": "$R = 5\\ \\text{N}$, $a = R/m = 2{,}5\\ \\text{m/s}^2$"
+      }
+     ]
+    },
+    {
+     "kind": "logic",
+     "title": "Mantiqiy savollar",
+     "intro": "",
+     "items": [
+      {
+       "task": "Har biri 10 N bo‘lgan ikki kuch orasidagi burchak $120^\\circ$. Teng ta’sir etuvchini toping.",
+       "answer": "$R = \\sqrt{100 + 100 + 2\\cdot100\\cdot\\cos120^\\circ} = \\sqrt{100} = 10\\ \\text{N}$"
+      },
+      {
+       "task": "3 N va 4 N kuchlarning teng ta’sir etuvchisi 8 N bo‘la oladimi? Nega?",
+       "answer": "Yo‘q: eng kattasi 3 + 4 = 7 N"
+      }
+     ]
+    },
+    {
+     "kind": "draw",
+     "title": "Chizing",
+     "intro": "Katakli daftarda 1 katak = 1 N deb oling.",
+     "items": [
+      {
+       "task": "O‘zaro perpendikulyar 3 N va 4 N kuchlarni chizing va parallelogramm qoidasi bilan $R$ ni yasang.",
+       "answer": "R = 5 katak"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    "kuch",
+    "vektor",
+    "nyuton",
+    "dinamometr",
+    "modul",
+    "burchak",
+    "yo‘nalish",
+    "tezlanish",
+    "massa",
+    "muvozanat"
    ]
   },
   "2": {
@@ -293,7 +505,12 @@
       "Bu tezlanish aylana markaziga yo‘nalgan: markazga intilma tezlanish"
      ],
      "formula": "",
-     "note": ""
+     "note": "",
+     "visual": {
+      "type": "scene",
+      "name": "circular",
+      "caption": "Tezlik urinma bo‘ylab, tezlanish markazga yo‘nalgan"
+     }
     },
     {
      "kind": "formula",
@@ -303,7 +520,27 @@
       "$\\omega$ — burchak tezlik, $v = \\omega R$"
      ],
      "formula": "$a = \\dfrac{v^2}{R} = \\omega^2 R$",
-     "note": ""
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "x^2/10",
+        "label": "R = 10 m"
+       },
+       {
+        "fn": "x^2/40",
+        "label": "R = 40 m"
+       }
+      ],
+      "x": [
+       0,
+       20
+      ],
+      "xlabel": "v, m/s",
+      "ylabel": "a, m/s²",
+      "caption": "Tezlik 2 marta ortsa, tezlanish 4 marta ortadi"
+     }
     },
     {
      "kind": "formula",
@@ -314,7 +551,16 @@
       "Tezlik 2 marta ortsa, kuch 4 marta ortadi"
      ],
      "formula": "$F = \\dfrac{mv^2}{R} = m\\omega^2 R$",
-     "note": ""
+     "note": "",
+     "visual": {
+      "type": "surface",
+      "fn": "x^2/y",
+      "range": [
+       1,
+       10
+      ],
+      "caption": "F ning tezlik (x) va radius (y) ga bog‘liqligi, m = 1 kg"
+     }
     },
     {
      "kind": "content",
@@ -325,7 +571,12 @@
       "Yer atrofidagi yo‘ldosh: Yerning tortishish kuchi"
      ],
      "formula": "",
-     "note": ""
+     "note": "",
+     "visual": {
+      "type": "scene",
+      "name": "orbit",
+      "caption": "Yo‘ldoshni orbitada tortishish kuchi ushlab turadi"
+     }
     },
     {
      "kind": "example",
@@ -336,7 +587,24 @@
       "Javob: $F = 2000\\ \\text{N}$"
      ],
      "formula": "",
-     "note": ""
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "10 m/s",
+       "15 m/s",
+       "20 m/s",
+       "30 m/s"
+      ],
+      "values": [
+       1,
+       2.25,
+       4,
+       9
+      ],
+      "unit": "m/s²",
+      "caption": "R = 100 m burilishda tezlanish"
+     }
     },
     {
      "kind": "summary",
@@ -496,6 +764,142 @@
      "answer": 3,
      "explanation": "Kuch yo‘qolgach, jism inersiya bo‘yicha harakat qiladi."
     }
+   ],
+   "worksheet": [
+    {
+     "kind": "calc",
+     "title": "Hisoblang",
+     "intro": "$a = v^2/R$, $F = mv^2/R$ formulalaridan foydalaning.",
+     "items": [
+      {
+       "task": "Massasi 0,5 kg tosh 1 m uzunlikdagi ipda 4 m/s tezlik bilan aylanmoqda. Markazga intilma kuchni toping.",
+       "answer": "$F = \\dfrac{0{,}5 \\cdot 16}{1} = 8\\ \\text{N}$"
+      },
+      {
+       "task": "Avtomobil radiusi 100 m bo‘lgan burilishdan 20 m/s tezlik bilan o‘tmoqda. Markazga intilma tezlanishni toping.",
+       "answer": "$a = \\dfrac{400}{100} = 4\\ \\text{m/s}^2$"
+      },
+      {
+       "task": "Massasi 1200 kg avtomobil radiusi 60 m burilishdan 15 m/s tezlikda o‘tmoqda. Markazga intilma kuchni toping.",
+       "answer": "$F = \\dfrac{1200 \\cdot 225}{60} = 4500\\ \\text{N}$"
+      }
+     ]
+    },
+    {
+     "kind": "find",
+     "title": "Yetishmayotgan kattalikni toping",
+     "intro": "",
+     "items": [
+      {
+       "task": "$a = 5$ m/s², $R = 20$ m. $v = ?$",
+       "answer": "10 m/s"
+      },
+      {
+       "task": "$v = 6$ m/s, $a = 9$ m/s². $R = ?$",
+       "answer": "4 m"
+      },
+      {
+       "task": "$F = 50$ N, $v = 5$ m/s, $R = 2$ m. $m = ?$",
+       "answer": "4 kg"
+      }
+     ]
+    },
+    {
+     "kind": "truefalse",
+     "title": "To‘g‘ri yoki noto‘g‘ri?",
+     "intro": "",
+     "items": [
+      {
+       "task": "Aylana bo‘ylab tekis harakatda tezlikning moduli o‘zgarmaydi.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Aylana bo‘ylab tekis harakatda tezlanish nolga teng.",
+       "answer": "",
+       "truth": false
+      },
+      {
+       "task": "Markazga intilma tezlanish aylana markaziga yo‘nalgan.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Radius 2 marta ortsa, markazga intilma kuch 2 marta ortadi.",
+       "answer": "",
+       "truth": false
+      }
+     ]
+    },
+    {
+     "kind": "life",
+     "title": "Hayotiy masalalar",
+     "intro": "$g = 10$ m/s² deb oling.",
+     "items": [
+      {
+       "task": "Ishqalanish koeffitsiyenti 0,4, burilish radiusi 40 m. Avtomobil sirpanmasdan qanday eng katta tezlikda o‘ta oladi? ($g = 10\\ \\text{m/s}^2$)",
+       "answer": "$v = \\sqrt{\\mu g R} = \\sqrt{160} \\approx 12{,}6\\ \\text{m/s}$"
+      },
+      {
+       "task": "Kir yuvish mashinasi barabanining radiusi 0,25 m, kiyim 10 m/s tezlik bilan aylanadi. Markazga intilma tezlanishni toping.",
+       "answer": "400 m/s²"
+      },
+      {
+       "task": "Nega yomg‘irli kunda burilishda tezlikni kamaytirish kerak?",
+       "answer": "Ishqalanish kamayadi, u yetarli markazga intilma kuch bera olmaydi"
+      }
+     ]
+    },
+    {
+     "kind": "logic",
+     "title": "Mantiqiy savollar",
+     "intro": "",
+     "items": [
+      {
+       "task": "Jismning tezligi 2 marta ortdi, radius o‘zgarmadi. Markazga intilma kuch qanday o‘zgaradi?",
+       "answer": "4 marta ortadi, chunki $F \\sim v^2$."
+      },
+      {
+       "task": "Ip uzilsa, aylanayotgan tosh qaysi yo‘nalishda uchadi?",
+       "answer": "Urinma bo‘ylab, to‘g‘ri chiziq bo‘yicha"
+      }
+     ]
+    },
+    {
+     "kind": "match",
+     "title": "Juftini toping",
+     "intro": "Kuchni u hosil bo‘ladigan holat bilan bog‘lang.",
+     "items": [
+      {
+       "task": "Burilishdagi avtomobil",
+       "answer": "Ishqalanish kuchi"
+      },
+      {
+       "task": "Yer atrofidagi yo‘ldosh",
+       "answer": "Tortishish kuchi"
+      },
+      {
+       "task": "Ipdagi aylanayotgan tosh",
+       "answer": "Ipning taranglik kuchi"
+      },
+      {
+       "task": "Atomdagi elektron",
+       "answer": "Elektr tortishish kuchi"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    "aylana",
+    "radius",
+    "tezlik",
+    "tezlanish",
+    "markaz",
+    "urinma",
+    "orbita",
+    "ishqalanish",
+    "yo‘ldosh",
+    "burilish"
    ]
   },
   "3": {
@@ -528,7 +932,12 @@
       "Havo qarshiligi hisobga olinmasa, tezlanish jism massasiga bog‘liq emas"
      ],
      "formula": "",
-     "note": ""
+     "note": "",
+     "visual": {
+      "type": "scene",
+      "name": "freefall",
+      "caption": "Har soniyada bosib o‘tilgan yo‘l ortib boradi"
+     }
     },
     {
      "kind": "formula",
@@ -539,7 +948,27 @@
       "Eng katta balandlik: $H = \\dfrac{v_0^2}{2g}$"
      ],
      "formula": "$v = gt, \\qquad h = \\dfrac{gt^2}{2}$",
-     "note": ""
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "20*x-5*x^2",
+        "label": "h(t), m"
+       },
+       {
+        "fn": "20-10*x",
+        "label": "v(t), m/s"
+       }
+      ],
+      "x": [
+       0,
+       4
+      ],
+      "xlabel": "t, s",
+      "ylabel": "",
+      "caption": "v₀ = 20 m/s bilan tik yuqoriga otilgan jism"
+     }
     },
     {
      "kind": "content",
@@ -551,7 +980,12 @@
       "Tushish vaqti faqat balandlikka bog‘liq: ikkala shar bir vaqtda tushadi"
      ],
      "formula": "",
-     "note": ""
+     "note": "",
+     "visual": {
+      "type": "scene",
+      "name": "projectile",
+      "caption": "Gorizontal tezlik o‘zgarmaydi, vertikal tezlik o‘zgaradi"
+     }
     },
     {
      "kind": "formula",
@@ -562,7 +996,12 @@
       "$R$ — Yer radiusi, taxminan 6400 km"
      ],
      "formula": "$v_1 = \\sqrt{gR} \\approx 7{,}9\\ \\text{km/s}$",
-     "note": ""
+     "note": "",
+     "visual": {
+      "type": "scene",
+      "name": "orbit",
+      "caption": "8 km/s tezlikda jism Yerga tushmay, uni aylanib uchadi"
+     }
     },
     {
      "kind": "example",
@@ -573,7 +1012,24 @@
       "Javob: jism 30 m uzoqlikka tushadi"
      ],
      "formula": "",
-     "note": ""
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "5 m",
+       "20 m",
+       "45 m",
+       "80 m"
+      ],
+      "values": [
+       1,
+       2,
+       3,
+       4
+      ],
+      "unit": "s",
+      "caption": "Balandlik va erkin tushish vaqti"
+     }
     },
     {
      "kind": "summary",
@@ -733,6 +1189,130 @@
      "answer": 3,
      "explanation": "$t = 1$ s, $x = 4 \\cdot 1 = 4$ m."
     }
+   ],
+   "worksheet": [
+    {
+     "kind": "calc",
+     "title": "Hisoblang",
+     "intro": "$g = 10$ m/s² deb oling.",
+     "items": [
+      {
+       "task": "Jism 45 m balandlikdan erkin tushmoqda. Tushish vaqtini toping. ($g = 10\\ \\text{m/s}^2$)",
+       "answer": "$t = \\sqrt{2h/g} = \\sqrt{9} = 3\\ \\text{s}$"
+      },
+      {
+       "task": "Shu jismning yerga urilish paytidagi tezligini toping.",
+       "answer": "$v = gt = 30\\ \\text{m/s}$"
+      },
+      {
+       "task": "Jism 20 m/s tezlik bilan tik yuqoriga otildi. Ko‘tarilish vaqti va eng katta balandlikni toping. ($g = 10\\ \\text{m/s}^2$)",
+       "answer": "$t = v_0/g = 2\\ \\text{s}$, $H = v_0^2/(2g) = 20\\ \\text{m}$"
+      }
+     ]
+    },
+    {
+     "kind": "find",
+     "title": "Yetishmayotgan kattalikni toping",
+     "intro": "Erkin tushish, $g = 10$ m/s².",
+     "items": [
+      {
+       "task": "$t = 2$ s. $h = ?$",
+       "answer": "20 m"
+      },
+      {
+       "task": "$h = 125$ m. $t = ?$",
+       "answer": "5 s"
+      },
+      {
+       "task": "$v = 40$ m/s. $t = ?$",
+       "answer": "4 s"
+      }
+     ]
+    },
+    {
+     "kind": "truefalse",
+     "title": "To‘g‘ri yoki noto‘g‘ri?",
+     "intro": "Havo qarshiligi hisobga olinmaydi.",
+     "items": [
+      {
+       "task": "Og‘ir jism yengil jismdan tezroq tushadi.",
+       "answer": "",
+       "truth": false
+      },
+      {
+       "task": "Tik yuqoriga otilgan jismning eng yuqori nuqtadagi tezligi nolga teng.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Gorizontal otilgan jismning gorizontal tezligi o‘zgarmaydi.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Birinchi kosmik tezlik taxminan 8 m/s ga teng.",
+       "answer": "",
+       "truth": false
+      }
+     ]
+    },
+    {
+     "kind": "life",
+     "title": "Hayotiy masalalar",
+     "intro": "",
+     "items": [
+      {
+       "task": "Jism 80 m balandlikdan 10 m/s tezlik bilan gorizontal otildi. U qancha uzoqlikka tushadi? ($g = 10\\ \\text{m/s}^2$)",
+       "answer": "$t = \\sqrt{2 \\cdot 80/10} = 4\\ \\text{s}$, $x = 10 \\cdot 4 = 40\\ \\text{m}$"
+      },
+      {
+       "task": "Tosh quduqqa tashlandi va 3 s dan keyin suvga tushdi. Quduqning chuqurligi qancha?",
+       "answer": "45 m"
+      },
+      {
+       "task": "Favvora suvi 5 m balandlikka ko‘tariladi. Suv qanday tezlik bilan otilib chiqadi?",
+       "answer": "10 m/s"
+      }
+     ]
+    },
+    {
+     "kind": "logic",
+     "title": "Mantiqiy savollar",
+     "intro": "",
+     "items": [
+      {
+       "task": "$g = 10\\ \\text{m/s}^2$ va $R = 6400\\ \\text{km}$ deb olib, birinchi kosmik tezlikni hisoblang.",
+       "answer": "$v_1 = \\sqrt{gR} = \\sqrt{10 \\cdot 6{,}4 \\cdot 10^6} = 8000\\ \\text{m/s} = 8\\ \\text{km/s}$"
+      },
+      {
+       "task": "Bir xil balandlikdan bir sharcha tashlab yuborildi, ikkinchisi gorizontal otildi. Qaysi biri yerga oldin tushadi?",
+       "answer": "Bir vaqtda tushadi"
+      }
+     ]
+    },
+    {
+     "kind": "create",
+     "title": "Mustaqil ijod",
+     "intro": "",
+     "items": [
+      {
+       "task": "O‘zingiz erkin tushishga doir masala tuzing va $h(t)$ grafigini chizing.",
+       "answer": ""
+      }
+     ]
+    }
+   ],
+   "terms": [
+    "gravitatsiya",
+    "balandlik",
+    "tezlik",
+    "parabola",
+    "vaqt",
+    "orbita",
+    "massa",
+    "tushish",
+    "trayektoriya",
+    "kosmik"
    ]
   }
  }
