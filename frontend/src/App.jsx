@@ -1,9 +1,10 @@
-import { Link, Route, Routes } from 'react-router-dom'
+import { Link, Route, Routes, useLocation } from 'react-router-dom'
 import { useLang } from './i18n.jsx'
 import Home from './pages/Home.jsx'
 import Subject from './pages/Subject.jsx'
 import Plan from './pages/Plan.jsx'
 import Lesson from './pages/Lesson.jsx'
+import Join from './pages/Join.jsx'
 import { Status } from './components.jsx'
 
 function LangSwitch() {
@@ -30,6 +31,8 @@ function LangSwitch() {
 
 export default function App() {
   const { t } = useLang()
+  // Pupils on the join page get the language of their class, so the switch is hidden there.
+  const pupil = useLocation().pathname.startsWith('/j')
   return (
     <>
       <header className="topbar no-print">
@@ -40,7 +43,7 @@ export default function App() {
             <small>{t.tagline}</small>
           </span>
         </Link>
-        <LangSwitch />
+        {!pupil && <LangSwitch />}
       </header>
       <main>
         <Routes>
@@ -48,6 +51,8 @@ export default function App() {
           <Route path="/fan/:slug" element={<Subject />} />
           <Route path="/fan/:slug/:grade" element={<Plan />} />
           <Route path="/dars/:id" element={<Lesson />} />
+          <Route path="/j" element={<Join />} />
+          <Route path="/j/:code" element={<Join />} />
           <Route path="*" element={<Status message={t.notFound} />} />
         </Routes>
       </main>

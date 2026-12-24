@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react'
-import { QrCode, Shuffle } from 'lucide-react'
+import { Shuffle } from 'lucide-react'
 import { Tex } from '../components.jsx'
 import { useLang } from '../i18n.jsx'
 import { Sheet, SheetBar, Toggle } from './Sheet.jsx'
@@ -52,9 +52,6 @@ export default function Game({ cards, title, heading }) {
           ))}
         </ul>
       </Sheet>
-      <p className="soon-note no-print">
-        <QrCode size={18} aria-hidden="true" /> {t.onlineSoon}
-      </p>
     </>
   )
 }

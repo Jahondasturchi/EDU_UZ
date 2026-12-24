@@ -80,3 +80,12 @@ python manage.py generate_materials --subject fizika --grade 10 --lang uz --firs
 ```
 
 `GEMINI_MODEL` o‘zgaruvchisi bilan modelni almashtirish mumkin. Admin panelda darslar ro‘yxatidan ham “AI bilan material yaratish” amali ishlaydi (bir martada ko‘pi bilan 5 ta dars).
+
+## Onlayn test va bellashuv (3-qadam)
+
+Dars sahifasining “Test” va “O‘yin” bo‘limlarida o‘qituvchi xona ochadi. Ekranda QR kod, havola va 6 belgili kod chiqadi. O‘quvchilar `/j/<kod>` sahifasiga kirib, faqat ismini yozadi.
+
+- **Onlayn test**: umumiy vaqt beriladi, o‘quvchi savollar orasida erkin yuradi va javobini o‘zgartira oladi.
+- **Bellashuv**: har bir savolga alohida vaqt, tez va to‘g‘ri javobga ko‘proq ball.
+
+Yakunda o‘qituvchi ekranida o‘rinlar va har bir savol bo‘yicha sinf natijasi, o‘quvchida esa o‘z xatolari va to‘g‘ri javoblar ko‘rinadi. Holat har 2 soniyada so‘rov bilan yangilanadi, shuning uchun alohida WebSocket serveri kerak emas. Xona ochish va qo‘shilish so‘rovlari cheklangan (throttle); bir nechta server jarayoni ishlatilsa, Django `CACHES` sozlamasini umumiy keshga (masalan Redis) ulang.

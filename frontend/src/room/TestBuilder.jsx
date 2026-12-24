@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { QrCode, RefreshCw } from 'lucide-react'
+import { RefreshCw } from 'lucide-react'
 import { api } from '../api.js'
 import { Status, Tex } from '../components.jsx'
 import { useLang } from '../i18n.jsx'
@@ -118,9 +118,6 @@ export default function TestBuilder({ lesson, counts, heading }) {
           </Sheet>
         </>
       )}
-      <p className="soon-note no-print">
-        <QrCode size={18} aria-hidden="true" /> {t.onlineSoon}
-      </p>
     </>
   )
 }

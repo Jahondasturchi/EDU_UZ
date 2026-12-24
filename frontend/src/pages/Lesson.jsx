@@ -6,6 +6,7 @@ import { api } from '../api.js'
 import { Crumbs, Loader, Status } from '../components.jsx'
 import { useLang } from '../i18n.jsx'
 import { hueFor } from '../icons.js'
+import LiveHost from '../live/LiveHost.jsx'
 import Game from '../room/Game.jsx'
 import Handout from '../room/Handout.jsx'
 import SlideDeck from '../room/SlideDeck.jsx'
@@ -50,13 +51,24 @@ function Room({ lesson }) {
         <Loader state={state}>
           {(material) => {
             if (tab === 'test') {
-              return <TestBuilder lesson={lesson} counts={material.question_count} heading={heading} />
+              return (
+                <>
+                  <LiveHost lesson={lesson} counts={material.question_count} mode="test" />
+                  <TestBuilder lesson={lesson} counts={material.question_count} heading={heading} />
+                </>
+              )
             }
+            const race = tab === 'game' && (
+              <LiveHost lesson={lesson} counts={material.question_count} mode="race" />
+            )
             if (!material.ready) {
               return (
-                <Status message={t.notReady}>
-                  <p className="muted">{t.notReadyHint}</p>
-                </Status>
+                <>
+                  {race}
+                  <Status message={t.notReady}>
+                    <p className="muted">{t.notReadyHint}</p>
+                  </Status>
+                </>
               )
             }
             const sample = material.source === 'demo' && (
@@ -64,6 +76,7 @@ function Room({ lesson }) {
             )
             return (
               <>
+                {race}
                 {sample}
                 {tab === 'slides' && <SlideDeck slides={material.slides} />}
                 {tab === 'handout' && (

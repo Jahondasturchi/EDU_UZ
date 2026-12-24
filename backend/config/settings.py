@@ -45,6 +45,7 @@ INSTALLED_APPS = [
     "corsheaders",
     "catalog",
     "materials",
+    "live",
 ]
 
 MIDDLEWARE = [
