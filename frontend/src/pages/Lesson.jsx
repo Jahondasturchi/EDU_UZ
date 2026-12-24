@@ -8,7 +8,7 @@ import { useLang } from '../i18n.jsx'
 import { hueFor } from '../icons.js'
 import LiveHost from '../live/LiveHost.jsx'
 import Game from '../room/Game.jsx'
-import Handout from '../room/Handout.jsx'
+import Handouts from '../room/Handouts.jsx'
 import SlideDeck from '../room/SlideDeck.jsx'
 import TestBuilder from '../room/TestBuilder.jsx'
 import Whiteboard from '../room/Whiteboard.jsx'
@@ -58,17 +58,23 @@ function Room({ lesson }) {
                 </>
               )
             }
-            const race = tab === 'game' && (
-              <LiveHost lesson={lesson} counts={material.question_count} mode="race" />
-            )
+            if (tab === 'game') {
+              return (
+                <Game
+                  lesson={lesson}
+                  counts={material.question_count}
+                  cards={material.cards}
+                  terms={material.terms}
+                  title={lesson.title}
+                  heading={heading}
+                />
+              )
+            }
             if (!material.ready) {
               return (
-                <>
-                  {race}
-                  <Status message={t.notReady}>
-                    <p className="muted">{t.notReadyHint}</p>
-                  </Status>
-                </>
+                <Status message={t.notReady}>
+                  <p className="muted">{t.notReadyHint}</p>
+                </Status>
               )
             }
             const sample = material.source === 'demo' && (
@@ -76,15 +82,10 @@ function Room({ lesson }) {
             )
             return (
               <>
-                {race}
                 {sample}
                 {tab === 'slides' && <SlideDeck slides={material.slides} />}
-                {tab === 'handout' && (
-                  <Handout blocks={material.worksheet} title={lesson.title} heading={heading} />
-                )}
-                {tab === 'game' && (
-                  <Game cards={material.cards} terms={material.terms} title={lesson.title} heading={heading} />
-                )}
+                {tab === 'handout' && <Handouts lesson={lesson} material={material} heading={heading} />}
+
               </>
             )
           }}

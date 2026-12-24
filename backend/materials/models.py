@@ -60,10 +60,18 @@ class TextbookText(models.Model):
     @classmethod
     def for_lesson(cls, lesson: Lesson) -> str:
         plan = lesson.plan
-        row = cls.objects.filter(
+        rows = cls.objects.filter(
             textbook__subject=plan.subject, textbook__grade=plan.grade,
             textbook__language=plan.language,
-        ).first()
+        )
+        if not rows.exists() and plan.subject.slug in ("algebra", "geometriya"):
+            # Upper grades often have one "Matematika" book for both subjects.
+            rows = cls.objects.filter(
+                textbook__subject__slug="matematika", textbook__grade=plan.grade,
+                textbook__language=plan.language,
+            )
+        # A subject can have several parts; scanned books have no text, so take the fullest.
+        row = max(rows, key=lambda r: len(r.text), default=None)
         return row.text if row else ""
 
 

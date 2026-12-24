@@ -1,5 +1,10 @@
 import { useMemo, useState } from 'react'
-import { Shuffle } from 'lucide-react'
+import {
+  ArrowLeft, Brain, Grid3x3, Puzzle, RectangleHorizontal, Scissors, Shuffle, Smartphone, Users,
+} from 'lucide-react'
+import LiveHost from '../live/LiveHost.jsx'
+import { Bingo, Domino } from './PrintGames.jsx'
+import { Memory, TeamQuiz } from './ScreenGames.jsx'
 import { Tex } from '../components.jsx'
 import { useLang } from '../i18n.jsx'
 import Puzzles from './Puzzles.jsx'
@@ -57,30 +62,52 @@ function Cards({ cards, title, heading }) {
   )
 }
 
-/** Offline games of a lesson: cut-out matching cards and a sheet of logic puzzles. */
-export default function Game(props) {
+const GAMES = [
+  { key: 'race', Icon: Smartphone, where: 'phone', hue: 172, needs: 'questions' },
+  { key: 'quiz', Icon: Users, where: 'screen', hue: 221, needs: 'questions' },
+  { key: 'memory', Icon: Brain, where: 'screen', hue: 280, needs: 'cards' },
+  { key: 'cards', Icon: Scissors, where: 'print', hue: 14, needs: 'cards' },
+  { key: 'bingo', Icon: Grid3x3, where: 'print', hue: 38, needs: 'cards' },
+  { key: 'domino', Icon: RectangleHorizontal, where: 'print', hue: 330, needs: 'cards' },
+  { key: 'puzzles', Icon: Puzzle, where: 'print', hue: 135, needs: 'cards' },
+]
+
+/** All games of a lesson: on pupils' phones, on the projector, or printed and cut out. */
+export default function Game({ lesson, counts, cards, terms, title, heading }) {
   const { t } = useLang()
-  const [view, setView] = useState('cards')
+  const [open, setOpen] = useState(null)
+  const has = { questions: counts.lesson + counts.upto > 0, cards: cards.length >= 4 }
+  if (!open) {
+    return (
+      <ul className="game-grid no-print">
+        {GAMES.map(({ key, Icon, where, hue, needs }) => (
+          <li key={key}>
+            <button type="button" style={{ '--hue': hue }} disabled={!has[needs]} onClick={() => setOpen(key)}>
+              <span className="game-icon">
+                <Icon size={28} aria-hidden="true" />
+              </span>
+              <span className={`game-where ${where}`}>{t.where[where]}</span>
+              <strong>{t.games[key].name}</strong>
+              <span className="muted">{has[needs] ? t.games[key].text : t.notReady}</span>
+            </button>
+          </li>
+        ))}
+      </ul>
+    )
+  }
+  const props = { cards, terms, title, heading }
   return (
     <>
-      <div className="seg no-print" role="tablist">
-        {[
-          ['cards', t.cardsTab],
-          ['puzzles', t.puzzlesTab],
-        ].map(([key, label]) => (
-          <button
-            key={key}
-            type="button"
-            role="tab"
-            aria-selected={view === key}
-            className={view === key ? 'active' : ''}
-            onClick={() => setView(key)}
-          >
-            {label}
-          </button>
-        ))}
-      </div>
-      {view === 'cards' ? <Cards {...props} /> : <Puzzles {...props} />}
+      <button type="button" className="btn back no-print" onClick={() => setOpen(null)}>
+        <ArrowLeft size={18} aria-hidden="true" /> {t.allGames}
+      </button>
+      {open === 'race' && <LiveHost lesson={lesson} counts={counts} mode="race" />}
+      {open === 'quiz' && <TeamQuiz lesson={lesson} counts={counts} />}
+      {open === 'memory' && <Memory cards={cards} />}
+      {open === 'cards' && <Cards {...props} />}
+      {open === 'bingo' && <Bingo {...props} />}
+      {open === 'domino' && <Domino {...props} />}
+      {open === 'puzzles' && <Puzzles {...props} />}
     </>
   )
 }

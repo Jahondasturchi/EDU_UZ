@@ -95,3 +95,9 @@ Yakunda o‘qituvchi ekranida o‘rinlar va har bir savol bo‘yicha sinf natija
 - Slaydning `visual` maydoni jonli rasm beradi: `plot` (2D grafik), `surface` (aylanuvchi 3D sirt), `numberline` (1D son o‘qi), `chart` (ustunli diagramma) yoki `scene` (tayyor animatsiya: vectors, circular, projectile, pendulum, wave, orbit va boshqalar). Formulalar brauzerda maxsus parser bilan o‘qiladi, kod sifatida bajarilmaydi.
 - Tarqatma `worksheet` bloklaridan tuziladi: calc, find, draw, truefalse, life, logic, create, match. Har bir blok o‘z rangi bilan chop etiladi.
 - “O‘yin” bo‘limidagi “Boshqotirmalar” varag‘i darsning `terms` kalit so‘zlaridan so‘z qidiruv, harflarni joylash, shaklli sudoku va ketma-ketlik tuzadi; har bosishda yangi variant.
+
+## O‘yinlar, qo‘shimcha varaqlar va darsliklar
+
+- “O‘yin” bo‘limida 7 tur: onlayn bellashuv (telefon), jamoaviy viktorina va xotira o‘yini (ekranda), juftini top, bingo, domino va boshqotirmalar (chop etiladi).
+- “Tarqatma” bo‘limida uch varaq: ish varag‘i, slaydlardan tuziladigan tayanch konspekt va chiqish chiptasi.
+- Darsliklarni papkadan o‘qish: `python manage.py import_textbooks "C:\...\Darsliklar"`. Papka ichida `5-sinf`, `6-sinf` kabi papkalar bo‘lishi kerak, fan fayl nomidan aniqlanadi. Faqat matn saqlanadi, PDF ko‘chirilmaydi. Skanerlangan (matnsiz) PDF’lar hisobotda alohida ko‘rsatiladi.
