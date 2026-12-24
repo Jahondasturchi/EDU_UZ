@@ -1,8 +1,10 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
+import { ChevronRight, Search } from 'lucide-react'
 import { api } from '../api.js'
-import { Loader, Status, hueFor } from '../components.jsx'
+import { Loader, Status, SubjectIcon } from '../components.jsx'
 import { useLang } from '../i18n.jsx'
+import { hueFor } from '../icons.js'
 import { useApi } from '../useApi.js'
 
 export default function Home() {
@@ -10,21 +12,23 @@ export default function Home() {
   const [query, setQuery] = useState('')
   const state = useApi((signal) => api.subjects(lang, signal), [lang])
   return (
-    <section>
-      <div className="page-head">
+    <>
+      <section className="hero">
         <div>
-          <h1>{t.chooseSubject}</h1>
-          <p className="muted">{t.chooseSubjectHint}</p>
+          <h1>{t.heroTitle}</h1>
+          <p>{t.heroText}</p>
         </div>
-        <input
-          type="search"
-          className="search"
-          placeholder={t.search}
-          aria-label={t.search}
-          value={query}
-          onChange={(e) => setQuery(e.target.value)}
-        />
-      </div>
+        <label className="search">
+          <Search size={18} aria-hidden="true" />
+          <input
+            type="search"
+            placeholder={t.search}
+            aria-label={t.search}
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+          />
+        </label>
+      </section>
       <Loader state={state}>
         {(subjects) => {
           if (!subjects.length) return <Status message={t.noSubjects} />
@@ -33,32 +37,36 @@ export default function Home() {
           )
           if (!shown.length) return <Status message={t.empty} />
           return (
-            <ul className="grid">
-              {shown.map((s) => (
-                <li key={s.slug}>
-                  <Link
-                    to={`/fan/${s.slug}`}
-                    className="card subject-card"
-                    style={{ '--hue': hueFor(s.slug) }}
-                  >
-                    <span className="letter" aria-hidden="true">
-                      {s.name[0]}
-                    </span>
-                    <span>
-                      <strong>{s.name}</strong>
-                      <small>
-                        {s.grades.length > 1
-                          ? `${t.grade(`${s.grades[0]}–${s.grades.at(-1)}`)}`
-                          : t.grade(s.grades[0])}
-                      </small>
-                    </span>
-                  </Link>
-                </li>
-              ))}
-            </ul>
+            <section>
+              <h2 className="section-title">
+                {t.subjects} <span>{shown.length}</span>
+              </h2>
+              <ul className="grid">
+                {shown.map((s) => (
+                  <li key={s.slug}>
+                    <Link
+                      to={`/fan/${s.slug}`}
+                      className="card subject-card"
+                      style={{ '--hue': hueFor(s.slug) }}
+                    >
+                      <SubjectIcon slug={s.slug} />
+                      <span className="grow">
+                        <strong>{s.name}</strong>
+                        <small>
+                          {s.grades.length > 1
+                            ? t.grade(`${s.grades[0]}–${s.grades.at(-1)}`)
+                            : t.grade(s.grades[0])}
+                        </small>
+                      </span>
+                      <ChevronRight size={18} className="chev" aria-hidden="true" />
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </section>
           )
         }}
       </Loader>
-    </section>
+    </>
   )
 }

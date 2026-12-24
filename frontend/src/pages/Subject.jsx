@@ -1,7 +1,8 @@
 import { Link, useParams } from 'react-router-dom'
 import { api } from '../api.js'
-import { Crumbs, Loader, Status, hueFor } from '../components.jsx'
+import { Crumbs, Loader, Status, SubjectIcon } from '../components.jsx'
 import { useLang } from '../i18n.jsx'
+import { hueFor } from '../icons.js'
 import { useApi } from '../useApi.js'
 
 export default function Subject() {
@@ -23,8 +24,13 @@ export default function Subject() {
         return (
           <section style={{ '--hue': hueFor(slug) }}>
             <Crumbs items={[{ label: t.home, to: '/' }, { label: subject.name }]} />
-            <h1>{subject.name}</h1>
-            <p className="muted">{t.chooseGrade}</p>
+            <div className="page-title">
+              <SubjectIcon slug={slug} size={30} />
+              <div>
+                <h1>{subject.name}</h1>
+                <p className="muted">{t.chooseGrade}</p>
+              </div>
+            </div>
             <ul className="grid grade-grid">
               {subject.grades.map((grade) => (
                 <li key={grade}>

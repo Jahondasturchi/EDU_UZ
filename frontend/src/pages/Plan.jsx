@@ -1,8 +1,10 @@
 import { useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
+import { ChevronRight } from 'lucide-react'
 import { api } from '../api.js'
-import { Crumbs, Loader, Status } from '../components.jsx'
+import { Crumbs, Loader, Status, SubjectIcon } from '../components.jsx'
 import { useLang } from '../i18n.jsx'
+import { hueFor } from '../icons.js'
 import { useApi } from '../useApi.js'
 
 function Topics({ planId }) {
@@ -13,14 +15,20 @@ function Topics({ planId }) {
       {(plan) =>
         plan.sections.map((section) => (
           <div key={section.id} className="section">
-            {section.title && <h2>{section.title}</h2>}
+            {section.title && (
+              <h2>
+                {section.title} <span>{t.lessons(section.lessons.length)}</span>
+              </h2>
+            )}
             <ol className="topics">
               {section.lessons.map((lesson) => (
                 <li key={lesson.id}>
                   <Link to={`/dars/${lesson.id}`} className={lesson.is_assessment ? 'exam' : ''}>
                     <span className="num">{lesson.number}</span>
                     <span className="title">{lesson.title}</span>
-                    {lesson.is_assessment && <span className="badge">{t.assessment}</span>}
+                    {lesson.is_assessment && <span className="badge warn">{t.assessment}</span>}
+                    {lesson.has_material && <span className="badge">{t.ready}</span>}
+                    <ChevronRight size={16} className="chev" aria-hidden="true" />
                   </Link>
                 </li>
               ))}
@@ -42,7 +50,7 @@ export default function Plan() {
       {({ subject, plans }) => {
         const current = plans.find((p) => p.id === chosen) ?? plans[0]
         return (
-          <section>
+          <section style={{ '--hue': hueFor(slug) }}>
             <Crumbs
               items={[
                 { label: t.home, to: '/' },
@@ -50,16 +58,23 @@ export default function Plan() {
                 { label: t.grade(grade) },
               ]}
             />
-            <h1>
-              {subject.name}, {t.grade(grade)}
-            </h1>
+            <div className="page-title">
+              <SubjectIcon slug={slug} size={30} />
+              <div>
+                <h1>
+                  {subject.name}, {t.grade(grade)}
+                </h1>
+                {current && (
+                  <p className="muted">
+                    {t.topics} · {t.lessons(current.lesson_count)}
+                  </p>
+                )}
+              </div>
+            </div>
             {!current ? (
               <Status message={t.noSubjects} />
             ) : (
               <>
-                <p className="muted">
-                  {t.topics} · {t.lessons(current.lesson_count)}
-                </p>
                 {plans.length > 1 && (
                   <div className="tabs" role="tablist" aria-label={t.direction}>
                     {plans.map((p) => (

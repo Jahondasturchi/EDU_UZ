@@ -19,4 +19,7 @@ export const api = {
     get(`/subjects/${encodeURIComponent(slug)}/grades/${grade}/?lang=${lang}`, signal),
   plan: (id, signal) => get(`/plans/${id}/`, signal),
   lesson: (id, signal) => get(`/lessons/${id}/`, signal),
+  material: (id, signal) => get(`/lessons/${id}/material/`, signal),
+  test: (id, { count, scope }, signal) =>
+    get(`/lessons/${id}/test/?count=${count}&scope=${scope}`, signal),
 }

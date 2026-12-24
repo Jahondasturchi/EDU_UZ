@@ -60,3 +60,23 @@ bo‘limida yuklanadi.
 cd backend && python manage.py test
 cd frontend && npm run lint && npm run build
 ```
+
+## Dars xonasi va materiallar (2-qadam)
+
+Har bir mavzuning sahifasida beshta bo‘lim bor: slayd (to‘liq ekran rejimi bilan), tarqatma (chop etiladi), o‘yin (qirqib olinadigan kartochkalar), test (savollar soni va manbasi tanlanadi, chop etiladi) va doska.
+
+Materiallar `materials` ilovasida saqlanadi. Ularni uch yo‘l bilan to‘ldirish mumkin:
+
+```bash
+# 1. Namuna materiallar (Fizika 10-sinf, 1–3-darslar)
+python manage.py load_demo_materials
+
+# 2. Darsliklardan matn ajratish (admin orqali yuklangan PDF fayllar)
+python manage.py extract_textbooks
+
+# 3. AI bilan yaratish (Google AI Studio’dan olingan bepul kalit kerak)
+export GEMINI_API_KEY=...        # Windows: set GEMINI_API_KEY=...
+python manage.py generate_materials --subject fizika --grade 10 --lang uz --first 1 --last 10
+```
+
+`GEMINI_MODEL` o‘zgaruvchisi bilan modelni almashtirish mumkin. Admin panelda darslar ro‘yxatidan ham “AI bilan material yaratish” amali ishlaydi (bir martada ko‘pi bilan 5 ta dars).

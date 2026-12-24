@@ -62,9 +62,13 @@ def plan_list(request, slug: str, grade: int):
 @api_view(["GET"])
 def plan_detail(request, pk: int):
     plan = get_object_or_404(Plan.objects.select_related("subject"), pk=pk, is_published=True)
+    # "material" is the reverse relation added by the materials app.
+    ready = set(plan.lessons.filter(material__isnull=False).values_list("id", flat=True))
     by_section: dict[int, list] = {}
     for lesson in plan.lessons.all():
-        by_section.setdefault(lesson.section_id, []).append(_lesson_json(lesson))
+        by_section.setdefault(lesson.section_id, []).append(
+            {**_lesson_json(lesson), "has_material": lesson.id in ready}
+        )
     return Response(
         {
             "id": plan.id,

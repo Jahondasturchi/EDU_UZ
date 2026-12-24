@@ -32,7 +32,7 @@ export default function App() {
   const { t } = useLang()
   return (
     <>
-      <header className="topbar">
+      <header className="topbar no-print">
         <Link to="/" className="brand">
           <span className="brand-mark">E</span>
           <span>

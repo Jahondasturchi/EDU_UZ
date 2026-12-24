@@ -1,8 +1,85 @@
-import { Link, useParams } from 'react-router-dom'
+import { Link, useParams, useSearchParams } from 'react-router-dom'
+import {
+  ArrowLeft, ArrowRight, ClipboardCheck, FileText, Gamepad2, PencilLine, Presentation,
+} from 'lucide-react'
 import { api } from '../api.js'
-import { Crumbs, Loader } from '../components.jsx'
+import { Crumbs, Loader, Status } from '../components.jsx'
 import { useLang } from '../i18n.jsx'
+import { hueFor } from '../icons.js'
+import Game from '../room/Game.jsx'
+import Handout from '../room/Handout.jsx'
+import SlideDeck from '../room/SlideDeck.jsx'
+import TestBuilder from '../room/TestBuilder.jsx'
+import Whiteboard from '../room/Whiteboard.jsx'
 import { useApi } from '../useApi.js'
+
+const TABS = [
+  ['slides', Presentation],
+  ['handout', FileText],
+  ['game', Gamepad2],
+  ['test', ClipboardCheck],
+  ['board', PencilLine],
+]
+
+function Room({ lesson }) {
+  const { t } = useLang()
+  const [params, setParams] = useSearchParams()
+  const tab = TABS.some(([key]) => key === params.get('tab')) ? params.get('tab') : 'slides'
+  const state = useApi((signal) => api.material(lesson.id, signal), [lesson.id])
+  const heading = `${lesson.plan.subject.name} · ${t.grade(lesson.plan.grade)}`
+  return (
+    <div className="room">
+      <div className="room-tabs no-print" role="tablist">
+        {TABS.map(([key, Icon]) => (
+          <button
+            key={key}
+            type="button"
+            role="tab"
+            aria-selected={tab === key}
+            className={tab === key ? 'active' : ''}
+            onClick={() => setParams({ tab: key }, { replace: true })}
+          >
+            <Icon size={18} aria-hidden="true" />
+            {t.tabs[key]}
+          </button>
+        ))}
+      </div>
+      {tab === 'board' ? (
+        <Whiteboard />
+      ) : (
+        <Loader state={state}>
+          {(material) => {
+            if (tab === 'test') {
+              return <TestBuilder lesson={lesson} counts={material.question_count} heading={heading} />
+            }
+            if (!material.ready) {
+              return (
+                <Status message={t.notReady}>
+                  <p className="muted">{t.notReadyHint}</p>
+                </Status>
+              )
+            }
+            const sample = material.source === 'demo' && (
+              <p className="sample-note no-print">{t.sample}</p>
+            )
+            return (
+              <>
+                {sample}
+                {tab === 'slides' && <SlideDeck slides={material.slides} />}
+                {tab === 'handout' && (
+                  <Handout tasks={material.handout} title={lesson.title} heading={heading} />
+                )}
+                {tab === 'game' && (
+                  <Game cards={material.cards} title={lesson.title} heading={heading} />
+                )}
+              </>
+            )
+          }}
+        </Loader>
+      )}
+    </div>
+  )
+}
 
 export default function Lesson() {
   const { id } = useParams()
@@ -13,7 +90,7 @@ export default function Lesson() {
       {(lesson) => {
         const { plan } = lesson
         return (
-          <section>
+          <section style={{ '--hue': hueFor(plan.subject.slug) }}>
             <Crumbs
               items={[
                 { label: t.home, to: '/' },
@@ -22,30 +99,25 @@ export default function Lesson() {
                 { label: t.lessonNo(lesson.number) },
               ]}
             />
-            <p className="muted">
-              {t.lessonNo(lesson.number)}
-              {lesson.section && ` · ${lesson.section}`}
-              {plan.variant && ` · ${plan.variant}`}
-            </p>
-            <h1>{lesson.title}</h1>
+            <header className="lesson-head no-print">
+              <p className="muted">
+                {t.lessonNo(lesson.number)}
+                {lesson.section && ` · ${lesson.section}`}
+                {plan.variant && ` · ${plan.variant}`}
+                {lesson.is_assessment && <span className="badge warn">{t.assessment}</span>}
+              </p>
+              <h1>{lesson.title}</h1>
+            </header>
 
-            <h2 className="room-title">{t.room}</h2>
-            <ul className="grid tool-grid">
-              {t.tools.map(([name, hint]) => (
-                <li key={name}>
-                  <div className="card tool-card">
-                    <strong>{name}</strong>
-                    <span>{hint}</span>
-                    <span className="badge">{t.soon}</span>
-                  </div>
-                </li>
-              ))}
-            </ul>
+            {/* Keyed so that tool state (current slide, drawn test) resets per lesson. */}
+            <Room key={lesson.id} lesson={lesson} />
 
-            <nav className="pager">
+            <nav className="pager no-print">
               {lesson.previous ? (
                 <Link to={`/dars/${lesson.previous.id}`}>
-                  <small>← {t.previous}</small>
+                  <small>
+                    <ArrowLeft size={14} aria-hidden="true" /> {t.previous}
+                  </small>
                   <span>{lesson.previous.title}</span>
                 </Link>
               ) : (
@@ -53,7 +125,9 @@ export default function Lesson() {
               )}
               {lesson.next && (
                 <Link to={`/dars/${lesson.next.id}`} className="next">
-                  <small>{t.next} →</small>
+                  <small>
+                    {t.next} <ArrowRight size={14} aria-hidden="true" />
+                  </small>
                   <span>{lesson.next.title}</span>
                 </Link>
               )}

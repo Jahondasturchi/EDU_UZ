@@ -1,0 +1,739 @@
+{
+ "subject": "fizika",
+ "grade": 10,
+ "language": "uz",
+ "lessons": {
+  "1": {
+   "slides": [
+    {
+     "kind": "title",
+     "title": "Kuchlarni qo‘shish",
+     "points": [
+      "Fizika · 10-sinf",
+      "Bugun bilib olamiz: teng ta’sir etuvchi kuch nima va u qanday topiladi?"
+     ],
+     "formula": "",
+     "note": ""
+    },
+    {
+     "kind": "question",
+     "title": "O‘ylab ko‘ring",
+     "points": [
+      "Arqon tortishda ikki jamoa bir xil kuch bilan tortsa, arqon qayoqqa siljiydi?",
+      "Qayiqni ikki kishi ikki qirg‘oqdan arqon bilan tortmoqda. Qayiq qaysi yo‘nalishda suzadi?"
+     ],
+     "formula": "",
+     "note": "O‘quvchilar taxminlarini ayting, javobni dars oxirida tekshiramiz."
+    },
+    {
+     "kind": "content",
+     "title": "Kuch — vektor kattalik",
+     "points": [
+      "Kuchning son qiymati (moduli), yo‘nalishi va qo‘yilish nuqtasi bor",
+      "O‘lchov birligi — nyuton (N), asbobi — dinamometr",
+      "Kuchlar oddiy sonlardek emas, vektorlardek qo‘shiladi"
+     ],
+     "formula": "",
+     "note": ""
+    },
+    {
+     "kind": "formula",
+     "title": "Teng ta’sir etuvchi kuch",
+     "points": [
+      "Jismga ta’sir etayotgan barcha kuchlarning o‘rnini bosa oladigan bitta kuch",
+      "Nyutonning ikkinchi qonuni: $\\vec{R} = m\\vec{a}$",
+      "$\\vec{R} = 0$ bo‘lsa, jism tinch turadi yoki to‘g‘ri chiziqli tekis harakat qiladi"
+     ],
+     "formula": "$\\vec{R} = \\vec{F}_1 + \\vec{F}_2 + \\dots + \\vec{F}_n$",
+     "note": ""
+    },
+    {
+     "kind": "content",
+     "title": "Bir to‘g‘ri chiziq bo‘ylab yo‘nalgan kuchlar",
+     "points": [
+      "Bir tomonga yo‘nalgan: $R = F_1 + F_2$",
+      "Qarama-qarshi yo‘nalgan: $R = |F_1 - F_2|$, katta kuch tomonga yo‘naladi",
+      "Teng va qarama-qarshi kuchlar: $R = 0$, kuchlar muvozanatlashadi"
+     ],
+     "formula": "",
+     "note": ""
+    },
+    {
+     "kind": "formula",
+     "title": "Burchak ostida yo‘nalgan kuchlar",
+     "points": [
+      "Kuchlar parallelogramm qoidasi bilan qo‘shiladi",
+      "$\\alpha$ — kuchlar orasidagi burchak",
+      "$\\alpha = 90^\\circ$ bo‘lsa: $R = \\sqrt{F_1^2 + F_2^2}$"
+     ],
+     "formula": "$R = \\sqrt{F_1^2 + F_2^2 + 2F_1F_2\\cos\\alpha}$",
+     "note": ""
+    },
+    {
+     "kind": "example",
+     "title": "Masala",
+     "points": [
+      "Berilgan: $F_1 = 3\\ \\text{N}$, $F_2 = 4\\ \\text{N}$, kuchlar o‘zaro perpendikulyar",
+      "Yechish: $R = \\sqrt{3^2 + 4^2} = \\sqrt{25}$",
+      "Javob: $R = 5\\ \\text{N}$"
+     ],
+     "formula": "",
+     "note": ""
+    },
+    {
+     "kind": "summary",
+     "title": "Xulosa",
+     "points": [
+      "Kuch — vektor, kuchlar vektorlardek qo‘shiladi",
+      "Teng ta’sir etuvchi — barcha kuchlarning vektor yig‘indisi",
+      "Bir yo‘nalishda qo‘shiladi, qarama-qarshi yo‘nalishda ayiriladi",
+      "Burchak ostida — parallelogramm qoidasi"
+     ],
+     "formula": "",
+     "note": ""
+    }
+   ],
+   "handout": [
+    {
+     "task": "Jismga bir yo‘nalishda 12 N va 8 N kuchlar ta’sir qilmoqda. Teng ta’sir etuvchi kuchni toping.",
+     "answer": "$R = 12 + 8 = 20\\ \\text{N}$"
+    },
+    {
+     "task": "Jismga qarama-qarshi yo‘nalgan 15 N va 9 N kuchlar ta’sir qilmoqda. Teng ta’sir etuvchining moduli va yo‘nalishini aniqlang.",
+     "answer": "$R = 15 - 9 = 6\\ \\text{N}$, 15 N li kuch yo‘nalishida."
+    },
+    {
+     "task": "O‘zaro perpendikulyar 6 N va 8 N kuchlarning teng ta’sir etuvchisini toping.",
+     "answer": "$R = \\sqrt{6^2 + 8^2} = 10\\ \\text{N}$"
+    },
+    {
+     "task": "Massasi 2 kg bo‘lgan jismga o‘zaro perpendikulyar 3 N va 4 N kuchlar ta’sir qiladi. Jismning tezlanishini toping.",
+     "answer": "$R = 5\\ \\text{N}$, $a = R/m = 2{,}5\\ \\text{m/s}^2$"
+    },
+    {
+     "task": "Har biri 10 N bo‘lgan ikki kuch orasidagi burchak $120^\\circ$. Teng ta’sir etuvchini toping.",
+     "answer": "$R = \\sqrt{100 + 100 + 2\\cdot100\\cdot\\cos120^\\circ} = \\sqrt{100} = 10\\ \\text{N}$"
+    }
+   ],
+   "cards": [
+    {
+     "q": "Kuchning o‘lchov birligi",
+     "a": "Nyuton (N)"
+    },
+    {
+     "q": "Teng ta’sir etuvchi kuch",
+     "a": "Barcha kuchlarning vektor yig‘indisi"
+    },
+    {
+     "q": "Bir yo‘nalishdagi 5 N va 7 N kuchlar yig‘indisi",
+     "a": "12 N"
+    },
+    {
+     "q": "Qarama-qarshi yo‘nalgan 5 N va 7 N kuchlar yig‘indisi",
+     "a": "2 N"
+    },
+    {
+     "q": "O‘zaro perpendikulyar 3 N va 4 N kuchlar yig‘indisi",
+     "a": "5 N"
+    },
+    {
+     "q": "Kuchni o‘lchaydigan asbob",
+     "a": "Dinamometr"
+    },
+    {
+     "q": "Teng ta’sir etuvchi nolga teng bo‘lsa",
+     "a": "Jism tinch turadi yoki tekis harakat qiladi"
+    },
+    {
+     "q": "Burchak ostidagi kuchlarni qo‘shish qoidasi",
+     "a": "Parallelogramm qoidasi"
+    }
+   ],
+   "questions": [
+    {
+     "text": "Kuch qanday kattalik?",
+     "options": [
+      "Skalyar kattalik",
+      "Vektor kattalik",
+      "O‘lchamsiz kattalik",
+      "Faqat musbat son"
+     ],
+     "answer": 1,
+     "explanation": "Kuchning moduli ham, yo‘nalishi ham bor."
+    },
+    {
+     "text": "Jismga bir yo‘nalishda 6 N va 10 N kuchlar ta’sir qiladi. Teng ta’sir etuvchi nechaga teng?",
+     "options": [
+      "4 N",
+      "8 N",
+      "16 N",
+      "60 N"
+     ],
+     "answer": 2,
+     "explanation": "Bir yo‘nalishdagi kuchlar qo‘shiladi: 6 + 10 = 16 N."
+    },
+    {
+     "text": "Qarama-qarshi yo‘nalgan 20 N va 12 N kuchlarning teng ta’sir etuvchisi nechaga teng?",
+     "options": [
+      "8 N",
+      "32 N",
+      "16 N",
+      "240 N"
+     ],
+     "answer": 0,
+     "explanation": "Qarama-qarshi kuchlar ayiriladi: 20 − 12 = 8 N."
+    },
+    {
+     "text": "O‘zaro perpendikulyar 5 N va 12 N kuchlarning teng ta’sir etuvchisi nechaga teng?",
+     "options": [
+      "7 N",
+      "17 N",
+      "60 N",
+      "13 N"
+     ],
+     "answer": 3,
+     "explanation": "$\\sqrt{5^2 + 12^2} = 13$ N."
+    },
+    {
+     "text": "3 N va 4 N kuchlar teng ta’sir etuvchisining eng katta qiymati qancha bo‘lishi mumkin?",
+     "options": [
+      "5 N",
+      "7 N",
+      "12 N",
+      "1 N"
+     ],
+     "answer": 1,
+     "explanation": "Kuchlar bir yo‘nalishda bo‘lganda: 3 + 4 = 7 N."
+    },
+    {
+     "text": "3 N va 4 N kuchlar teng ta’sir etuvchisining eng kichik qiymati qancha bo‘lishi mumkin?",
+     "options": [
+      "0 N",
+      "5 N",
+      "1 N",
+      "7 N"
+     ],
+     "answer": 2,
+     "explanation": "Kuchlar qarama-qarshi bo‘lganda: 4 − 3 = 1 N."
+    },
+    {
+     "text": "Jismga ta’sir etuvchi kuchlarning teng ta’sir etuvchisi nolga teng. Jism qanday harakat qiladi?",
+     "options": [
+      "Tinch turadi yoki to‘g‘ri chiziqli tekis harakat qiladi",
+      "Tezlanish bilan harakat qiladi",
+      "Faqat tinch turadi",
+      "Aylana bo‘ylab harakat qiladi"
+     ],
+     "answer": 0,
+     "explanation": "Nyutonning birinchi qonuni."
+    },
+    {
+     "text": "Massasi 4 kg jismga bir yo‘nalishda 6 N va 2 N kuchlar ta’sir qiladi. Tezlanish nechaga teng?",
+     "options": [
+      "1 m/s²",
+      "0,5 m/s²",
+      "8 m/s²",
+      "2 m/s²"
+     ],
+     "answer": 3,
+     "explanation": "$a = R/m = 8/4 = 2$ m/s²."
+    },
+    {
+     "text": "Kuch qaysi asbob bilan o‘lchanadi?",
+     "options": [
+      "Barometr",
+      "Dinamometr",
+      "Spidometr",
+      "Ampermetr"
+     ],
+     "answer": 1,
+     "explanation": ""
+    },
+    {
+     "text": "Har biri 10 N bo‘lgan ikki kuch orasidagi burchak $60^\\circ$. Teng ta’sir etuvchi taxminan nechaga teng?",
+     "options": [
+      "10 N",
+      "14,1 N",
+      "17,3 N",
+      "20 N"
+     ],
+     "answer": 2,
+     "explanation": "$\\sqrt{100 + 100 + 2\\cdot100\\cdot0{,}5} = \\sqrt{300} \\approx 17{,}3$ N."
+    }
+   ]
+  },
+  "2": {
+   "slides": [
+    {
+     "kind": "title",
+     "title": "Markazga intilma kuch",
+     "points": [
+      "Fizika · 10-sinf",
+      "Bugun bilib olamiz: jismni aylana bo‘ylab harakatlantiruvchi kuch qayerdan paydo bo‘ladi?"
+     ],
+     "formula": "",
+     "note": ""
+    },
+    {
+     "kind": "question",
+     "title": "O‘ylab ko‘ring",
+     "points": [
+      "Avtobus keskin burilganda yo‘lovchilar nega chetga og‘adi?",
+      "Ipga bog‘langan toshni aylantiryapsiz. Ip uzilsa, tosh qayoqqa uchadi?"
+     ],
+     "formula": "",
+     "note": ""
+    },
+    {
+     "kind": "content",
+     "title": "Aylana bo‘ylab tekis harakat",
+     "points": [
+      "Tezlikning moduli o‘zgarmaydi, yo‘nalishi esa uzluksiz o‘zgaradi",
+      "Tezlik o‘zgargani uchun tezlanish bor",
+      "Bu tezlanish aylana markaziga yo‘nalgan: markazga intilma tezlanish"
+     ],
+     "formula": "",
+     "note": ""
+    },
+    {
+     "kind": "formula",
+     "title": "Markazga intilma tezlanish",
+     "points": [
+      "$v$ — chiziqli tezlik, $R$ — aylana radiusi",
+      "$\\omega$ — burchak tezlik, $v = \\omega R$"
+     ],
+     "formula": "$a = \\dfrac{v^2}{R} = \\omega^2 R$",
+     "note": ""
+    },
+    {
+     "kind": "formula",
+     "title": "Markazga intilma kuch",
+     "points": [
+      "Har doim aylana markaziga yo‘nalgan",
+      "Bu yangi turdagi kuch emas: jismga ta’sir etuvchi kuchlarning teng ta’sir etuvchisi",
+      "Tezlik 2 marta ortsa, kuch 4 marta ortadi"
+     ],
+     "formula": "$F = \\dfrac{mv^2}{R} = m\\omega^2 R$",
+     "note": ""
+    },
+    {
+     "kind": "content",
+     "title": "Bu kuchni nima hosil qiladi?",
+     "points": [
+      "Ipga bog‘langan tosh: ipning taranglik kuchi",
+      "Burilayotgan avtomobil: g‘ildirak va yo‘l orasidagi ishqalanish kuchi",
+      "Yer atrofidagi yo‘ldosh: Yerning tortishish kuchi"
+     ],
+     "formula": "",
+     "note": ""
+    },
+    {
+     "kind": "example",
+     "title": "Masala",
+     "points": [
+      "Berilgan: $m = 1000\\ \\text{kg}$, $R = 50\\ \\text{m}$, $v = 10\\ \\text{m/s}$",
+      "Yechish: $F = \\dfrac{mv^2}{R} = \\dfrac{1000 \\cdot 100}{50}$",
+      "Javob: $F = 2000\\ \\text{N}$"
+     ],
+     "formula": "",
+     "note": ""
+    },
+    {
+     "kind": "summary",
+     "title": "Xulosa",
+     "points": [
+      "Aylana bo‘ylab harakatda tezlanish markazga yo‘nalgan: $a = v^2/R$",
+      "Markazga intilma kuch: $F = mv^2/R$",
+      "Uni taranglik, ishqalanish yoki tortishish kuchi hosil qiladi",
+      "Kuch yo‘qolsa, jism urinma bo‘ylab to‘g‘ri chiziqli harakat qiladi"
+     ],
+     "formula": "",
+     "note": ""
+    }
+   ],
+   "handout": [
+    {
+     "task": "Massasi 0,5 kg tosh 1 m uzunlikdagi ipda 4 m/s tezlik bilan aylanmoqda. Markazga intilma kuchni toping.",
+     "answer": "$F = \\dfrac{0{,}5 \\cdot 16}{1} = 8\\ \\text{N}$"
+    },
+    {
+     "task": "Avtomobil radiusi 100 m bo‘lgan burilishdan 20 m/s tezlik bilan o‘tmoqda. Markazga intilma tezlanishni toping.",
+     "answer": "$a = \\dfrac{400}{100} = 4\\ \\text{m/s}^2$"
+    },
+    {
+     "task": "Massasi 1200 kg avtomobil radiusi 60 m burilishdan 15 m/s tezlikda o‘tmoqda. Markazga intilma kuchni toping.",
+     "answer": "$F = \\dfrac{1200 \\cdot 225}{60} = 4500\\ \\text{N}$"
+    },
+    {
+     "task": "Jismning tezligi 2 marta ortdi, radius o‘zgarmadi. Markazga intilma kuch qanday o‘zgaradi?",
+     "answer": "4 marta ortadi, chunki $F \\sim v^2$."
+    },
+    {
+     "task": "Ishqalanish koeffitsiyenti 0,4, burilish radiusi 40 m. Avtomobil sirpanmasdan qanday eng katta tezlikda o‘ta oladi? ($g = 10\\ \\text{m/s}^2$)",
+     "answer": "$v = \\sqrt{\\mu g R} = \\sqrt{160} \\approx 12{,}6\\ \\text{m/s}$"
+    }
+   ],
+   "cards": [
+    {
+     "q": "Markazga intilma tezlanish formulasi",
+     "a": "$a = v^2/R$"
+    },
+    {
+     "q": "Markazga intilma kuch formulasi",
+     "a": "$F = mv^2/R$"
+    },
+    {
+     "q": "Markazga intilma kuchning yo‘nalishi",
+     "a": "Aylana markaziga"
+    },
+    {
+     "q": "Tezlik 2 marta ortsa, kuch",
+     "a": "4 marta ortadi"
+    },
+    {
+     "q": "Radius 2 marta ortsa (tezlik o‘zgarmasa), kuch",
+     "a": "2 marta kamayadi"
+    },
+    {
+     "q": "Burilishda avtomobilni ushlab turadigan kuch",
+     "a": "Ishqalanish kuchi"
+    },
+    {
+     "q": "Ip uzilsa, tosh qanday harakatlanadi?",
+     "a": "Urinma bo‘ylab to‘g‘ri chiziqda"
+    },
+    {
+     "q": "Yo‘ldoshni orbitada ushlab turadigan kuch",
+     "a": "Yerning tortishish kuchi"
+    }
+   ],
+   "questions": [
+    {
+     "text": "Markazga intilma kuch qayoqqa yo‘nalgan?",
+     "options": [
+      "Urinma bo‘ylab",
+      "Aylana markaziga",
+      "Markazdan tashqariga",
+      "Tezlik yo‘nalishida"
+     ],
+     "answer": 1,
+     "explanation": ""
+    },
+    {
+     "text": "Markazga intilma kuch formulasini ko‘rsating.",
+     "options": [
+      "$F = mv^2/R$",
+      "$F = mvR$",
+      "$F = mR/v^2$",
+      "$F = mv/R$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Massasi 2 kg jism radiusi 1,5 m aylana bo‘ylab 3 m/s tezlik bilan harakatlanmoqda. Markazga intilma kuch nechaga teng?",
+     "options": [
+      "4 N",
+      "6 N",
+      "12 N",
+      "27 N"
+     ],
+     "answer": 2,
+     "explanation": "$F = 2 \\cdot 9 / 1{,}5 = 12$ N."
+    },
+    {
+     "text": "Tezlik 3 marta ortsa, markazga intilma kuch qanday o‘zgaradi?",
+     "options": [
+      "3 marta ortadi",
+      "6 marta ortadi",
+      "O‘zgarmaydi",
+      "9 marta ortadi"
+     ],
+     "answer": 3,
+     "explanation": "Kuch tezlik kvadratiga proporsional."
+    },
+    {
+     "text": "Aylana bo‘ylab tekis harakatda qaysi kattalik o‘zgarmaydi?",
+     "options": [
+      "Tezlikning yo‘nalishi",
+      "Tezlikning moduli",
+      "Tezlanishning yo‘nalishi",
+      "Jismning koordinatasi"
+     ],
+     "answer": 1,
+     "explanation": ""
+    },
+    {
+     "text": "Avtomobil burilayotganda markazga intilma kuch vazifasini qaysi kuch bajaradi?",
+     "options": [
+      "Og‘irlik kuchi",
+      "Havoning qarshilik kuchi",
+      "Ishqalanish kuchi",
+      "Dvigatelning tortish kuchi"
+     ],
+     "answer": 2,
+     "explanation": ""
+    },
+    {
+     "text": "Jism radiusi 20 m aylana bo‘ylab 10 m/s tezlik bilan harakatlanmoqda. Markazga intilma tezlanish nechaga teng?",
+     "options": [
+      "5 m/s²",
+      "2 m/s²",
+      "0,5 m/s²",
+      "200 m/s²"
+     ],
+     "answer": 0,
+     "explanation": "$a = 100/20 = 5$ m/s²."
+    },
+    {
+     "text": "Aylantirilayotgan toshning ipi uzilsa, tosh qanday harakatlanadi?",
+     "options": [
+      "Markazga qarab",
+      "Aylana bo‘ylab davom etadi",
+      "Markazdan radius bo‘ylab uzoqlashadi",
+      "Urinma bo‘ylab to‘g‘ri chiziqda"
+     ],
+     "answer": 3,
+     "explanation": "Kuch yo‘qolgach, jism inersiya bo‘yicha harakat qiladi."
+    }
+   ]
+  },
+  "3": {
+   "slides": [
+    {
+     "kind": "title",
+     "title": "Gravitatsiya maydonida harakat",
+     "points": [
+      "Fizika · 10-sinf",
+      "Bugun bilib olamiz: tushayotgan, otilgan va orbitadagi jismlar qanday harakatlanadi?"
+     ],
+     "formula": "",
+     "note": ""
+    },
+    {
+     "kind": "question",
+     "title": "O‘ylab ko‘ring",
+     "points": [
+      "Bir xil balandlikdan bitta shar qo‘yib yuborildi, ikkinchisi gorizontal otildi. Qaysi biri yerga oldin tushadi?"
+     ],
+     "formula": "",
+     "note": "Javob 5-slaydda."
+    },
+    {
+     "kind": "content",
+     "title": "Erkin tushish",
+     "points": [
+      "Jism faqat og‘irlik kuchi ta’sirida harakatlanadi",
+      "Tezlanish pastga yo‘nalgan: $g \\approx 9{,}8\\ \\text{m/s}^2$",
+      "Havo qarshiligi hisobga olinmasa, tezlanish jism massasiga bog‘liq emas"
+     ],
+     "formula": "",
+     "note": ""
+    },
+    {
+     "kind": "formula",
+     "title": "Vertikal harakat",
+     "points": [
+      "Yuqoriga otilgan jism: $v = v_0 - gt$",
+      "Ko‘tarilish vaqti: $t = \\dfrac{v_0}{g}$",
+      "Eng katta balandlik: $H = \\dfrac{v_0^2}{2g}$"
+     ],
+     "formula": "$v = gt, \\qquad h = \\dfrac{gt^2}{2}$",
+     "note": ""
+    },
+    {
+     "kind": "content",
+     "title": "Gorizontal otilgan jism",
+     "points": [
+      "Gorizontal yo‘nalishda tekis harakat: $x = v_0 t$",
+      "Vertikal yo‘nalishda erkin tushish: $y = \\dfrac{gt^2}{2}$",
+      "Trayektoriya — parabola",
+      "Tushish vaqti faqat balandlikka bog‘liq: ikkala shar bir vaqtda tushadi"
+     ],
+     "formula": "",
+     "note": ""
+    },
+    {
+     "kind": "formula",
+     "title": "Birinchi kosmik tezlik",
+     "points": [
+      "Shu tezlikda jism Yer atrofida aylana orbita bo‘ylab harakatlanadi",
+      "Tortishish kuchi markazga intilma kuch vazifasini bajaradi: $mg = \\dfrac{mv^2}{R}$",
+      "$R$ — Yer radiusi, taxminan 6400 km"
+     ],
+     "formula": "$v_1 = \\sqrt{gR} \\approx 7{,}9\\ \\text{km/s}$",
+     "note": ""
+    },
+    {
+     "kind": "example",
+     "title": "Masala",
+     "points": [
+      "Berilgan: $h = 20\\ \\text{m}$, gorizontal tezlik $v_0 = 15\\ \\text{m/s}$, $g = 10\\ \\text{m/s}^2$",
+      "Yechish: $t = \\sqrt{\\dfrac{2h}{g}} = 2\\ \\text{s}$, $x = v_0 t$",
+      "Javob: jism 30 m uzoqlikka tushadi"
+     ],
+     "formula": "",
+     "note": ""
+    },
+    {
+     "kind": "summary",
+     "title": "Xulosa",
+     "points": [
+      "Erkin tushish: $v = gt$, $h = gt^2/2$",
+      "Gorizontal otilgan jism parabola bo‘ylab harakatlanadi",
+      "Tushish vaqti gorizontal tezlikka bog‘liq emas",
+      "Birinchi kosmik tezlik: taxminan 7,9 km/s"
+     ],
+     "formula": "",
+     "note": ""
+    }
+   ],
+   "handout": [
+    {
+     "task": "Jism 45 m balandlikdan erkin tushmoqda. Tushish vaqtini toping. ($g = 10\\ \\text{m/s}^2$)",
+     "answer": "$t = \\sqrt{2h/g} = \\sqrt{9} = 3\\ \\text{s}$"
+    },
+    {
+     "task": "Shu jismning yerga urilish paytidagi tezligini toping.",
+     "answer": "$v = gt = 30\\ \\text{m/s}$"
+    },
+    {
+     "task": "Jism 20 m/s tezlik bilan tik yuqoriga otildi. Ko‘tarilish vaqti va eng katta balandlikni toping. ($g = 10\\ \\text{m/s}^2$)",
+     "answer": "$t = v_0/g = 2\\ \\text{s}$, $H = v_0^2/(2g) = 20\\ \\text{m}$"
+    },
+    {
+     "task": "Jism 80 m balandlikdan 10 m/s tezlik bilan gorizontal otildi. U qancha uzoqlikka tushadi? ($g = 10\\ \\text{m/s}^2$)",
+     "answer": "$t = \\sqrt{2 \\cdot 80/10} = 4\\ \\text{s}$, $x = 10 \\cdot 4 = 40\\ \\text{m}$"
+    },
+    {
+     "task": "$g = 10\\ \\text{m/s}^2$ va $R = 6400\\ \\text{km}$ deb olib, birinchi kosmik tezlikni hisoblang.",
+     "answer": "$v_1 = \\sqrt{gR} = \\sqrt{10 \\cdot 6{,}4 \\cdot 10^6} = 8000\\ \\text{m/s} = 8\\ \\text{km/s}$"
+    }
+   ],
+   "cards": [
+    {
+     "q": "Erkin tushish tezlanishi",
+     "a": "$g \\approx 9{,}8\\ \\text{m/s}^2$"
+    },
+    {
+     "q": "Erkin tushishda bosib o‘tilgan yo‘l",
+     "a": "$h = gt^2/2$"
+    },
+    {
+     "q": "Gorizontal otilgan jism trayektoriyasi",
+     "a": "Parabola"
+    },
+    {
+     "q": "Birinchi kosmik tezlik",
+     "a": "Taxminan 7,9 km/s"
+    },
+    {
+     "q": "Yuqoriga otilgan jismning eng yuqori nuqtadagi tezligi",
+     "a": "Nolga teng"
+    },
+    {
+     "q": "Eng katta ko‘tarilish balandligi",
+     "a": "$H = v_0^2/(2g)$"
+    },
+    {
+     "q": "Erkin tushish tezlanishi massaga bog‘liqmi?",
+     "a": "Yo‘q"
+    },
+    {
+     "q": "Gorizontal otilgan jismning tushish vaqti nimaga bog‘liq?",
+     "a": "Faqat balandlikka"
+    }
+   ],
+   "questions": [
+    {
+     "text": "Yer sirti yaqinida erkin tushish tezlanishi taxminan nechaga teng?",
+     "options": [
+      "1,6 m/s²",
+      "9,8 m/s²",
+      "6,67 m/s²",
+      "98 m/s²"
+     ],
+     "answer": 1,
+     "explanation": ""
+    },
+    {
+     "text": "Jism tinch holatdan 2 s erkin tushdi. U qancha yo‘l bosdi? ($g = 10$ m/s²)",
+     "options": [
+      "10 m",
+      "40 m",
+      "20 m",
+      "5 m"
+     ],
+     "answer": 2,
+     "explanation": "$h = gt^2/2 = 10 \\cdot 4/2 = 20$ m."
+    },
+    {
+     "text": "Jism 30 m/s tezlik bilan tik yuqoriga otildi. U necha sekundda eng yuqori nuqtaga yetadi? ($g = 10$ m/s²)",
+     "options": [
+      "3 s",
+      "6 s",
+      "1,5 s",
+      "30 s"
+     ],
+     "answer": 0,
+     "explanation": "$t = v_0/g = 3$ s."
+    },
+    {
+     "text": "Gorizontal otilgan jism qanday chiziq bo‘ylab harakatlanadi?",
+     "options": [
+      "To‘g‘ri chiziq",
+      "Aylana",
+      "Ellips",
+      "Parabola"
+     ],
+     "answer": 3,
+     "explanation": ""
+    },
+    {
+     "text": "Bir xil balandlikdan bir shar qo‘yib yuborildi, ikkinchisi gorizontal otildi. Qaysi biri oldin tushadi?",
+     "options": [
+      "Qo‘yib yuborilgani",
+      "Ikkalasi bir vaqtda",
+      "Gorizontal otilgani",
+      "Og‘irrog‘i"
+     ],
+     "answer": 1,
+     "explanation": "Vertikal harakat ikkalasida bir xil."
+    },
+    {
+     "text": "Birinchi kosmik tezlik taxminan nechaga teng?",
+     "options": [
+      "3,1 km/s",
+      "11,2 km/s",
+      "7,9 km/s",
+      "16,7 km/s"
+     ],
+     "answer": 2,
+     "explanation": ""
+    },
+    {
+     "text": "Tik yuqoriga otilgan jism eng yuqori nuqtada qanday holatda bo‘ladi?",
+     "options": [
+      "Tezligi nol, tezlanishi $g$",
+      "Tezligi ham, tezlanishi ham nol",
+      "Tezligi eng katta, tezlanishi nol",
+      "Tezligi $g$ ga teng"
+     ],
+     "answer": 0,
+     "explanation": "Tezlanish butun harakat davomida $g$ ga teng."
+    },
+    {
+     "text": "Jism 5 m balandlikdan 4 m/s tezlik bilan gorizontal otildi. U qancha uzoqlikka tushadi? ($g = 10$ m/s²)",
+     "options": [
+      "2 m",
+      "5 m",
+      "20 m",
+      "4 m"
+     ],
+     "answer": 3,
+     "explanation": "$t = 1$ s, $x = 4 \\cdot 1 = 4$ m."
+    }
+   ]
+  }
+ }
+}
