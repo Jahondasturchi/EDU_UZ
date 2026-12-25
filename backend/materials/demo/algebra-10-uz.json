@@ -1,0 +1,3516 @@
+{
+ "subject": "algebra",
+ "grade": 10,
+ "language": "uz",
+ "lessons": {
+  "1": {
+   "slides": [
+    {
+     "kind": "title",
+     "title": "Kvadrat funksiya va uning grafigi",
+     "points": [
+      "Algebra · 10-sinf · Takrorlash",
+      "Favvora suvi, otilgan to‘p, ko‘prik arkasi — barchasi parabola"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "Ta’rif",
+     "points": [
+      "$y = ax^2 + bx + c$, bu yerda $a \\ne 0$",
+      "Grafigi — parabola",
+      "$a > 0$: tarmoqlari yuqoriga, $a < 0$: pastga"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "x^2",
+        "label": "a = 1"
+       },
+       {
+        "fn": "-x^2",
+        "label": "a = −1"
+       },
+       {
+        "fn": "0.3*x^2",
+        "label": "a = 0,3"
+       }
+      ],
+      "x": [
+       -4,
+       4
+      ],
+      "xlabel": "x",
+      "ylabel": "y",
+      "caption": "a koeffitsiyenti parabola yo‘nalishi va kengligini belgilaydi",
+      "y": [
+       -8,
+       8
+      ]
+     }
+    },
+    {
+     "kind": "formula",
+     "title": "Parabola uchi",
+     "points": [
+      "Uchining abssissasi: $x_0 = -\\dfrac{b}{2a}$",
+      "Ordinatasi: $y_0 = y(x_0) = -\\dfrac{D}{4a}$",
+      "Simmetriya o‘qi: $x = x_0$"
+     ],
+     "formula": "x_0 = -\\dfrac{b}{2a}, \\quad y_0 = c - \\dfrac{b^2}{4a}",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "x^2-4*x+3",
+        "label": "y = x² − 4x + 3"
+       }
+      ],
+      "x": [
+       -1,
+       5
+      ],
+      "xlabel": "x",
+      "ylabel": "y",
+      "caption": "Uchi (2; −1), simmetriya o‘qi x = 2"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Nollari va diskriminant",
+     "points": [
+      "$D = b^2 - 4ac$",
+      "$D > 0$: ikki nol, $D = 0$: bitta, $D < 0$: nollar yo‘q",
+      "$x_{1,2} = \\dfrac{-b \\pm \\sqrt{D}}{2a}$"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "x^2-1",
+        "label": "D > 0"
+       },
+       {
+        "fn": "x^2",
+        "label": "D = 0"
+       },
+       {
+        "fn": "x^2+1",
+        "label": "D < 0"
+       }
+      ],
+      "x": [
+       -3,
+       3
+      ],
+      "xlabel": "x",
+      "ylabel": "y",
+      "caption": "Diskriminant ishorasi Ox o‘qi bilan kesishishlar sonini belgilaydi",
+      "y": [
+       -2,
+       6
+      ]
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Grafikni siljitish",
+     "points": [
+      "$y = a(x - m)^2 + n$ — uchi $(m; n)$ nuqtada",
+      "$m$ — o‘ngga/chapga, $n$ — yuqoriga/pastga siljish",
+      "To‘la kvadrat ajratish orqali shu ko‘rinishga keltiriladi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "x^2",
+        "label": "y = x²"
+       },
+       {
+        "fn": "(x-2)^2",
+        "label": "o‘ngga 2"
+       },
+       {
+        "fn": "(x-2)^2-3",
+        "label": "va pastga 3"
+       }
+      ],
+      "x": [
+       -3,
+       5
+      ],
+      "xlabel": "x",
+      "ylabel": "y",
+      "caption": "Parabolani parallel ko‘chirish",
+      "y": [
+       -4,
+       8
+      ]
+     }
+    },
+    {
+     "kind": "example",
+     "title": "Misol",
+     "points": [
+      "$y = x^2 - 6x + 5$",
+      "$x_0 = 3$, $y_0 = 9 - 18 + 5 = -4$; nollari $x = 1$ va $x = 5$",
+      "$Oy$ bilan kesishish: $(0; 5)$. Eng kichik qiymat: $-4$"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "x^2-6*x+5",
+        "label": "y = x² − 6x + 5"
+       }
+      ],
+      "x": [
+       -1,
+       7
+      ],
+      "xlabel": "x",
+      "ylabel": "y",
+      "caption": "Uchi (3; −4), nollari 1 va 5"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Xossalari ($a > 0$)",
+     "points": [
+      "$x < x_0$ da kamayadi, $x > x_0$ da o‘sadi",
+      "Eng kichik qiymati $y_0$, eng kattasi yo‘q",
+      "Qiymatlar sohasi: $[y_0; +\\infty)$"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "surface",
+      "fn": "x^2+y^2",
+      "range": [
+       -2,
+       2
+      ],
+      "caption": "Paraboloid: parabolaning fazodagi «qarindoshi»"
+     }
+    },
+    {
+     "kind": "summary",
+     "title": "Xulosa",
+     "points": [
+      "Uchi: $x_0 = -b/(2a)$",
+      "$D$ nollar sonini belgilaydi",
+      "$a$ ishorasi tarmoqlar yo‘nalishini belgilaydi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    }
+   ],
+   "worksheet": [
+    {
+     "kind": "calc",
+     "title": "Parabola uchini toping",
+     "intro": "",
+     "items": [
+      {
+       "task": "$y = x^2 - 4x + 1$",
+       "answer": "$(2; -3)$"
+      },
+      {
+       "task": "$y = -x^2 + 6x - 5$",
+       "answer": "$(3; 4)$"
+      },
+      {
+       "task": "$y = 2x^2 + 8x$",
+       "answer": "$(-2; -8)$"
+      }
+     ]
+    },
+    {
+     "kind": "calc",
+     "title": "Nollarini toping",
+     "intro": "",
+     "items": [
+      {
+       "task": "$y = x^2 - 5x + 6$",
+       "answer": "2 va 3"
+      },
+      {
+       "task": "$y = x^2 - 9$",
+       "answer": "$\\pm 3$"
+      },
+      {
+       "task": "$y = x^2 + 2x + 5$",
+       "answer": "Nollari yo‘q ($D = -16$)"
+      }
+     ]
+    },
+    {
+     "kind": "truefalse",
+     "title": "To‘g‘ri yoki noto‘g‘ri?",
+     "intro": "",
+     "items": [
+      {
+       "task": "$y = -3x^2 + 1$ parabolasining tarmoqlari pastga yo‘nalgan.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "$D < 0$ bo‘lsa, parabola $Ox$ o‘qini ikki nuqtada kesadi.",
+       "answer": "",
+       "truth": false
+      },
+      {
+       "task": "$y = (x-1)^2 + 2$ ning uchi $(1; 2)$.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "$y = x^2 + 4$ ning eng kichik qiymati 0.",
+       "answer": "",
+       "truth": false
+      }
+     ]
+    },
+    {
+     "kind": "draw",
+     "title": "Grafik chizing",
+     "intro": "",
+     "items": [
+      {
+       "task": "$y = x^2 - 2x - 3$ grafigini chizing: uchi, nollari, $Oy$ bilan kesishish nuqtasini belgilang.",
+       "answer": "Uchi (1; −4), nollari −1 va 3, (0; −3)"
+      }
+     ]
+    },
+    {
+     "kind": "life",
+     "title": "Hayotiy masalalar",
+     "intro": "",
+     "items": [
+      {
+       "task": "To‘p balandligi $h = 20t - 5t^2$. Eng katta balandlik?",
+       "answer": "20 m ($t = 2$ s da)"
+      },
+      {
+       "task": "Perimetri 40 m to‘g‘ri to‘rtburchak maydonning eng katta yuzi?",
+       "answer": "100 m² (kvadrat)"
+      },
+      {
+       "task": "Foyda $P = -x^2 + 10x - 9$ (ming so‘m). Qaysi $x$ da foyda eng katta?",
+       "answer": "$x = 5$, $P = 16$"
+      }
+     ]
+    },
+    {
+     "kind": "logic",
+     "title": "Mantiqiy savollar",
+     "intro": "",
+     "items": [
+      {
+       "task": "Parabola $(1; 0)$ va $(5; 0)$ dan o‘tadi. Simmetriya o‘qi?",
+       "answer": "$x = 3$"
+      },
+      {
+       "task": "$y = x^2 + bx + 4$ $Ox$ ga urinadi. $b = ?$",
+       "answer": "$\\pm 4$"
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "q": "Kvadrat funksiya grafigi",
+     "a": "Parabola"
+    },
+    {
+     "q": "Uch abssissasi",
+     "a": "$-b/(2a)$"
+    },
+    {
+     "q": "Diskriminant",
+     "a": "$b^2 - 4ac$"
+    },
+    {
+     "q": "$a < 0$ bo‘lsa",
+     "a": "Tarmoqlar pastga"
+    },
+    {
+     "q": "$D = 0$",
+     "a": "Bitta nol"
+    },
+    {
+     "q": "$y = a(x-m)^2+n$ uchi",
+     "a": "$(m; n)$"
+    },
+    {
+     "q": "$Oy$ bilan kesishish",
+     "a": "$(0; c)$"
+    },
+    {
+     "q": "Simmetriya o‘qi",
+     "a": "$x = x_0$"
+    }
+   ],
+   "terms": [
+    "parabola",
+    "funksiya",
+    "grafik",
+    "diskriminant",
+    "simmetriya",
+    "koeffitsiyent",
+    "kvadrat",
+    "abssissa",
+    "ordinata",
+    "ildiz"
+   ],
+   "questions": [
+    {
+     "text": "$y = x^2 - 6x + 8$ parabolasining uchi?",
+     "options": [
+      "$(3; -1)$",
+      "$(-3; 35)$",
+      "$(6; 8)$",
+      "$(3; 1)$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$y = x^2 - 7x + 10$ funksiyaning nollari?",
+     "options": [
+      "2 va 5",
+      "−2 va −5",
+      "1 va 10",
+      "3 va 4"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$y = -2x^2 + 3$ parabolasining tarmoqlari qayerga yo‘nalgan?",
+     "options": [
+      "Pastga",
+      "Yuqoriga",
+      "O‘ngga",
+      "Chapga"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$y = x^2 + 2x + 3$ ning diskriminanti?",
+     "options": [
+      "−8",
+      "16",
+      "8",
+      "−16"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$D < 0$ bo‘lsa, parabola $Ox$ o‘qini necha nuqtada kesadi?",
+     "options": [
+      "Kesmaydi",
+      "1",
+      "2",
+      "3"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$y = (x + 2)^2 - 5$ ning uchi?",
+     "options": [
+      "$(-2; -5)$",
+      "$(2; -5)$",
+      "$(-2; 5)$",
+      "$(2; 5)$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$y = x^2 - 4x + 7$ ning eng kichik qiymati?",
+     "options": [
+      "3",
+      "7",
+      "−4",
+      "2"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$y = -x^2 + 4x$ ning eng katta qiymati?",
+     "options": [
+      "4",
+      "2",
+      "0",
+      "8"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$y = 3x^2 - 12x + 1$ ning simmetriya o‘qi?",
+     "options": [
+      "$x = 2$",
+      "$x = -2$",
+      "$x = 4$",
+      "$x = 12$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$y = x^2 - 5x + 6$ grafigi $Oy$ o‘qini qaysi nuqtada kesadi?",
+     "options": [
+      "$(0; 6)$",
+      "$(6; 0)$",
+      "$(0; -5)$",
+      "$(0; 1)$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$y = x^2 - 2x - 8$ qaysi oraliqda kamayadi?",
+     "options": [
+      "$(-\\infty; 1]$",
+      "$[1; +\\infty)$",
+      "$[-2; 4]$",
+      "$(-\\infty; -8]$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$y = x^2$ grafigini 3 birlik o‘ngga siljitsak?",
+     "options": [
+      "$y = (x - 3)^2$",
+      "$y = (x + 3)^2$",
+      "$y = x^2 - 3$",
+      "$y = x^2 + 3$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$y = x^2$ grafigini 2 birlik pastga siljitsak?",
+     "options": [
+      "$y = x^2 - 2$",
+      "$y = x^2 + 2$",
+      "$y = (x - 2)^2$",
+      "$y = (x + 2)^2$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$y = x^2 + 6x + 9$ ning nechta noli bor?",
+     "options": [
+      "1 ta",
+      "2 ta",
+      "Yo‘q",
+      "3 ta"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$y = 2x^2 - 8$ ning nollari?",
+     "options": [
+      "$\\pm 2$",
+      "$\\pm 4$",
+      "0 va 4",
+      "$\\pm 8$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Parabola nollari −1 va 5. Uchining abssissasi?",
+     "options": [
+      "2",
+      "3",
+      "4",
+      "−3"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$y = x^2 - 4x + 3$ ning qiymatlar sohasi?",
+     "options": [
+      "$[-1; +\\infty)$",
+      "$[3; +\\infty)$",
+      "$(-\\infty; -1]$",
+      "$[2; +\\infty)$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$y = ax^2 + bx + c$ da $a$ ning moduli ortsa, parabola…",
+     "options": [
+      "torayadi",
+      "kengayadi",
+      "o‘zgarmaydi",
+      "pastga siljiydi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$y = -x^2 + 2x + 3$ funksiya qaysi oraliqda musbat?",
+     "options": [
+      "$(-1; 3)$",
+      "$(-\\infty; -1)$",
+      "$(3; +\\infty)$",
+      "$(-3; 1)$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$h = 30t - 5t^2$ bo‘lsa, eng katta balandlik?",
+     "options": [
+      "45 m",
+      "30 m",
+      "90 m",
+      "15 m"
+     ],
+     "answer": 0,
+     "explanation": ""
+    }
+   ]
+  },
+  "3": {
+   "slides": [
+    {
+     "kind": "title",
+     "title": "Kvadrat tengsizlik va uning yechimi",
+     "points": [
+      "Algebra · 10-sinf · Takrorlash",
+      "Parabola qayerda $Ox$ o‘qidan yuqorida, qayerda pastda?"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "Ta’rif",
+     "points": [
+      "$ax^2 + bx + c > 0$ ($<$, $\\ge$, $\\le$), $a \\ne 0$",
+      "Yechish — tengsizlikni qanoatlantiruvchi barcha $x$ larni topish",
+      "Javob oraliq yoki oraliqlar birlashmasi ko‘rinishida yoziladi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "Grafik usul",
+     "points": [
+      "1. Ildizlarni toping",
+      "2. Parabola tarmoqlari yo‘nalishini aniqlang",
+      "3. Grafik $Ox$ dan yuqorida ($>0$) yoki pastda ($<0$) bo‘lgan oraliqni yozing"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "x^2-4*x+3",
+        "label": "y = x² − 4x + 3"
+       }
+      ],
+      "x": [
+       -1,
+       5
+      ],
+      "xlabel": "x",
+      "ylabel": "y",
+      "caption": "y < 0: (1; 3) oralig‘ida; y > 0: undan tashqarida"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Oraliqlar usuli",
+     "points": [
+      "Ko‘paytuvchilarga ajrating: $a(x - x_1)(x - x_2)$",
+      "Ildizlarni sonlar o‘qida belgilang",
+      "Har bir oraliqda ishorani aniqlang: o‘ngdan boshlab $+\\,-\\,+$ ($a > 0$)"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "numberline",
+      "range": [
+       -1,
+       5
+      ],
+      "marks": [
+       {
+        "at": 1,
+        "label": "1"
+       },
+       {
+        "at": 3,
+        "label": "3"
+       }
+      ],
+      "intervals": [
+       [
+        1,
+        3
+       ]
+      ],
+      "caption": "Ildizlar sonlar o‘qini uch oraliqqa bo‘ladi: +, −, +"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Diskriminantga ko‘ra holatlar ($a > 0$)",
+     "points": [
+      "$D > 0$: $ax^2+bx+c > 0$ yechimi $(-\\infty; x_1) \\cup (x_2; +\\infty)$",
+      "$D = 0$: $> 0$ yechimi $x \\ne x_0$; $< 0$ yechimi yo‘q",
+      "$D < 0$: $> 0$ barcha $x$ uchun; $< 0$ yechimi yo‘q"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "x^2-1",
+        "label": "D > 0"
+       },
+       {
+        "fn": "x^2",
+        "label": "D = 0"
+       },
+       {
+        "fn": "x^2+1",
+        "label": "D < 0"
+       }
+      ],
+      "x": [
+       -3,
+       3
+      ],
+      "xlabel": "x",
+      "ylabel": "y",
+      "caption": "Uch holat grafikda",
+      "y": [
+       -2,
+       6
+      ]
+     }
+    },
+    {
+     "kind": "example",
+     "title": "1-misol",
+     "points": [
+      "$x^2 - 5x + 6 \\le 0$",
+      "Ildizlar: 2 va 3, tarmoqlar yuqoriga",
+      "Javob: $[2; 3]$"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "x^2-5*x+6",
+        "label": "y = x² − 5x + 6"
+       }
+      ],
+      "x": [
+       0,
+       5
+      ],
+      "xlabel": "x",
+      "ylabel": "y",
+      "caption": "Parabola [2; 3] kesmada Ox dan pastda"
+     }
+    },
+    {
+     "kind": "example",
+     "title": "2-misol",
+     "points": [
+      "$-x^2 + 2x + 8 > 0$",
+      "$-1$ ga ko‘paytiramiz: $x^2 - 2x - 8 < 0$, ildizlar $-2$ va $4$",
+      "Javob: $(-2; 4)$"
+     ],
+     "formula": "",
+     "note": "−1 ga ko‘paytirganda tengsizlik belgisi almashadi.",
+     "visual": null
+    },
+    {
+     "kind": "summary",
+     "title": "Xulosa",
+     "points": [
+      "Ildizlar + parabola yo‘nalishi = yechim",
+      "Qat’iy tengsizlikda qavs yumaloq, noqat’iyda kvadrat",
+      "$D < 0$ da yechim yo hamma son, yo bo‘sh to‘plam"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    }
+   ],
+   "worksheet": [
+    {
+     "kind": "calc",
+     "title": "Tengsizlikni yeching",
+     "intro": "",
+     "items": [
+      {
+       "task": "$x^2 - 9 < 0$",
+       "answer": "$(-3; 3)$"
+      },
+      {
+       "task": "$x^2 - 3x - 4 \\ge 0$",
+       "answer": "$(-\\infty; -1] \\cup [4; +\\infty)$"
+      },
+      {
+       "task": "$x^2 - 6x + 9 > 0$",
+       "answer": "$x \\ne 3$"
+      }
+     ]
+    },
+    {
+     "kind": "calc",
+     "title": "Yana yeching",
+     "intro": "",
+     "items": [
+      {
+       "task": "$-x^2 + 4x - 3 \\ge 0$",
+       "answer": "$[1; 3]$"
+      },
+      {
+       "task": "$x^2 + x + 1 > 0$",
+       "answer": "Barcha haqiqiy sonlar"
+      },
+      {
+       "task": "$2x^2 - 8x \\le 0$",
+       "answer": "$[0; 4]$"
+      }
+     ]
+    },
+    {
+     "kind": "truefalse",
+     "title": "To‘g‘ri yoki noto‘g‘ri?",
+     "intro": "",
+     "items": [
+      {
+       "task": "$x^2 + 4 < 0$ tengsizlikning yechimi yo‘q.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "$x^2 > 4$ ning yechimi $x > 2$.",
+       "answer": "",
+       "truth": false
+      },
+      {
+       "task": "$(x-1)(x-5) < 0$ ning yechimi $(1; 5)$.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Tengsizlikni manfiy songa ko‘paytirganda belgisi saqlanadi.",
+       "answer": "",
+       "truth": false
+      }
+     ]
+    },
+    {
+     "kind": "find",
+     "title": "Butun yechimlar",
+     "intro": "",
+     "items": [
+      {
+       "task": "$x^2 - 4x < 0$ ning butun yechimlari soni?",
+       "answer": "3 ta (1, 2, 3)"
+      },
+      {
+       "task": "$x^2 \\le 16$ ning eng katta butun yechimi?",
+       "answer": "4"
+      },
+      {
+       "task": "$x^2 - 7x + 10 < 0$ ning butun yechimlari yig‘indisi?",
+       "answer": "7 (3 + 4)"
+      }
+     ]
+    },
+    {
+     "kind": "life",
+     "title": "Hayotiy masalalar",
+     "intro": "",
+     "items": [
+      {
+       "task": "To‘p balandligi $h = 20t - 5t^2$. Qachon to‘p 15 m dan balandda bo‘ladi?",
+       "answer": "$1 < t < 3$"
+      },
+      {
+       "task": "To‘g‘ri to‘rtburchakning bo‘yi enidan 2 m uzun, yuzi 24 m² dan kichik. Eni qanday bo‘lishi mumkin?",
+       "answer": "$0 < x < 4$"
+      }
+     ]
+    },
+    {
+     "kind": "logic",
+     "title": "Mantiqiy savollar",
+     "intro": "",
+     "items": [
+      {
+       "task": "$x^2 + bx + 9 > 0$ barcha $x$ uchun o‘rinli bo‘ladigan $b$ lar?",
+       "answer": "$-6 < b < 6$"
+      },
+      {
+       "task": "Yechimi $(-2; 5)$ bo‘lgan kvadrat tengsizlik tuzing.",
+       "answer": "$(x+2)(x-5) < 0$"
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "q": "$x^2 < a^2$ yechimi",
+     "a": "$(-a; a)$"
+    },
+    {
+     "q": "$x^2 > a^2$ yechimi",
+     "a": "$|x| > a$"
+    },
+    {
+     "q": "Qat’iy tengsizlik",
+     "a": "Yumaloq qavs"
+    },
+    {
+     "q": "Noqat’iy tengsizlik",
+     "a": "Kvadrat qavs"
+    },
+    {
+     "q": "$D < 0$, $a > 0$, $> 0$",
+     "a": "Barcha sonlar"
+    },
+    {
+     "q": "$D < 0$, $a > 0$, $< 0$",
+     "a": "Yechim yo‘q"
+    },
+    {
+     "q": "−1 ga ko‘paytirsak",
+     "a": "Belgi almashadi"
+    },
+    {
+     "q": "Ishoralarni aniqlash usuli",
+     "a": "Oraliqlar usuli"
+    }
+   ],
+   "terms": [
+    "tengsizlik",
+    "oraliq",
+    "yechim",
+    "ildiz",
+    "parabola",
+    "ishora",
+    "qavs",
+    "diskriminant",
+    "kesma",
+    "birlashma"
+   ],
+   "questions": [
+    {
+     "text": "$x^2 - 4 < 0$ tengsizlikning yechimi?",
+     "options": [
+      "$(-2; 2)$",
+      "$(-\\infty; -2) \\cup (2; +\\infty)$",
+      "$(2; +\\infty)$",
+      "$[-2; 2]$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$x^2 - 5x + 4 > 0$ ning yechimi?",
+     "options": [
+      "$(-\\infty; 1) \\cup (4; +\\infty)$",
+      "$(1; 4)$",
+      "$[1; 4]$",
+      "$(4; +\\infty)$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$x^2 - 2x - 3 \\le 0$ ning yechimi?",
+     "options": [
+      "$[-1; 3]$",
+      "$(-1; 3)$",
+      "$(-\\infty; -1] \\cup [3; +\\infty)$",
+      "$[-3; 1]$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$x^2 + 1 > 0$ ning yechimi?",
+     "options": [
+      "Barcha haqiqiy sonlar",
+      "Yechim yo‘q",
+      "$x > 1$",
+      "$x > -1$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$x^2 + 2x + 5 < 0$ ning yechimi?",
+     "options": [
+      "Yechim yo‘q",
+      "Barcha haqiqiy sonlar",
+      "$(-5; 1)$",
+      "$x < -1$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$(x - 2)^2 > 0$ ning yechimi?",
+     "options": [
+      "$x \\ne 2$",
+      "Barcha haqiqiy sonlar",
+      "$x > 2$",
+      "Yechim yo‘q"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$(x - 2)^2 \\le 0$ ning yechimi?",
+     "options": [
+      "$x = 2$",
+      "Yechim yo‘q",
+      "$x \\le 2$",
+      "Barcha haqiqiy sonlar"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$-x^2 + 9 \\ge 0$ ning yechimi?",
+     "options": [
+      "$[-3; 3]$",
+      "$(-\\infty; -3] \\cup [3; +\\infty)$",
+      "$(-3; 3)$",
+      "$[0; 9]$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$x^2 - 6x < 0$ ning butun yechimlari soni?",
+     "options": [
+      "5",
+      "6",
+      "7",
+      "4"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$x^2 > 25$ ning yechimi?",
+     "options": [
+      "$(-\\infty; -5) \\cup (5; +\\infty)$",
+      "$(5; +\\infty)$",
+      "$(-5; 5)$",
+      "$x > \\pm 5$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$(x + 1)(x - 4) < 0$ ning yechimi?",
+     "options": [
+      "$(-1; 4)$",
+      "$(-4; 1)$",
+      "$(-\\infty; -1) \\cup (4; +\\infty)$",
+      "$[-1; 4]$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$x^2 - x - 6 \\ge 0$ ning yechimi?",
+     "options": [
+      "$(-\\infty; -2] \\cup [3; +\\infty)$",
+      "$[-2; 3]$",
+      "$(-\\infty; -3] \\cup [2; +\\infty)$",
+      "$[-3; 2]$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Tengsizlikning ikkala tomoni manfiy songa ko‘paytirilsa…",
+     "options": [
+      "belgi teskarisiga almashadi",
+      "belgi saqlanadi",
+      "tengsizlik tenglamaga aylanadi",
+      "yechim yo‘qoladi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$2x^2 - 3x - 2 < 0$ ning yechimi?",
+     "options": [
+      "$(-0{,}5; 2)$",
+      "$(-2; 0{,}5)$",
+      "$(2; +\\infty)$",
+      "$(-\\infty; -0{,}5)$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$x^2 \\le 9$ ning eng kichik butun yechimi?",
+     "options": [
+      "−3",
+      "3",
+      "0",
+      "−9"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$x^2 - 8x + 16 < 0$ ning yechimi?",
+     "options": [
+      "Yechim yo‘q",
+      "$x = 4$",
+      "$x \\ne 4$",
+      "$(0; 4)$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$x^2 - 3x \\ge 0$ ning yechimi?",
+     "options": [
+      "$(-\\infty; 0] \\cup [3; +\\infty)$",
+      "$[0; 3]$",
+      "$[3; +\\infty)$",
+      "$(0; 3)$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$y = \\sqrt{4 - x^2}$ funksiyaning aniqlanish sohasi?",
+     "options": [
+      "$[-2; 2]$",
+      "$(-2; 2)$",
+      "$(-\\infty; 2]$",
+      "$[0; 2]$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$x^2 + bx + 4 > 0$ barcha $x$ uchun o‘rinli bo‘lishi sharti?",
+     "options": [
+      "$-4 < b < 4$",
+      "$b > 4$",
+      "$b < -4$",
+      "$b = 4$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$x^2 - 10x + 21 < 0$ ning butun yechimlari yig‘indisi?",
+     "options": [
+      "15",
+      "10",
+      "21",
+      "18"
+     ],
+     "answer": 0,
+     "explanation": ""
+    }
+   ]
+  },
+  "5": {
+   "slides": [
+    {
+     "kind": "title",
+     "title": "Trigonometrik ayniyatlar",
+     "points": [
+      "Algebra · 10-sinf · Takrorlash",
+      "Birlik aylana — trigonometriyaning kaliti"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "Birlik aylanada ta’riflar",
+     "points": [
+      "$\\cos\\alpha$ — nuqtaning abssissasi, $\\sin\\alpha$ — ordinatasi",
+      "$\\tan\\alpha = \\dfrac{\\sin\\alpha}{\\cos\\alpha}$, $\\cot\\alpha = \\dfrac{\\cos\\alpha}{\\sin\\alpha}$",
+      "$-1 \\le \\sin\\alpha \\le 1$, $-1 \\le \\cos\\alpha \\le 1$"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "scene",
+      "name": "unitcircle",
+      "caption": "Nuqta aylana bo‘ylab harakatlanganda sinus va kosinus o‘zgaradi"
+     }
+    },
+    {
+     "kind": "formula",
+     "title": "Asosiy trigonometrik ayniyat",
+     "points": [
+      "Pifagor teoremasidan kelib chiqadi",
+      "$\\sin\\alpha = \\pm\\sqrt{1 - \\cos^2\\alpha}$ — ishora chorakka bog‘liq",
+      "$\\tan\\alpha \\cdot \\cot\\alpha = 1$"
+     ],
+     "formula": "\\sin^2\\alpha + \\cos^2\\alpha = 1",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "sin(x)^2",
+        "label": "sin²x"
+       },
+       {
+        "fn": "cos(x)^2",
+        "label": "cos²x"
+       },
+       {
+        "fn": "sin(x)^2+cos(x)^2",
+        "label": "yig‘indi = 1"
+       }
+      ],
+      "x": [
+       0,
+       6.283
+      ],
+      "xlabel": "x",
+      "ylabel": "",
+      "caption": "Kvadratlar yig‘indisi har doim 1",
+      "y": [
+       0,
+       1.3
+      ]
+     }
+    },
+    {
+     "kind": "formula",
+     "title": "Qo‘shimcha ayniyatlar",
+     "points": [
+      "Asosiy ayniyatni $\\cos^2\\alpha$ ga bo‘lsak:",
+      "$\\sin^2\\alpha$ ga bo‘lsak: $1 + \\cot^2\\alpha = \\dfrac{1}{\\sin^2\\alpha}$",
+      "Bir funksiya ma’lum bo‘lsa, qolganlari topiladi"
+     ],
+     "formula": "1 + \\tan^2\\alpha = \\dfrac{1}{\\cos^2\\alpha}",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "Choraklarda ishoralar",
+     "points": [
+      "I chorak: hammasi musbat",
+      "II: faqat $\\sin > 0$; III: $\\tan$ va $\\cot > 0$; IV: faqat $\\cos > 0$",
+      "Sinus toq: $\\sin(-\\alpha) = -\\sin\\alpha$; kosinus juft: $\\cos(-\\alpha) = \\cos\\alpha$"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "sin(x)",
+        "label": "sin x"
+       },
+       {
+        "fn": "cos(x)",
+        "label": "cos x"
+       }
+      ],
+      "x": [
+       0,
+       6.283
+      ],
+      "xlabel": "x, rad",
+      "ylabel": "",
+      "caption": "Ishoralar choraklar bo‘yicha almashadi"
+     }
+    },
+    {
+     "kind": "formula",
+     "title": "Qo‘shish va ikkilangan burchak formulalari",
+     "points": [
+      "$\\sin(\\alpha \\pm \\beta) = \\sin\\alpha\\cos\\beta \\pm \\cos\\alpha\\sin\\beta$",
+      "$\\cos(\\alpha \\pm \\beta) = \\cos\\alpha\\cos\\beta \\mp \\sin\\alpha\\sin\\beta$",
+      "$\\cos 2\\alpha = \\cos^2\\alpha - \\sin^2\\alpha$"
+     ],
+     "formula": "\\sin 2\\alpha = 2\\sin\\alpha\\cos\\alpha",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "sin(2*x)",
+        "label": "sin 2x"
+       },
+       {
+        "fn": "2*sin(x)*cos(x)",
+        "label": "2 sin x cos x"
+       }
+      ],
+      "x": [
+       0,
+       6.283
+      ],
+      "xlabel": "x",
+      "ylabel": "",
+      "caption": "Ikki grafik ustma-ust tushadi: ayniyat"
+     }
+    },
+    {
+     "kind": "example",
+     "title": "Misol",
+     "points": [
+      "$\\sin\\alpha = 0{,}6$, $\\alpha$ — II chorakda. $\\cos\\alpha$, $\\tan\\alpha$?",
+      "$\\cos\\alpha = -\\sqrt{1 - 0{,}36} = -0{,}8$",
+      "$\\tan\\alpha = 0{,}6 / (-0{,}8) = -0{,}75$"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "scene",
+      "name": "triangle",
+      "caption": "3–4–5 uchburchak: sin = 0,6, cos = 0,8"
+     }
+    },
+    {
+     "kind": "summary",
+     "title": "Xulosa",
+     "points": [
+      "$\\sin^2\\alpha + \\cos^2\\alpha = 1$",
+      "$\\tan\\alpha\\cot\\alpha = 1$",
+      "Ishorani chorak belgilaydi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    }
+   ],
+   "worksheet": [
+    {
+     "kind": "calc",
+     "title": "Hisoblang",
+     "intro": "",
+     "items": [
+      {
+       "task": "$\\sin^2 37^\\circ + \\cos^2 37^\\circ$",
+       "answer": "1"
+      },
+      {
+       "task": "$\\cos\\alpha = 0{,}8$, I chorak. $\\sin\\alpha = ?$",
+       "answer": "0,6"
+      },
+      {
+       "task": "$\\tan\\alpha = 2$. $\\cot\\alpha = ?$",
+       "answer": "0,5"
+      }
+     ]
+    },
+    {
+     "kind": "calc",
+     "title": "Soddalashtiring",
+     "intro": "",
+     "items": [
+      {
+       "task": "$1 - \\cos^2\\alpha$",
+       "answer": "$\\sin^2\\alpha$"
+      },
+      {
+       "task": "$\\tan\\alpha \\cdot \\cos\\alpha$",
+       "answer": "$\\sin\\alpha$"
+      },
+      {
+       "task": "$(\\sin\\alpha + \\cos\\alpha)^2 - 2\\sin\\alpha\\cos\\alpha$",
+       "answer": "1"
+      }
+     ]
+    },
+    {
+     "kind": "truefalse",
+     "title": "To‘g‘ri yoki noto‘g‘ri?",
+     "intro": "",
+     "items": [
+      {
+       "task": "$\\sin\\alpha = 1{,}2$ bo‘lishi mumkin.",
+       "answer": "",
+       "truth": false
+      },
+      {
+       "task": "III chorakda tangens musbat.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "$\\cos(-\\alpha) = \\cos\\alpha$.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "$\\sin 2\\alpha = 2\\sin\\alpha$.",
+       "answer": "",
+       "truth": false
+      }
+     ]
+    },
+    {
+     "kind": "find",
+     "title": "Yetishmayotganini toping",
+     "intro": "",
+     "items": [
+      {
+       "task": "$\\sin\\alpha = -\\dfrac{5}{13}$, III chorak. $\\cos\\alpha = ?$",
+       "answer": "$-\\dfrac{12}{13}$"
+      },
+      {
+       "task": "$\\tan\\alpha = \\dfrac{3}{4}$, I chorak. $\\cos\\alpha = ?$",
+       "answer": "0,8"
+      },
+      {
+       "task": "$\\sin\\alpha = 0{,}6$, $\\cos\\alpha = 0{,}8$. $\\sin 2\\alpha = ?$",
+       "answer": "0,96"
+      }
+     ]
+    },
+    {
+     "kind": "match",
+     "title": "Juftini toping",
+     "intro": "",
+     "items": [
+      {
+       "task": "$\\sin^2\\alpha + \\cos^2\\alpha$",
+       "answer": "1"
+      },
+      {
+       "task": "$\\sin\\alpha / \\cos\\alpha$",
+       "answer": "$\\tan\\alpha$"
+      },
+      {
+       "task": "$2\\sin\\alpha\\cos\\alpha$",
+       "answer": "$\\sin 2\\alpha$"
+      },
+      {
+       "task": "$\\cos^2\\alpha - \\sin^2\\alpha$",
+       "answer": "$\\cos 2\\alpha$"
+      }
+     ]
+    },
+    {
+     "kind": "logic",
+     "title": "Isbotlang",
+     "intro": "",
+     "items": [
+      {
+       "task": "$\\dfrac{1 - \\sin^2\\alpha}{\\cos\\alpha} = \\cos\\alpha$",
+       "answer": "Surat $\\cos^2\\alpha$ ga teng"
+      },
+      {
+       "task": "$\\sin^4\\alpha - \\cos^4\\alpha = \\sin^2\\alpha - \\cos^2\\alpha$",
+       "answer": "Kvadratlar ayirmasi, ikkinchi ko‘paytuvchi 1"
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "q": "$\\sin^2\\alpha + \\cos^2\\alpha$",
+     "a": "1"
+    },
+    {
+     "q": "$\\tan\\alpha \\cdot \\cot\\alpha$",
+     "a": "1"
+    },
+    {
+     "q": "$\\sin 2\\alpha$",
+     "a": "$2\\sin\\alpha\\cos\\alpha$"
+    },
+    {
+     "q": "$\\cos 2\\alpha$",
+     "a": "$\\cos^2\\alpha - \\sin^2\\alpha$"
+    },
+    {
+     "q": "$1 + \\tan^2\\alpha$",
+     "a": "$1/\\cos^2\\alpha$"
+    },
+    {
+     "q": "$\\sin 30^\\circ$",
+     "a": "$1/2$"
+    },
+    {
+     "q": "$\\cos 60^\\circ$",
+     "a": "$1/2$"
+    },
+    {
+     "q": "$\\tan 45^\\circ$",
+     "a": "1"
+    }
+   ],
+   "terms": [
+    "sinus",
+    "kosinus",
+    "tangens",
+    "kotangens",
+    "ayniyat",
+    "burchak",
+    "radian",
+    "aylana",
+    "chorak",
+    "formula"
+   ],
+   "questions": [
+    {
+     "text": "$\\sin^2\\alpha + \\cos^2\\alpha = ?$",
+     "options": [
+      "1",
+      "0",
+      "2",
+      "$\\tan\\alpha$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\tan\\alpha \\cdot \\cot\\alpha = ?$",
+     "options": [
+      "1",
+      "0",
+      "$\\sin\\alpha$",
+      "−1"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\sin\\alpha = 0{,}8$, I chorak. $\\cos\\alpha$?",
+     "options": [
+      "0,6",
+      "0,2",
+      "−0,6",
+      "0,36"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\cos\\alpha = -0{,}6$, II chorak. $\\sin\\alpha$?",
+     "options": [
+      "0,8",
+      "−0,8",
+      "0,4",
+      "0,64"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\sin 30^\\circ$?",
+     "options": [
+      "$\\dfrac12$",
+      "$\\dfrac{\\sqrt3}{2}$",
+      "$\\dfrac{\\sqrt2}{2}$",
+      "1"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\cos 30^\\circ$?",
+     "options": [
+      "$\\dfrac{\\sqrt3}{2}$",
+      "$\\dfrac12$",
+      "$\\dfrac{\\sqrt2}{2}$",
+      "0"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\tan 45^\\circ$?",
+     "options": [
+      "1",
+      "0",
+      "$\\sqrt3$",
+      "$\\dfrac{\\sqrt3}{3}$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\sin 2\\alpha$ formulasi?",
+     "options": [
+      "$2\\sin\\alpha\\cos\\alpha$",
+      "$2\\sin\\alpha$",
+      "$\\sin^2\\alpha - \\cos^2\\alpha$",
+      "$\\sin\\alpha + \\cos\\alpha$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\cos 2\\alpha$ formulasi?",
+     "options": [
+      "$\\cos^2\\alpha - \\sin^2\\alpha$",
+      "$2\\cos\\alpha$",
+      "$2\\sin\\alpha\\cos\\alpha$",
+      "$1 - \\cos^2\\alpha$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$1 - \\sin^2\\alpha = ?$",
+     "options": [
+      "$\\cos^2\\alpha$",
+      "$\\sin^2\\alpha$",
+      "$\\tan^2\\alpha$",
+      "$-\\cos^2\\alpha$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "III chorakda qaysi funksiyalar musbat?",
+     "options": [
+      "Tangens va kotangens",
+      "Sinus",
+      "Kosinus",
+      "Hammasi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\sin(-\\alpha) = ?$",
+     "options": [
+      "$-\\sin\\alpha$",
+      "$\\sin\\alpha$",
+      "$\\cos\\alpha$",
+      "$-\\cos\\alpha$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\cos(-\\alpha) = ?$",
+     "options": [
+      "$\\cos\\alpha$",
+      "$-\\cos\\alpha$",
+      "$\\sin\\alpha$",
+      "$-\\sin\\alpha$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$1 + \\tan^2\\alpha = ?$",
+     "options": [
+      "$\\dfrac{1}{\\cos^2\\alpha}$",
+      "$\\dfrac{1}{\\sin^2\\alpha}$",
+      "$\\cot^2\\alpha$",
+      "1"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\sin\\alpha = \\dfrac{3}{5}$, $\\cos\\alpha = \\dfrac{4}{5}$. $\\sin 2\\alpha$?",
+     "options": [
+      "$\\dfrac{24}{25}$",
+      "$\\dfrac{6}{5}$",
+      "$\\dfrac{7}{25}$",
+      "$\\dfrac{12}{25}$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\sin\\alpha = \\dfrac{3}{5}$, $\\cos\\alpha = \\dfrac{4}{5}$. $\\cos 2\\alpha$?",
+     "options": [
+      "$\\dfrac{7}{25}$",
+      "$\\dfrac{24}{25}$",
+      "$\\dfrac{8}{5}$",
+      "$\\dfrac{1}{25}$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\tan\\alpha \\cdot \\cos\\alpha = ?$",
+     "options": [
+      "$\\sin\\alpha$",
+      "$\\cos\\alpha$",
+      "1",
+      "$\\cot\\alpha$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$180^\\circ$ necha radian?",
+     "options": [
+      "$\\pi$",
+      "$2\\pi$",
+      "$\\pi/2$",
+      "180"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\sin 90^\\circ + \\cos 180^\\circ = ?$",
+     "options": [
+      "0",
+      "2",
+      "1",
+      "−1"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\sin\\alpha$ ning eng katta qiymati?",
+     "options": [
+      "1",
+      "2",
+      "$\\pi$",
+      "Cheksiz"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\sin 15^\\circ \\cos 15^\\circ = ?$",
+     "options": [
+      "$\\dfrac14$",
+      "$\\dfrac12$",
+      "$\\dfrac{\\sqrt3}{4}$",
+      "1"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\cos^2 22{,}5^\\circ - \\sin^2 22{,}5^\\circ = ?$",
+     "options": [
+      "$\\dfrac{\\sqrt2}{2}$",
+      "$\\dfrac12$",
+      "1",
+      "0"
+     ],
+     "answer": 0,
+     "explanation": ""
+    }
+   ]
+  },
+  "7": {
+   "slides": [
+    {
+     "kind": "title",
+     "title": "Arifmetik progressiya",
+     "points": [
+      "Algebra · 10-sinf · Takrorlash",
+      "1 dan 100 gacha sonlar yig‘indisini Gauss bolaligida bir zumda topgan"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "Ta’rif",
+     "points": [
+      "Har bir hadi oldingisiga bir xil $d$ sonni qo‘shishdan hosil bo‘ladigan ketma-ketlik",
+      "$a_{n+1} = a_n + d$, $d$ — ayirma",
+      "$d > 0$: o‘suvchi, $d < 0$: kamayuvchi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "a₁",
+       "a₂",
+       "a₃",
+       "a₄",
+       "a₅",
+       "a₆"
+      ],
+      "values": [
+       2,
+       5,
+       8,
+       11,
+       14,
+       17
+      ],
+      "unit": "",
+      "caption": "a₁ = 2, d = 3: hadlar bir tekis o‘sadi"
+     }
+    },
+    {
+     "kind": "formula",
+     "title": "n-had formulasi",
+     "points": [
+      "Birinchi had va ayirma ma’lum bo‘lsa, istalgan had topiladi",
+      "Grafikda nuqtalar bir to‘g‘ri chiziqda yotadi",
+      "$d = \\dfrac{a_n - a_m}{n - m}$"
+     ],
+     "formula": "a_n = a_1 + (n - 1)d",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "2+3*(x-1)",
+        "label": "aₙ = 2 + 3(n − 1)"
+       }
+      ],
+      "x": [
+       1,
+       8
+      ],
+      "xlabel": "n",
+      "ylabel": "aₙ",
+      "caption": "Arifmetik progressiya — chiziqli funksiya"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Xarakteristik xossa",
+     "points": [
+      "Har bir had qo‘shnilarining o‘rta arifmetigi",
+      "$a_n = \\dfrac{a_{n-1} + a_{n+1}}{2}$",
+      "$a_1 + a_n = a_2 + a_{n-1} = \\dots$"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "formula",
+     "title": "Dastlabki n ta had yig‘indisi",
+     "points": [
+      "Chetdan teng uzoqlikdagi hadlar yig‘indisi bir xil",
+      "$S_n = \\dfrac{2a_1 + (n-1)d}{2} \\cdot n$",
+      "$1 + 2 + \\dots + 100 = \\dfrac{101 \\cdot 100}{2} = 5050$"
+     ],
+     "formula": "S_n = \\dfrac{a_1 + a_n}{2} \\cdot n",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "x*(x+1)/2",
+        "label": "Sₙ = 1 + 2 + … + n"
+       }
+      ],
+      "x": [
+       1,
+       12
+      ],
+      "xlabel": "n",
+      "ylabel": "Sₙ",
+      "caption": "Yig‘indi kvadratik qonun bilan o‘sadi"
+     }
+    },
+    {
+     "kind": "example",
+     "title": "Misol",
+     "points": [
+      "$a_1 = 5$, $d = 4$. $a_{10}$ va $S_{10}$?",
+      "$a_{10} = 5 + 9 \\cdot 4 = 41$",
+      "$S_{10} = \\dfrac{5 + 41}{2} \\cdot 10 = 230$"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "question",
+     "title": "O‘ylab ko‘ring",
+     "points": [
+      "Kinoteatrda birinchi qatorda 20 o‘rin, har keyingi qatorda 2 ta ko‘p. 15 qatorda jami nechta o‘rin?",
+      "Toq sonlar yig‘indisi $1 + 3 + 5 + \\dots + (2n-1)$ nimaga teng?"
+     ],
+     "formula": "",
+     "note": "510 ta o‘rin; n².",
+     "visual": null
+    },
+    {
+     "kind": "summary",
+     "title": "Xulosa",
+     "points": [
+      "$a_n = a_1 + (n-1)d$",
+      "$S_n = \\dfrac{a_1 + a_n}{2} n$",
+      "O‘rta had — qo‘shnilarning o‘rta arifmetigi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    }
+   ],
+   "worksheet": [
+    {
+     "kind": "calc",
+     "title": "n-hadni toping",
+     "intro": "",
+     "items": [
+      {
+       "task": "$a_1 = 3$, $d = 5$. $a_8 = ?$",
+       "answer": "38"
+      },
+      {
+       "task": "$a_1 = 20$, $d = -3$. $a_6 = ?$",
+       "answer": "5"
+      },
+      {
+       "task": "7; 11; 15; … $a_{20} = ?$",
+       "answer": "83"
+      }
+     ]
+    },
+    {
+     "kind": "calc",
+     "title": "Yig‘indini toping",
+     "intro": "",
+     "items": [
+      {
+       "task": "$a_1 = 2$, $a_{10} = 29$. $S_{10} = ?$",
+       "answer": "155"
+      },
+      {
+       "task": "$1 + 2 + \\dots + 50$",
+       "answer": "1275"
+      },
+      {
+       "task": "$a_1 = 10$, $d = -2$. $S_6 = ?$",
+       "answer": "30"
+      }
+     ]
+    },
+    {
+     "kind": "find",
+     "title": "Yetishmayotganini toping",
+     "intro": "",
+     "items": [
+      {
+       "task": "$a_3 = 11$, $a_7 = 27$. $d = ?$",
+       "answer": "4"
+      },
+      {
+       "task": "$a_1 = 4$, $d = 3$, $a_n = 46$. $n = ?$",
+       "answer": "15"
+      },
+      {
+       "task": "5; $x$; 17 — arifmetik progressiya. $x = ?$",
+       "answer": "11"
+      }
+     ]
+    },
+    {
+     "kind": "truefalse",
+     "title": "To‘g‘ri yoki noto‘g‘ri?",
+     "intro": "",
+     "items": [
+      {
+       "task": "2; 4; 8; 16 — arifmetik progressiya.",
+       "answer": "",
+       "truth": false
+      },
+      {
+       "task": "$d < 0$ bo‘lsa, progressiya kamayuvchi.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Dastlabki $n$ ta toq son yig‘indisi $n^2$.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "$a_5 = a_1 + 5d$.",
+       "answer": "",
+       "truth": false
+      }
+     ]
+    },
+    {
+     "kind": "life",
+     "title": "Hayotiy masalalar",
+     "intro": "",
+     "items": [
+      {
+       "task": "Sportchi birinchi kuni 2 km yugurdi, har kuni 0,5 km qo‘shadi. 10-kuni necha km?",
+       "answer": "6,5 km"
+      },
+      {
+       "task": "Jamg‘arma: 1-oy 100 ming, har oy 20 ming ko‘p. 12 oyda jami?",
+       "answer": "2 mln 520 ming so‘m"
+      },
+      {
+       "task": "Zinapoya: 1-pog‘ona 15 sm balandlikda, har biri 15 sm yuqori. 20-pog‘ona balandligi?",
+       "answer": "3 m"
+      }
+     ]
+    },
+    {
+     "kind": "logic",
+     "title": "Mantiqiy savollar",
+     "intro": "",
+     "items": [
+      {
+       "task": "Uchburchak burchaklari arifmetik progressiya tashkil qiladi. O‘rtanchasi?",
+       "answer": "$60^\\circ$"
+      },
+      {
+       "task": "100 dan kichik 7 ga karrali natural sonlar nechta va yig‘indisi?",
+       "answer": "14 ta, 735"
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "q": "n-had",
+     "a": "$a_1 + (n-1)d$"
+    },
+    {
+     "q": "Yig‘indi",
+     "a": "$\\dfrac{a_1+a_n}{2}n$"
+    },
+    {
+     "q": "Ayirma",
+     "a": "$d = a_{n+1} - a_n$"
+    },
+    {
+     "q": "$d > 0$",
+     "a": "O‘suvchi"
+    },
+    {
+     "q": "$d < 0$",
+     "a": "Kamayuvchi"
+    },
+    {
+     "q": "$1 + 2 + \\dots + 100$",
+     "a": "5050"
+    },
+    {
+     "q": "O‘rta had",
+     "a": "Qo‘shnilar o‘rta arifmetigi"
+    },
+    {
+     "q": "Toq sonlar yig‘indisi",
+     "a": "$n^2$"
+    }
+   ],
+   "terms": [
+    "progressiya",
+    "ayirma",
+    "had",
+    "yigindi",
+    "ketma",
+    "formula",
+    "arifmetik",
+    "gauss",
+    "natural",
+    "qator"
+   ],
+   "questions": [
+    {
+     "text": "Arifmetik progressiyaning n-hadi formulasi?",
+     "options": [
+      "$a_n = a_1 + (n-1)d$",
+      "$a_n = a_1 \\cdot d^{n-1}$",
+      "$a_n = a_1 + nd$",
+      "$a_n = a_1 d$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$a_1 = 4$, $d = 3$. $a_{10}$?",
+     "options": [
+      "31",
+      "34",
+      "30",
+      "40"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "3; 7; 11; … progressiyaning ayirmasi?",
+     "options": [
+      "4",
+      "3",
+      "7",
+      "−4"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$a_1 = 50$, $d = -5$. $a_7$?",
+     "options": [
+      "20",
+      "15",
+      "25",
+      "85"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$a_1 = 1$, $a_{20} = 39$. $S_{20}$?",
+     "options": [
+      "400",
+      "800",
+      "390",
+      "780"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$1 + 2 + 3 + \\dots + 40 = ?$",
+     "options": [
+      "820",
+      "800",
+      "1640",
+      "780"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$a_4 = 10$, $a_9 = 25$. $d$?",
+     "options": [
+      "3",
+      "5",
+      "15",
+      "2,5"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$a_1 = 7$, $d = 2$, $a_n = 45$. $n$?",
+     "options": [
+      "20",
+      "19",
+      "21",
+      "38"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "8; $x$; 20 — arifmetik progressiya. $x$?",
+     "options": [
+      "14",
+      "12",
+      "16",
+      "28"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$a_1 = 3$, $d = 2$. $S_{10}$?",
+     "options": [
+      "120",
+      "110",
+      "210",
+      "100"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Dastlabki 10 ta toq natural son yig‘indisi?",
+     "options": [
+      "100",
+      "55",
+      "110",
+      "90"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$a_n = 5n - 2$. Ayirma?",
+     "options": [
+      "5",
+      "−2",
+      "3",
+      "2"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$a_n = 5n - 2$. $a_1$?",
+     "options": [
+      "3",
+      "5",
+      "−2",
+      "7"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Arifmetik progressiyada $a_3 + a_7 = 20$. $a_5$?",
+     "options": [
+      "10",
+      "20",
+      "5",
+      "40"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$a_1 = -6$, $d = 4$. Nechanchi haddan boshlab hadlar musbat?",
+     "options": [
+      "3-haddan",
+      "2-haddan",
+      "4-haddan",
+      "5-haddan"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Dastlabki $n$ ta natural son yig‘indisi?",
+     "options": [
+      "$\\dfrac{n(n+1)}{2}$",
+      "$n^2$",
+      "$n(n+1)$",
+      "$\\dfrac{n^2}{2}$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$a_1 = 2$, $d = 3$. Qaysi son shu progressiya hadi?",
+     "options": [
+      "29",
+      "30",
+      "28",
+      "31"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$S_n = n^2 + 2n$. $a_1$?",
+     "options": [
+      "3",
+      "1",
+      "2",
+      "4"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$S_n = n^2 + 2n$. $a_2$?",
+     "options": [
+      "5",
+      "8",
+      "3",
+      "6"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Ikki xonali barcha juft sonlar nechta?",
+     "options": [
+      "45",
+      "44",
+      "50",
+      "90"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Kinoteatrda 1-qatorda 12 o‘rin, har keyingisida 2 ta ko‘p. 10-qatorda?",
+     "options": [
+      "30",
+      "32",
+      "20",
+      "28"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$a_1 = 10$, $d = -2$. $S_{11}$?",
+     "options": [
+      "0",
+      "10",
+      "−10",
+      "110"
+     ],
+     "answer": 0,
+     "explanation": ""
+    }
+   ]
+  },
+  "8": {
+   "slides": [
+    {
+     "kind": "title",
+     "title": "Geometrik progressiya",
+     "points": [
+      "Algebra · 10-sinf · Takrorlash",
+      "Shaxmat taxtasi afsonasi: har katakda donlar ikki barobar ko‘payadi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "Ta’rif",
+     "points": [
+      "Har bir hadi oldingisini bir xil $q \\ne 0$ songa ko‘paytirishdan hosil bo‘ladi",
+      "$b_{n+1} = b_n \\cdot q$, $q$ — maxraj",
+      "$|q| > 1$: hadlar moduli o‘sadi, $|q| < 1$: kamayadi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "b₁",
+       "b₂",
+       "b₃",
+       "b₄",
+       "b₅",
+       "b₆"
+      ],
+      "values": [
+       1,
+       2,
+       4,
+       8,
+       16,
+       32
+      ],
+      "unit": "",
+      "caption": "b₁ = 1, q = 2: har had ikki barobar katta"
+     }
+    },
+    {
+     "kind": "formula",
+     "title": "n-had formulasi",
+     "points": [
+      "Grafigi — ko‘rsatkichli egri chiziq nuqtalari",
+      "Xarakteristik xossa: $b_n^2 = b_{n-1} \\cdot b_{n+1}$",
+      "O‘rta had — qo‘shnilarning o‘rta geometrigi"
+     ],
+     "formula": "b_n = b_1 \\cdot q^{n-1}",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "2^(x-1)",
+        "label": "q = 2"
+       },
+       {
+        "fn": "3+2*(x-1)",
+        "label": "arifmetik, d = 2"
+       }
+      ],
+      "x": [
+       1,
+       7
+      ],
+      "xlabel": "n",
+      "ylabel": "",
+      "caption": "Geometrik progressiya arifmetikdan ancha tez o‘sadi"
+     }
+    },
+    {
+     "kind": "formula",
+     "title": "Dastlabki n ta had yig‘indisi",
+     "points": [
+      "$q \\ne 1$ uchun",
+      "$q = 1$ bo‘lsa, $S_n = n b_1$",
+      "Shaxmat taxtasi: $S_{64} = 2^{64} - 1 \\approx 1{,}8 \\cdot 10^{19}$ dona"
+     ],
+     "formula": "S_n = \\dfrac{b_1(q^n - 1)}{q - 1}",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "2^x-1",
+        "label": "Sₙ = 2ⁿ − 1"
+       }
+      ],
+      "x": [
+       1,
+       10
+      ],
+      "xlabel": "n",
+      "ylabel": "Sₙ",
+      "caption": "Yig‘indi ham ko‘rsatkichli tezlikda o‘sadi"
+     }
+    },
+    {
+     "kind": "formula",
+     "title": "Cheksiz kamayuvchi geometrik progressiya",
+     "points": [
+      "$|q| < 1$ bo‘lsa, hadlar nolga intiladi",
+      "Cheksiz ko‘p had yig‘indisi chekli son",
+      "$1 + \\dfrac12 + \\dfrac14 + \\dots = 2$"
+     ],
+     "formula": "S = \\dfrac{b_1}{1 - q}",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "2-2*0.5^x",
+        "label": "Sₙ"
+       },
+       {
+        "fn": "2",
+        "label": "limit S = 2"
+       }
+      ],
+      "x": [
+       0,
+       10
+      ],
+      "xlabel": "n",
+      "ylabel": "",
+      "caption": "Qismiy yig‘indilar 2 ga yaqinlashadi",
+      "y": [
+       0,
+       2.5
+      ]
+     }
+    },
+    {
+     "kind": "example",
+     "title": "Misol",
+     "points": [
+      "$b_1 = 3$, $q = 2$. $b_6$ va $S_6$?",
+      "$b_6 = 3 \\cdot 2^5 = 96$",
+      "$S_6 = \\dfrac{3(64 - 1)}{1} = 189$"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "Hayotda",
+     "points": [
+      "Bank foizi: har yili omonat $1 + p/100$ marta ortadi",
+      "Bakteriyalar bo‘linishi, radioaktiv yemirilish",
+      "Musiqa notalari chastotalari"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "1000*1.2^x",
+        "label": "20 % yillik omonat"
+       }
+      ],
+      "x": [
+       0,
+       10
+      ],
+      "xlabel": "yil",
+      "ylabel": "so‘m",
+      "caption": "1000 so‘m 10 yilda 6 barobardan ko‘p bo‘ladi"
+     }
+    },
+    {
+     "kind": "summary",
+     "title": "Xulosa",
+     "points": [
+      "$b_n = b_1 q^{n-1}$",
+      "$S_n = \\dfrac{b_1(q^n - 1)}{q - 1}$",
+      "$|q| < 1$: $S = \\dfrac{b_1}{1 - q}$"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    }
+   ],
+   "worksheet": [
+    {
+     "kind": "calc",
+     "title": "n-hadni toping",
+     "intro": "",
+     "items": [
+      {
+       "task": "$b_1 = 2$, $q = 3$. $b_5 = ?$",
+       "answer": "162"
+      },
+      {
+       "task": "$b_1 = 64$, $q = \\dfrac12$. $b_7 = ?$",
+       "answer": "1"
+      },
+      {
+       "task": "1; −2; 4; … $b_8 = ?$",
+       "answer": "−128"
+      }
+     ]
+    },
+    {
+     "kind": "calc",
+     "title": "Yig‘indini toping",
+     "intro": "",
+     "items": [
+      {
+       "task": "$b_1 = 1$, $q = 2$. $S_{10} = ?$",
+       "answer": "1023"
+      },
+      {
+       "task": "$b_1 = 3$, $q = 3$. $S_4 = ?$",
+       "answer": "120"
+      },
+      {
+       "task": "$9 + 3 + 1 + \\dfrac13 + \\dots$",
+       "answer": "13,5"
+      }
+     ]
+    },
+    {
+     "kind": "find",
+     "title": "Yetishmayotganini toping",
+     "intro": "",
+     "items": [
+      {
+       "task": "$b_2 = 6$, $b_5 = 48$. $q = ?$",
+       "answer": "2"
+      },
+      {
+       "task": "4; $x$; 36 — geometrik progressiya ($x > 0$). $x = ?$",
+       "answer": "12"
+      },
+      {
+       "task": "$b_1 = 5$, $q = 2$, $b_n = 320$. $n = ?$",
+       "answer": "7"
+      }
+     ]
+    },
+    {
+     "kind": "truefalse",
+     "title": "To‘g‘ri yoki noto‘g‘ri?",
+     "intro": "",
+     "items": [
+      {
+       "task": "3; 6; 12; 24 — geometrik progressiya.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Geometrik progressiya maxraji nolga teng bo‘lishi mumkin.",
+       "answer": "",
+       "truth": false
+      },
+      {
+       "task": "$q = -1$ bo‘lsa, hadlar ishorasi navbatlashadi.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "$|q| > 1$ da cheksiz yig‘indi mavjud.",
+       "answer": "",
+       "truth": false
+      }
+     ]
+    },
+    {
+     "kind": "life",
+     "title": "Hayotiy masalalar",
+     "intro": "",
+     "items": [
+      {
+       "task": "Bakteriya har soatda 2 ga bo‘linadi. 1 tadan 10 soatda nechta?",
+       "answer": "1024"
+      },
+      {
+       "task": "1 mln so‘m yillik 10 % bilan. 2 yildan keyin?",
+       "answer": "1 mln 210 ming so‘m"
+      },
+      {
+       "task": "To‘p 8 m dan tushib, har safar oldingi balandlikning yarmiga sakraydi. 4-sakrash balandligi?",
+       "answer": "0,5 m"
+      }
+     ]
+    },
+    {
+     "kind": "logic",
+     "title": "Mantiqiy savollar",
+     "intro": "",
+     "items": [
+      {
+       "task": "Qog‘oz qalinligi 0,1 mm. 10 marta buklansa, qalinligi?",
+       "answer": "≈ 10 sm (102,4 mm)"
+      },
+      {
+       "task": "$0{,}(3) = 0{,}333\\dots$ ni oddiy kasrga aylantiring.",
+       "answer": "$\\dfrac13$"
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "q": "n-had",
+     "a": "$b_1 q^{n-1}$"
+    },
+    {
+     "q": "Maxraj",
+     "a": "$q = b_{n+1}/b_n$"
+    },
+    {
+     "q": "Yig‘indi",
+     "a": "$\\dfrac{b_1(q^n-1)}{q-1}$"
+    },
+    {
+     "q": "Cheksiz yig‘indi",
+     "a": "$\\dfrac{b_1}{1-q}$"
+    },
+    {
+     "q": "O‘rta had",
+     "a": "$b_n^2 = b_{n-1}b_{n+1}$"
+    },
+    {
+     "q": "$2^{10}$",
+     "a": "1024"
+    },
+    {
+     "q": "$1 + \\frac12 + \\frac14 + \\dots$",
+     "a": "2"
+    },
+    {
+     "q": "Bank foizi",
+     "a": "Geometrik progressiya"
+    }
+   ],
+   "terms": [
+    "progressiya",
+    "maxraj",
+    "geometrik",
+    "had",
+    "yigindi",
+    "daraja",
+    "foiz",
+    "cheksiz",
+    "ketma",
+    "limit"
+   ],
+   "questions": [
+    {
+     "text": "Geometrik progressiyaning n-hadi formulasi?",
+     "options": [
+      "$b_n = b_1 q^{n-1}$",
+      "$b_n = b_1 + (n-1)q$",
+      "$b_n = b_1 q^n$",
+      "$b_n = b_1 n q$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$b_1 = 3$, $q = 2$. $b_5$?",
+     "options": [
+      "48",
+      "96",
+      "24",
+      "11"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "2; 6; 18; … progressiyaning maxraji?",
+     "options": [
+      "3",
+      "4",
+      "2",
+      "12"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$b_1 = 81$, $q = \\dfrac13$. $b_5$?",
+     "options": [
+      "1",
+      "3",
+      "27",
+      "$\\dfrac13$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$b_1 = 1$, $q = 2$. $S_8$?",
+     "options": [
+      "255",
+      "256",
+      "128",
+      "127"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$b_3 = 12$, $b_5 = 48$ ($q > 0$). $q$?",
+     "options": [
+      "2",
+      "4",
+      "3",
+      "6"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "3; $x$; 27 ($x > 0$) — geometrik progressiya. $x$?",
+     "options": [
+      "9",
+      "15",
+      "12",
+      "81"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$8 + 4 + 2 + 1 + \\dots$ cheksiz yig‘indisi?",
+     "options": [
+      "16",
+      "15",
+      "12",
+      "Cheksiz"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Cheksiz kamayuvchi geometrik progressiya yig‘indisi formulasi?",
+     "options": [
+      "$S = \\dfrac{b_1}{1 - q}$",
+      "$S = \\dfrac{b_1}{q - 1}$",
+      "$S = b_1(1 - q)$",
+      "$S = \\dfrac{b_1 q}{1 - q}$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$b_1 = 2$, $q = -1$. $S_{10}$?",
+     "options": [
+      "0",
+      "2",
+      "20",
+      "−2"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$b_n = 3 \\cdot 2^n$. $b_1$?",
+     "options": [
+      "6",
+      "3",
+      "2",
+      "12"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$b_1 = 5$, $q = 2$, $b_n = 160$. $n$?",
+     "options": [
+      "6",
+      "5",
+      "32",
+      "7"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "1 mln so‘m yillik 20 % bilan qo‘yildi. 2 yildan keyin?",
+     "options": [
+      "1 mln 440 ming",
+      "1 mln 400 ming",
+      "1 mln 200 ming",
+      "2 mln 400 ming"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Bakteriya har soatda ikkiga bo‘linadi. 1 tadan 6 soatda?",
+     "options": [
+      "64",
+      "12",
+      "32",
+      "36"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$b_2 \\cdot b_4 = 36$ ($b_3 > 0$). $b_3$?",
+     "options": [
+      "6",
+      "18",
+      "9",
+      "36"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$1 + \\dfrac13 + \\dfrac19 + \\dots = ?$",
+     "options": [
+      "1,5",
+      "2",
+      "3",
+      "$\\dfrac43$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$b_1 = 2$, $q = 3$. $S_4$?",
+     "options": [
+      "80",
+      "54",
+      "26",
+      "162"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$0{,}(6) = 0{,}666\\dots$ oddiy kasr ko‘rinishida?",
+     "options": [
+      "$\\dfrac23$",
+      "$\\dfrac35$",
+      "$\\dfrac{6}{10}$",
+      "$\\dfrac{6}{11}$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Qaysi ketma-ketlik geometrik progressiya?",
+     "options": [
+      "5; 10; 20; 40",
+      "5; 10; 15; 20",
+      "1; 4; 9; 16",
+      "2; 3; 5; 8"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$q = 1$ bo‘lsa, $S_n$?",
+     "options": [
+      "$n b_1$",
+      "$b_1$",
+      "0",
+      "Aniqlanmagan"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$b_1 = 16$, $q = -\\dfrac12$. $b_4$?",
+     "options": [
+      "−2",
+      "2",
+      "−4",
+      "1"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$2^{10} = ?$",
+     "options": [
+      "1024",
+      "1000",
+      "512",
+      "2048"
+     ],
+     "answer": 0,
+     "explanation": ""
+    }
+   ]
+  },
+  "9": {
+   "slides": [
+    {
+     "kind": "title",
+     "title": "Funksiya. Funksiyaning berilish usullari",
+     "points": [
+      "Algebra · 10-sinf",
+      "Taksi haqi masofaga, harorat vaqtga bog‘liq — bularning barchasi funksiya"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "Funksiya tushunchasi",
+     "points": [
+      "$X$ to‘plamning har bir $x$ elementiga $Y$ to‘plamning yagona $y$ elementi mos qo‘yilsa",
+      "$y = f(x)$: $x$ — argument, $y$ — funksiya qiymati",
+      "Bir $x$ ga ikki xil $y$ mos kelsa, bu funksiya emas"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "x^2",
+        "label": "funksiya: har x ga bitta y"
+       }
+      ],
+      "x": [
+       -3,
+       3
+      ],
+      "xlabel": "x",
+      "ylabel": "y",
+      "caption": "Vertikal to‘g‘ri chiziq grafikni ko‘pi bilan bir nuqtada kesadi"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Aniqlanish va qiymatlar sohasi",
+     "points": [
+      "$D(f)$ — argument qabul qila oladigan qiymatlar to‘plami",
+      "$E(f)$ — funksiya qabul qiladigan qiymatlar to‘plami",
+      "Maxraj nolga teng bo‘lmasin, juft ildiz ostidagi ifoda manfiy bo‘lmasin"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "(x-1)^0.5",
+        "label": "y = √(x − 1)"
+       }
+      ],
+      "x": [
+       1,
+       10
+      ],
+      "xlabel": "x",
+      "ylabel": "y",
+      "caption": "D(f) = [1; +∞), E(f) = [0; +∞)"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Analitik usul",
+     "points": [
+      "Funksiya formula bilan beriladi",
+      "$y = 2x + 1$, $y = x^2$, $y = \\dfrac{1}{x}$",
+      "Bo‘lakli berilishi ham mumkin: $y = |x|$"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "2*x+1",
+        "label": "y = 2x + 1"
+       },
+       {
+        "fn": "abs(x)",
+        "label": "y = |x|"
+       },
+       {
+        "fn": "1/x",
+        "label": "y = 1/x"
+       }
+      ],
+      "x": [
+       0.2,
+       4
+      ],
+      "xlabel": "x",
+      "ylabel": "y",
+      "caption": "Turli formulalar — turli grafiklar",
+      "y": [
+       0,
+       9
+      ]
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Jadval usuli",
+     "points": [
+      "Argument va funksiya qiymatlari jadvalda yoziladi",
+      "Tajriba natijalari, kvadratlar jadvali, tariflar",
+      "Kamchiligi: oraliq qiymatlar ko‘rinmaydi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "x=1",
+       "x=2",
+       "x=3",
+       "x=4",
+       "x=5"
+      ],
+      "values": [
+       1,
+       4,
+       9,
+       16,
+       25
+      ],
+      "unit": "",
+      "caption": "y = x² funksiyaning jadval qiymatlari"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Grafik usul",
+     "points": [
+      "Funksiya grafigi — $(x; f(x))$ nuqtalar to‘plami",
+      "Ko‘rgazmali: o‘sish, kamayish, nollar bir qarashda ko‘rinadi",
+      "Kardiogramma, harorat grafigi, valyuta kursi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "sin(x)+0.3*sin(3*x)",
+        "label": "tajriba egri chizig‘i"
+       }
+      ],
+      "x": [
+       0,
+       12.57
+      ],
+      "xlabel": "t",
+      "ylabel": "y",
+      "caption": "Grafikdan funksiya xossalari o‘qiladi"
+     }
+    },
+    {
+     "kind": "example",
+     "title": "Misol",
+     "points": [
+      "$f(x) = \\dfrac{x + 3}{x - 2}$. $f(5)$ va $D(f)$?",
+      "$f(5) = \\dfrac{8}{3}$",
+      "$D(f)$: $x \\ne 2$, ya’ni $(-\\infty; 2) \\cup (2; +\\infty)$"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "summary",
+     "title": "Xulosa",
+     "points": [
+      "Funksiya: har bir $x$ ga yagona $y$",
+      "$D(f)$ — aniqlanish, $E(f)$ — qiymatlar sohasi",
+      "Berilish usullari: analitik, jadval, grafik, so‘z bilan"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    }
+   ],
+   "worksheet": [
+    {
+     "kind": "calc",
+     "title": "Qiymatini toping",
+     "intro": "",
+     "items": [
+      {
+       "task": "$f(x) = 3x - 2$. $f(4) = ?$",
+       "answer": "10"
+      },
+      {
+       "task": "$f(x) = x^2 - 2x$. $f(-3) = ?$",
+       "answer": "15"
+      },
+      {
+       "task": "$f(x) = \\dfrac{6}{x + 1}$. $f(2) = ?$",
+       "answer": "2"
+      }
+     ]
+    },
+    {
+     "kind": "find",
+     "title": "Aniqlanish sohasini toping",
+     "intro": "",
+     "items": [
+      {
+       "task": "$y = \\dfrac{1}{x - 5}$",
+       "answer": "$x \\ne 5$"
+      },
+      {
+       "task": "$y = \\sqrt{x + 4}$",
+       "answer": "$x \\ge -4$"
+      },
+      {
+       "task": "$y = \\dfrac{1}{\\sqrt{3 - x}}$",
+       "answer": "$x < 3$"
+      }
+     ]
+    },
+    {
+     "kind": "truefalse",
+     "title": "To‘g‘ri yoki noto‘g‘ri?",
+     "intro": "",
+     "items": [
+      {
+       "task": "Aylana biror $y = f(x)$ funksiyaning grafigi bo‘la oladi.",
+       "answer": "",
+       "truth": false
+      },
+      {
+       "task": "$y = x^2$ ning qiymatlar sohasi $[0; +\\infty)$.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "$y = \\dfrac{1}{x}$ funksiya $x = 0$ da aniqlangan.",
+       "answer": "",
+       "truth": false
+      },
+      {
+       "task": "Jadval ham funksiyani berish usuli.",
+       "answer": "",
+       "truth": true
+      }
+     ]
+    },
+    {
+     "kind": "draw",
+     "title": "Grafik chizing",
+     "intro": "",
+     "items": [
+      {
+       "task": "Jadval tuzib $y = x^2 - 1$ grafigini $[-3; 3]$ da chizing.",
+       "answer": "Parabola, uchi (0; −1)"
+      },
+      {
+       "task": "$y = |x| - 2$ grafigini chizing.",
+       "answer": "«V» shakl, uchi (0; −2)"
+      }
+     ]
+    },
+    {
+     "kind": "life",
+     "title": "Hayotiy masalalar",
+     "intro": "",
+     "items": [
+      {
+       "task": "Taksi: chaqiruv 5000 so‘m, har km 2000 so‘m. Yo‘l haqi formulasi va 8 km uchun to‘lov?",
+       "answer": "$y = 5000 + 2000x$; 21 000 so‘m"
+      },
+      {
+       "task": "Kvadrat yuzini tomoniga bog‘liq funksiya sifatida yozing. $D(f)$?",
+       "answer": "$S = a^2$, $a > 0$"
+      },
+      {
+       "task": "Mobil tarif: oyiga 30 000 so‘m, limitdan oshgan har MB 50 so‘m. 200 MB oshsa?",
+       "answer": "40 000 so‘m"
+      }
+     ]
+    },
+    {
+     "kind": "match",
+     "title": "Juftini toping",
+     "intro": "",
+     "items": [
+      {
+       "task": "$y = 2x + 1$",
+       "answer": "Analitik usul"
+      },
+      {
+       "task": "Kvadratlar jadvali",
+       "answer": "Jadval usuli"
+      },
+      {
+       "task": "Kardiogramma",
+       "answer": "Grafik usul"
+      },
+      {
+       "task": "«Har bir songa uning kvadratini mos qo‘yamiz»",
+       "answer": "So‘z bilan"
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "q": "$x$",
+     "a": "Argument"
+    },
+    {
+     "q": "$D(f)$",
+     "a": "Aniqlanish sohasi"
+    },
+    {
+     "q": "$E(f)$",
+     "a": "Qiymatlar sohasi"
+    },
+    {
+     "q": "Formula bilan berish",
+     "a": "Analitik usul"
+    },
+    {
+     "q": "$(x; f(x))$ nuqtalar to‘plami",
+     "a": "Grafik"
+    },
+    {
+     "q": "$y = \\sqrt{x}$ aniqlanish sohasi",
+     "a": "$x \\ge 0$"
+    },
+    {
+     "q": "$y = 1/x$ aniqlanish sohasi",
+     "a": "$x \\ne 0$"
+    },
+    {
+     "q": "Har $x$ ga yagona $y$",
+     "a": "Funksiya"
+    }
+   ],
+   "terms": [
+    "funksiya",
+    "argument",
+    "grafik",
+    "jadval",
+    "formula",
+    "soha",
+    "qiymat",
+    "analitik",
+    "moslik",
+    "koordinata"
+   ],
+   "questions": [
+    {
+     "text": "Funksiya nima?",
+     "options": [
+      "Har bir $x$ ga yagona $y$ mos qo‘yuvchi qoida",
+      "Har bir $x$ ga ikki $y$ mos qo‘yuvchi qoida",
+      "Ikki son yig‘indisi",
+      "Tenglama ildizi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$f(x) = 2x + 3$. $f(5)$?",
+     "options": [
+      "13",
+      "10",
+      "16",
+      "8"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$f(x) = x^2 - 1$. $f(-2)$?",
+     "options": [
+      "3",
+      "−5",
+      "−3",
+      "5"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$y = \\dfrac{1}{x - 3}$ ning aniqlanish sohasi?",
+     "options": [
+      "$x \\ne 3$",
+      "$x > 3$",
+      "$x \\ne 0$",
+      "Barcha sonlar"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$y = \\sqrt{x - 2}$ ning aniqlanish sohasi?",
+     "options": [
+      "$[2; +\\infty)$",
+      "$(2; +\\infty)$",
+      "$(-\\infty; 2]$",
+      "Barcha sonlar"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$y = x^2$ ning qiymatlar sohasi?",
+     "options": [
+      "$[0; +\\infty)$",
+      "Barcha sonlar",
+      "$(0; +\\infty)$",
+      "$(-\\infty; 0]$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Funksiyani formula bilan berish usuli?",
+     "options": [
+      "Analitik",
+      "Jadval",
+      "Grafik",
+      "Og‘zaki"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$y = f(x)$ da $x$ nima deb ataladi?",
+     "options": [
+      "Argument",
+      "Funksiya",
+      "Koeffitsiyent",
+      "Qiymat"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Qaysi chiziq $y = f(x)$ funksiya grafigi bo‘la olmaydi?",
+     "options": [
+      "Aylana",
+      "Parabola",
+      "To‘g‘ri chiziq (qiya)",
+      "Giperbola tarmog‘i"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$f(x) = 3x - 6$ ning noli?",
+     "options": [
+      "2",
+      "−6",
+      "3",
+      "−2"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$y = \\dfrac{x}{x^2 - 4}$ ning aniqlanish sohasi?",
+     "options": [
+      "$x \\ne \\pm 2$",
+      "$x \\ne 2$",
+      "$x \\ne 4$",
+      "$x \\ne 0$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$y = |x|$ ning qiymatlar sohasi?",
+     "options": [
+      "$[0; +\\infty)$",
+      "Barcha sonlar",
+      "$(-\\infty; 0]$",
+      "$(0; +\\infty)$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$f(x) = x^2 + 1$. $f(a + 1)$?",
+     "options": [
+      "$a^2 + 2a + 2$",
+      "$a^2 + 2$",
+      "$a^2 + 1$",
+      "$a^2 + 2a + 1$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$y = \\sqrt{9 - x^2}$ ning aniqlanish sohasi?",
+     "options": [
+      "$[-3; 3]$",
+      "$(-3; 3)$",
+      "$[0; 3]$",
+      "$x \\le 3$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$f(x) = \\dfrac{12}{x}$. $f(x) = 4$ bo‘ladigan $x$?",
+     "options": [
+      "3",
+      "48",
+      "8",
+      "$\\dfrac13$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Grafik $Oy$ o‘qini qaysi nuqtada kesadi?",
+     "options": [
+      "$(0; f(0))$",
+      "$(f(0); 0)$",
+      "$(1; f(1))$",
+      "$(0; 0)$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$y = 5$ funksiyaning grafigi?",
+     "options": [
+      "$Ox$ ga parallel to‘g‘ri chiziq",
+      "$Oy$ ga parallel to‘g‘ri chiziq",
+      "Nuqta",
+      "Parabola"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$y = 2x - 1$ ning qiymatlar sohasi?",
+     "options": [
+      "Barcha haqiqiy sonlar",
+      "$[-1; +\\infty)$",
+      "$(0; +\\infty)$",
+      "$[2; +\\infty)$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Taksi: 4000 so‘m + har km 1500 so‘m. 6 km uchun?",
+     "options": [
+      "13 000 so‘m",
+      "9000 so‘m",
+      "10 000 so‘m",
+      "33 000 so‘m"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$y = \\dfrac{1}{\\sqrt{x}}$ ning aniqlanish sohasi?",
+     "options": [
+      "$(0; +\\infty)$",
+      "$[0; +\\infty)$",
+      "$x \\ne 0$",
+      "Barcha sonlar"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$f(x) = x^2$, $g(x) = x + 1$. $f(g(2))$?",
+     "options": [
+      "9",
+      "5",
+      "6",
+      "7"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Vertikal to‘g‘ri chiziq funksiya grafigini ko‘pi bilan necha nuqtada kesadi?",
+     "options": [
+      "1",
+      "2",
+      "Cheksiz ko‘p",
+      "0"
+     ],
+     "answer": 0,
+     "explanation": ""
+    }
+   ]
+  }
+ }
+}
