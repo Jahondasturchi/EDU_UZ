@@ -1,0 +1,2645 @@
+{
+ "subject": "geometriya",
+ "grade": 10,
+ "language": "uz",
+ "lessons": {
+  "1": {
+   "slides": [
+    {
+     "kind": "title",
+     "title": "Geometriyaning mantiqiy tuzilishi",
+     "points": [
+      "Geometriya · 10-sinf",
+      "Yevklid 2300 yil oldin butun geometriyani bir nechta oddiy tasdiqdan keltirib chiqargan"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "Geometriya qanday quriladi?",
+     "points": [
+      "Asosiy (ta’riflanmaydigan) tushunchalar: nuqta, to‘g‘ri chiziq, tekislik",
+      "Ta’riflar: yangi tushuncha avvalgilari orqali tushuntiriladi",
+      "Aksiomalar: isbotsiz qabul qilinadigan tasdiqlar",
+      "Teoremalar: isbotlanadigan tasdiqlar"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "Asosiy tushunchalar",
+       "Aksiomalar",
+       "Ta’riflar",
+       "Teoremalar"
+      ],
+      "values": [
+       1,
+       2,
+       3,
+       4
+      ],
+      "unit": "",
+      "caption": "Geometriya binosi poydevordan yuqoriga quriladi"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Aksioma va teorema",
+     "points": [
+      "Aksioma: «Ixtiyoriy ikki nuqtadan yagona to‘g‘ri chiziq o‘tadi»",
+      "Teorema: shart («agar…») va xulosadan («u holda…») iborat",
+      "Isbot — aksiomalar va avval isbotlangan teoremalarga tayangan mulohazalar zanjiri"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "To‘g‘ri va teskari teorema",
+     "points": [
+      "To‘g‘ri: agar $A$ bo‘lsa, u holda $B$",
+      "Teskari: agar $B$ bo‘lsa, u holda $A$ — har doim ham to‘g‘ri emas",
+      "Misol: «Vertikal burchaklar teng» to‘g‘ri, «teng burchaklar vertikal» noto‘g‘ri"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "scene",
+      "name": "triangle",
+      "caption": "Pifagor teoremasi va unga teskari teorema ikkalasi ham to‘g‘ri"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Isbotlash usullari",
+     "points": [
+      "To‘g‘ridan-to‘g‘ri isbot: shartdan xulosaga",
+      "Teskarisini faraz qilish: xulosa noto‘g‘ri deb olinadi va ziddiyatga kelinadi",
+      "Qarshi misol: tasdiqni rad etish uchun bitta misol yetarli"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "formula",
+     "title": "Planimetriyadan eslatma",
+     "points": [
+      "Uchburchak burchaklari yig‘indisi $180^\\circ$",
+      "Pifagor teoremasi: $c^2 = a^2 + b^2$",
+      "Uchburchak yuzi: $S = \\dfrac12 ah$"
+     ],
+     "formula": "a^2 + b^2 = c^2",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "(25-x^2)^0.5",
+        "label": "c = 5: a² + b² = 25"
+       }
+      ],
+      "x": [
+       0,
+       5
+      ],
+      "xlabel": "a",
+      "ylabel": "b",
+      "caption": "Gipotenuzasi 5 bo‘lgan barcha to‘g‘ri burchakli uchburchaklar katetlari"
+     }
+    },
+    {
+     "kind": "question",
+     "title": "O‘ylab ko‘ring",
+     "points": [
+      "«Har qanday kvadrat romb» — to‘g‘rimi? Teskarisi-chi?",
+      "Nega aksiomalar isbotlanmaydi?"
+     ],
+     "formula": "",
+     "note": "To‘g‘ri; teskarisi noto‘g‘ri. Isbot biror narsaga tayanishi kerak — poydevor aksiomalardir.",
+     "visual": null
+    },
+    {
+     "kind": "summary",
+     "title": "Xulosa",
+     "points": [
+      "Asosiy tushunchalar → aksiomalar → ta’riflar → teoremalar",
+      "Teskari teorema alohida isbot talab qiladi",
+      "Isbot usullari: to‘g‘ridan-to‘g‘ri va teskarisini faraz qilish"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    }
+   ],
+   "worksheet": [
+    {
+     "kind": "match",
+     "title": "Juftini toping",
+     "intro": "",
+     "items": [
+      {
+       "task": "Isbotsiz qabul qilinadi",
+       "answer": "Aksioma"
+      },
+      {
+       "task": "Isbotlanadi",
+       "answer": "Teorema"
+      },
+      {
+       "task": "Tushuncha mazmunini ochadi",
+       "answer": "Ta’rif"
+      },
+      {
+       "task": "Teoremadan bevosita kelib chiqadi",
+       "answer": "Natija"
+      }
+     ]
+    },
+    {
+     "kind": "truefalse",
+     "title": "To‘g‘ri yoki noto‘g‘ri?",
+     "intro": "",
+     "items": [
+      {
+       "task": "Nuqta — ta’riflanmaydigan asosiy tushuncha.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Har qanday teoremaning teskarisi ham to‘g‘ri.",
+       "answer": "",
+       "truth": false
+      },
+      {
+       "task": "Tasdiqni rad etish uchun bitta qarshi misol yetarli.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Aksiomalar teoremalar yordamida isbotlanadi.",
+       "answer": "",
+       "truth": false
+      }
+     ]
+    },
+    {
+     "kind": "logic",
+     "title": "Teskari teoremani tuzing va to‘g‘riligini aniqlang",
+     "intro": "",
+     "items": [
+      {
+       "task": "Agar to‘rtburchak kvadrat bo‘lsa, uning diagonallari teng.",
+       "answer": "Teskarisi noto‘g‘ri (to‘g‘ri to‘rtburchak)"
+      },
+      {
+       "task": "Agar uchburchak teng yonli bo‘lsa, asosidagi burchaklari teng.",
+       "answer": "Teskarisi to‘g‘ri"
+      },
+      {
+       "task": "Agar son 4 ga bo‘linsa, u juft.",
+       "answer": "Teskarisi noto‘g‘ri (6)"
+      }
+     ]
+    },
+    {
+     "kind": "calc",
+     "title": "Planimetriyani eslaymiz",
+     "intro": "",
+     "items": [
+      {
+       "task": "Katetlari 6 va 8. Gipotenuza?",
+       "answer": "10"
+      },
+      {
+       "task": "Uchburchakning ikki burchagi $50^\\circ$ va $70^\\circ$. Uchinchisi?",
+       "answer": "$60^\\circ$"
+      },
+      {
+       "task": "Asosi 10, balandligi 6 bo‘lgan uchburchak yuzi?",
+       "answer": "30"
+      }
+     ]
+    },
+    {
+     "kind": "create",
+     "title": "Mustaqil ijod",
+     "intro": "",
+     "items": [
+      {
+       "task": "Teskarisini faraz qilish usuli bilan isbotlang: «Bir to‘g‘ri chiziqqa perpendikulyar ikki to‘g‘ri chiziq (tekislikda) kesishmaydi».",
+       "answer": "Kesishsa, uchburchakda ikkita to‘g‘ri burchak bo‘lar edi"
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "q": "Isbotsiz qabul qilinadigan tasdiq",
+     "a": "Aksioma"
+    },
+    {
+     "q": "Isbotlanadigan tasdiq",
+     "a": "Teorema"
+    },
+    {
+     "q": "«Negizlar» asari muallifi",
+     "a": "Yevklid"
+    },
+    {
+     "q": "Teorema qismlari",
+     "a": "Shart va xulosa"
+    },
+    {
+     "q": "Tasdiqni rad etuvchi misol",
+     "a": "Qarshi misol"
+    },
+    {
+     "q": "Asosiy tushunchalar",
+     "a": "Nuqta, to‘g‘ri chiziq, tekislik"
+    },
+    {
+     "q": "Tekislikdagi geometriya",
+     "a": "Planimetriya"
+    },
+    {
+     "q": "Fazodagi geometriya",
+     "a": "Stereometriya"
+    }
+   ],
+   "terms": [
+    "aksioma",
+    "teorema",
+    "isbot",
+    "tarif",
+    "nuqta",
+    "tekislik",
+    "yevklid",
+    "xulosa",
+    "mantiq",
+    "shart"
+   ],
+   "questions": [
+    {
+     "text": "Isbotsiz qabul qilinadigan tasdiq?",
+     "options": [
+      "Aksioma",
+      "Teorema",
+      "Ta’rif",
+      "Natija"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Isbotlanishi kerak bo‘lgan tasdiq?",
+     "options": [
+      "Teorema",
+      "Aksioma",
+      "Ta’rif",
+      "Asosiy tushuncha"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Geometriyaning asosiy tushunchalari?",
+     "options": [
+      "Nuqta, to‘g‘ri chiziq, tekislik",
+      "Uchburchak, kvadrat, doira",
+      "Burchak, kesma, nur",
+      "Teorema, aksioma, ta’rif"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "«Negizlar» asarining muallifi?",
+     "options": [
+      "Yevklid",
+      "Pifagor",
+      "Arximed",
+      "Fales"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Teorema qanday qismlardan iborat?",
+     "options": [
+      "Shart va xulosa",
+      "Ta’rif va aksioma",
+      "Chizma va formula",
+      "Savol va javob"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Teskari teorema qanday hosil qilinadi?",
+     "options": [
+      "Shart va xulosa o‘rni almashtiriladi",
+      "Shart inkor qilinadi",
+      "Xulosa inkor qilinadi",
+      "Teorema takrorlanadi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "«Vertikal burchaklar teng» teoremasining teskarisi…",
+     "options": [
+      "noto‘g‘ri",
+      "to‘g‘ri",
+      "aksioma",
+      "ta’rif"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Teskarisini faraz qilish usulida nima qilinadi?",
+     "options": [
+      "Xulosa noto‘g‘ri deb faraz qilinib, ziddiyatga kelinadi",
+      "Shart o‘zgartiriladi",
+      "Chizma o‘lchanadi",
+      "Misollar sanab chiqiladi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Tasdiqning noto‘g‘riligini ko‘rsatish uchun nima yetarli?",
+     "options": [
+      "Bitta qarshi misol",
+      "O‘nta misol",
+      "Chizma",
+      "Aksioma"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Tekislikdagi shakllarni o‘rganuvchi bo‘lim?",
+     "options": [
+      "Planimetriya",
+      "Stereometriya",
+      "Trigonometriya",
+      "Algebra"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Fazodagi shakllarni o‘rganuvchi bo‘lim?",
+     "options": [
+      "Stereometriya",
+      "Planimetriya",
+      "Topologiya",
+      "Arifmetika"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Ikki nuqtadan nechta to‘g‘ri chiziq o‘tadi?",
+     "options": [
+      "Faqat bitta",
+      "Ikkita",
+      "Cheksiz ko‘p",
+      "Hech qancha"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Katetlari 5 va 12 bo‘lgan uchburchak gipotenuzasi?",
+     "options": [
+      "13",
+      "17",
+      "7",
+      "15"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Uchburchak ichki burchaklari yig‘indisi?",
+     "options": [
+      "$180^\\circ$",
+      "$360^\\circ$",
+      "$90^\\circ$",
+      "$270^\\circ$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "«Agar to‘rtburchak romb bo‘lsa, diagonallari perpendikulyar». Teskarisi…",
+     "options": [
+      "noto‘g‘ri",
+      "to‘g‘ri",
+      "aksioma",
+      "ma’nosiz"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Teoremadan bevosita kelib chiqadigan tasdiq?",
+     "options": [
+      "Natija",
+      "Aksioma",
+      "Ta’rif",
+      "Gipoteza"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Yordamchi teorema qanday ataladi?",
+     "options": [
+      "Lemma",
+      "Aksioma",
+      "Postulat",
+      "Natija"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Tomonlari 3, 4, 5 bo‘lgan uchburchak…",
+     "options": [
+      "to‘g‘ri burchakli",
+      "o‘tkir burchakli",
+      "o‘tmas burchakli",
+      "teng yonli"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "«Har qanday kvadrat to‘g‘ri to‘rtburchak» tasdig‘i…",
+     "options": [
+      "to‘g‘ri",
+      "noto‘g‘ri",
+      "teskarisi ham to‘g‘ri",
+      "aksioma"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Yevklidning beshinchi postulati nima haqida?",
+     "options": [
+      "Parallel to‘g‘ri chiziqlar",
+      "Aylana",
+      "To‘g‘ri burchak",
+      "Nuqta"
+     ],
+     "answer": 0,
+     "explanation": ""
+    }
+   ]
+  },
+  "2": {
+   "slides": [
+    {
+     "kind": "title",
+     "title": "Geometrik masalalar va ularni yechish usullari",
+     "points": [
+      "Geometriya · 10-sinf",
+      "Hisoblash, isbotlash va yasash — uch xil masala"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "Masala turlari",
+     "points": [
+      "Hisoblashga doir: uzunlik, burchak, yuzni topish",
+      "Isbotlashga doir: tasdiqni asoslash",
+      "Yasashga doir: sirkul va chizg‘ich bilan shakl yasash"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "Yechish bosqichlari",
+     "points": [
+      "1. Shartni tahlil qilish, chizma chizish",
+      "2. Reja tuzish: qaysi teorema, qaysi formula",
+      "3. Yechish va javobni tekshirish"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "scene",
+      "name": "triangle",
+      "caption": "Yaxshi chizma — masalaning yarmi"
+     }
+    },
+    {
+     "kind": "formula",
+     "title": "Asosiy formulalar",
+     "points": [
+      "Sinuslar teoremasi: $\\dfrac{a}{\\sin A} = \\dfrac{b}{\\sin B} = 2R$",
+      "Kosinuslar teoremasi: $c^2 = a^2 + b^2 - 2ab\\cos C$",
+      "Yuz: $S = \\dfrac12 ab\\sin C$, Geron formulasi"
+     ],
+     "formula": "c^2 = a^2 + b^2 - 2ab\\cos C",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "(25-24*cos(x))^0.5",
+        "label": "c(C), a = 3, b = 4"
+       }
+      ],
+      "x": [
+       0,
+       3.1416
+      ],
+      "xlabel": "C, rad",
+      "ylabel": "c",
+      "caption": "Burchak ortsa, qarshisidagi tomon uzayadi: 1 dan 7 gacha"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Algebraik usul",
+     "points": [
+      "Noma’lum $x$ bilan belgilanadi",
+      "Teoremalar asosida tenglama tuziladi",
+      "Misol: to‘g‘ri to‘rtburchak perimetri 28, diagonali 10 → tomonlari 6 va 8"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "x^2+(14-x)^2",
+        "label": "d² = x² + (14 − x)²"
+       },
+       {
+        "fn": "100",
+        "label": "d² = 100"
+       }
+      ],
+      "x": [
+       0,
+       14
+      ],
+      "xlabel": "x",
+      "ylabel": "d²",
+      "caption": "Kesishish nuqtalari x = 6 va x = 8"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Yuzlar va o‘xshashlik usuli",
+     "points": [
+      "Yuzlar usuli: bir shaklning yuzini ikki xil ifodalash",
+      "O‘xshashlik usuli: o‘xshash uchburchaklar tomonlari proporsional",
+      "Yuzlar nisbati o‘xshashlik koeffitsiyenti kvadratiga teng"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "x^2",
+        "label": "S nisbati = k²"
+       }
+      ],
+      "x": [
+       0,
+       4
+      ],
+      "xlabel": "k",
+      "ylabel": "S",
+      "caption": "Tomonlar 2 marta kattalashsa, yuz 4 marta ortadi"
+     }
+    },
+    {
+     "kind": "example",
+     "title": "Misol",
+     "points": [
+      "Tomonlari 13, 14, 15 bo‘lgan uchburchak yuzi?",
+      "$p = 21$, $S = \\sqrt{21 \\cdot 8 \\cdot 7 \\cdot 6} = 84$",
+      "14 ga tushirilgan balandlik: $h = 2S/14 = 12$"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "summary",
+     "title": "Xulosa",
+     "points": [
+      "Chizma → reja → yechim → tekshirish",
+      "Usullar: algebraik, yuzlar, o‘xshashlik, koordinatalar, vektorlar",
+      "Sinuslar va kosinuslar teoremasi — asosiy qurol"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    }
+   ],
+   "worksheet": [
+    {
+     "kind": "calc",
+     "title": "Hisoblang",
+     "intro": "",
+     "items": [
+      {
+       "task": "$a = 5$, $b = 8$, $C = 60^\\circ$. $c = ?$",
+       "answer": "7"
+      },
+      {
+       "task": "$a = 6$, $b = 10$, $C = 30^\\circ$. Yuz?",
+       "answer": "15"
+      },
+      {
+       "task": "Tomonlari 5, 5, 6 bo‘lgan uchburchak yuzi?",
+       "answer": "12"
+      }
+     ]
+    },
+    {
+     "kind": "find",
+     "title": "Algebraik usul",
+     "intro": "",
+     "items": [
+      {
+       "task": "To‘g‘ri to‘rtburchak yuzi 48, bir tomoni ikkinchisidan 2 ga uzun. Tomonlari?",
+       "answer": "6 va 8"
+      },
+      {
+       "task": "To‘g‘ri burchakli uchburchakda gipotenuza 10, bir katet ikkinchisidan 2 ga uzun. Katetlar?",
+       "answer": "6 va 8"
+      },
+      {
+       "task": "Romb diagonallari 3 : 4 nisbatda, tomoni 10. Diagonallari?",
+       "answer": "12 va 16"
+      }
+     ]
+    },
+    {
+     "kind": "truefalse",
+     "title": "To‘g‘ri yoki noto‘g‘ri?",
+     "intro": "",
+     "items": [
+      {
+       "task": "O‘xshash uchburchaklar yuzlari nisbati $k^2$ ga teng.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Kosinuslar teoremasi faqat to‘g‘ri burchakli uchburchak uchun.",
+       "answer": "",
+       "truth": false
+      },
+      {
+       "task": "$C = 90^\\circ$ da kosinuslar teoremasi Pifagor teoremasiga aylanadi.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Uchburchak tomonlari 2, 3, 6 bo‘lishi mumkin.",
+       "answer": "",
+       "truth": false
+      }
+     ]
+    },
+    {
+     "kind": "life",
+     "title": "Hayotiy masalalar",
+     "intro": "",
+     "items": [
+      {
+       "task": "Daraxt soyasi 12 m, 1,5 m tayoq soyasi 2 m. Daraxt balandligi?",
+       "answer": "9 m"
+      },
+      {
+       "task": "Ikki yo‘l $60^\\circ$ burchak ostida ajraladi. Birida 3 km, ikkinchisida 8 km yurgan sayyohlar orasidagi masofa?",
+       "answer": "7 km"
+      },
+      {
+       "task": "Narvon 5 m, devordan 3 m uzoqda. Qancha balandlikka yetadi?",
+       "answer": "4 m"
+      }
+     ]
+    },
+    {
+     "kind": "draw",
+     "title": "Yasang",
+     "intro": "",
+     "items": [
+      {
+       "task": "Sirkul va chizg‘ich yordamida kesmaning o‘rta perpendikulyarini yasang.",
+       "answer": ""
+      },
+      {
+       "task": "Berilgan burchak bissektrisasini yasang.",
+       "answer": ""
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "q": "Kosinuslar teoremasi",
+     "a": "$c^2 = a^2+b^2-2ab\\cos C$"
+    },
+    {
+     "q": "Sinuslar teoremasi",
+     "a": "$a/\\sin A = 2R$"
+    },
+    {
+     "q": "Yuz (ikki tomon va burchak)",
+     "a": "$\\frac12 ab\\sin C$"
+    },
+    {
+     "q": "Geron formulasi",
+     "a": "$\\sqrt{p(p-a)(p-b)(p-c)}$"
+    },
+    {
+     "q": "O‘xshash shakllar yuzlari nisbati",
+     "a": "$k^2$"
+    },
+    {
+     "q": "Yasash asboblari",
+     "a": "Sirkul va chizg‘ich"
+    },
+    {
+     "q": "13, 14, 15 uchburchak yuzi",
+     "a": "84"
+    },
+    {
+     "q": "Noma’lumni $x$ deb olish",
+     "a": "Algebraik usul"
+    }
+   ],
+   "terms": [
+    "masala",
+    "chizma",
+    "sinus",
+    "kosinus",
+    "yasash",
+    "isbot",
+    "geron",
+    "sirkul",
+    "nisbat",
+    "yuz"
+   ],
+   "questions": [
+    {
+     "text": "Geometrik masalalarning uch turi?",
+     "options": [
+      "Hisoblash, isbotlash, yasash",
+      "Oson, o‘rta, qiyin",
+      "Og‘zaki, yozma, test",
+      "Tekis, fazoviy, aralash"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Kosinuslar teoremasi?",
+     "options": [
+      "$c^2 = a^2 + b^2 - 2ab\\cos C$",
+      "$c^2 = a^2 + b^2 + 2ab\\cos C$",
+      "$c = a + b - 2ab\\cos C$",
+      "$c^2 = a^2 - b^2$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Sinuslar teoremasi?",
+     "options": [
+      "$\\dfrac{a}{\\sin A} = \\dfrac{b}{\\sin B}$",
+      "$a\\sin A = b\\sin B$",
+      "$\\dfrac{a}{\\cos A} = \\dfrac{b}{\\cos B}$",
+      "$a + \\sin A = b + \\sin B$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$a = 3$, $b = 5$, $C = 120^\\circ$. $c$?",
+     "options": [
+      "7",
+      "$\\sqrt{19}$",
+      "8",
+      "4"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$a = 4$, $b = 6$, $C = 30^\\circ$. Yuz?",
+     "options": [
+      "6",
+      "12",
+      "24",
+      "$6\\sqrt3$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Tomonlari 3, 4, 5 bo‘lgan uchburchak yuzi?",
+     "options": [
+      "6",
+      "12",
+      "10",
+      "7,5"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Tomonlari 6, 8, 10 bo‘lgan uchburchakka tashqi chizilgan aylana radiusi?",
+     "options": [
+      "5",
+      "4",
+      "10",
+      "2"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "O‘xshash uchburchaklar tomonlari 1 : 3 nisbatda. Yuzlari nisbati?",
+     "options": [
+      "1 : 9",
+      "1 : 3",
+      "1 : 6",
+      "1 : 27"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Yasashga doir masalalarda qaysi asboblar ishlatiladi?",
+     "options": [
+      "Sirkul va darajasiz chizg‘ich",
+      "Transportir",
+      "Kalkulyator",
+      "Faqat chizg‘ich"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Teng tomonli uchburchak tomoni 4. Yuzi?",
+     "options": [
+      "$4\\sqrt3$",
+      "8",
+      "16",
+      "$2\\sqrt3$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "To‘g‘ri to‘rtburchak tomonlari 5 va 12. Diagonali?",
+     "options": [
+      "13",
+      "17",
+      "60",
+      "7"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Romb diagonallari 6 va 8. Tomoni?",
+     "options": [
+      "5",
+      "7",
+      "10",
+      "14"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Romb diagonallari 6 va 8. Yuzi?",
+     "options": [
+      "24",
+      "48",
+      "14",
+      "12"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$a = 10$, $\\sin A = 0{,}5$. Tashqi chizilgan aylana radiusi?",
+     "options": [
+      "10",
+      "5",
+      "20",
+      "2,5"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Uchburchak tomonlari bo‘la olmaydigan uchlik?",
+     "options": [
+      "2, 3, 6",
+      "3, 4, 5",
+      "5, 5, 8",
+      "7, 8, 9"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "2 m tayoq soyasi 3 m, bino soyasi 18 m. Bino balandligi?",
+     "options": [
+      "12 m",
+      "27 m",
+      "9 m",
+      "6 m"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Tomonlari 13, 14, 15 uchburchakning yarim perimetri?",
+     "options": [
+      "21",
+      "42",
+      "14",
+      "84"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Kosinuslar teoremasi $C = 90^\\circ$ da qaysi teoremaga aylanadi?",
+     "options": [
+      "Pifagor teoremasiga",
+      "Sinuslar teoremasiga",
+      "Fales teoremasiga",
+      "Geron formulasiga"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Teng yonli uchburchak yon tomoni 10, asosi 12. Asosga tushirilgan balandlik?",
+     "options": [
+      "8",
+      "6",
+      "10",
+      "$2\\sqrt{11}$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "To‘g‘ri burchakli uchburchakka ichki chizilgan aylana radiusi (katetlar 3 va 4)?",
+     "options": [
+      "1",
+      "2",
+      "2,5",
+      "0,5"
+     ],
+     "answer": 0,
+     "explanation": ""
+    }
+   ]
+  },
+  "4": {
+   "slides": [
+    {
+     "kind": "title",
+     "title": "Stereometriyaning asosiy tushunchalari",
+     "points": [
+      "Geometriya · 10-sinf",
+      "Tekislikdan fazoga: uchinchi o‘lchov qo‘shiladi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "Stereometriya nima?",
+     "points": [
+      "Fazodagi shakllar xossalarini o‘rganadi",
+      "Asosiy tushunchalar: nuqta, to‘g‘ri chiziq, tekislik",
+      "Tekisliklar yunon harflari bilan belgilanadi: $\\alpha$, $\\beta$, $\\gamma$"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "surface",
+      "fn": "0.4*x+0.2*y",
+      "range": [
+       -2,
+       2
+      ],
+      "caption": "Tekislik fazoda cheksiz davom etadi"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Stereometriya aksiomalari",
+     "points": [
+      "A1. Bir to‘g‘ri chiziqda yotmagan uch nuqtadan yagona tekislik o‘tadi",
+      "A2. To‘g‘ri chiziqning ikki nuqtasi tekislikda yotsa, butun to‘g‘ri chiziq shu tekislikda yotadi",
+      "A3. Ikki tekislik umumiy nuqtaga ega bo‘lsa, ular shu nuqtadan o‘tuvchi to‘g‘ri chiziq bo‘ylab kesishadi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "surface",
+      "fn": "abs(x)",
+      "range": [
+       -2,
+       2
+      ],
+      "caption": "Ikki tekislik to‘g‘ri chiziq bo‘ylab kesishadi"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Aksiomalardan natijalar",
+     "points": [
+      "To‘g‘ri chiziq va unda yotmagan nuqtadan yagona tekislik o‘tadi",
+      "Kesishuvchi ikki to‘g‘ri chiziqdan yagona tekislik o‘tadi",
+      "Parallel ikki to‘g‘ri chiziqdan yagona tekislik o‘tadi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "Hayotdan misollar",
+     "points": [
+      "Uch oyoqli kursi liqillamaydi: uch nuqta — bitta tekislik",
+      "To‘rt oyoqli stol liqillashi mumkin: to‘rtinchi nuqta tekislikda yotmasligi mumkin",
+      "Eshik ikki oshiq-moshiq va qulf bilan mahkamlanadi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "1 nuqta",
+       "2 nuqta",
+       "3 nuqta (bir chiziqda emas)"
+      ],
+      "values": [
+       0,
+       0,
+       1
+      ],
+      "unit": "",
+      "caption": "Faqat uch nuqta tekislikni yagona aniqlaydi (1 = ha)"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Belgilashlar",
+     "points": [
+      "$A \\in \\alpha$ — nuqta tekislikda yotadi",
+      "$a \\subset \\alpha$ — to‘g‘ri chiziq tekislikda yotadi",
+      "$\\alpha \\cap \\beta = c$ — tekisliklar $c$ to‘g‘ri chiziq bo‘ylab kesishadi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "question",
+     "title": "O‘ylab ko‘ring",
+     "points": [
+      "To‘rt nuqta doim bir tekislikda yotadimi?",
+      "Uchta to‘g‘ri chiziq juft-juft kesishsa, ular bir tekislikda yotadimi?"
+     ],
+     "formula": "",
+     "note": "Yo‘q (tetraedr uchlari). Kesishish nuqtalari har xil bo‘lsa — ha; bir nuqtada kesishsa — shart emas.",
+     "visual": null
+    },
+    {
+     "kind": "summary",
+     "title": "Xulosa",
+     "points": [
+      "Uch nuqta → yagona tekislik",
+      "Ikki nuqtasi tekislikda → to‘g‘ri chiziq tekislikda",
+      "Ikki tekislik to‘g‘ri chiziq bo‘ylab kesishadi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    }
+   ],
+   "worksheet": [
+    {
+     "kind": "truefalse",
+     "title": "To‘g‘ri yoki noto‘g‘ri?",
+     "intro": "",
+     "items": [
+      {
+       "task": "Ixtiyoriy uch nuqtadan yagona tekislik o‘tadi.",
+       "answer": "",
+       "truth": false
+      },
+      {
+       "task": "Ikki tekislik faqat bitta umumiy nuqtaga ega bo‘lishi mumkin.",
+       "answer": "",
+       "truth": false
+      },
+      {
+       "task": "Kesishuvchi ikki to‘g‘ri chiziq yagona tekislikni aniqlaydi.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "To‘rt nuqta har doim bir tekislikda yotadi.",
+       "answer": "",
+       "truth": false
+      }
+     ]
+    },
+    {
+     "kind": "match",
+     "title": "Belgilarni o‘qing",
+     "intro": "",
+     "items": [
+      {
+       "task": "$A \\in \\alpha$",
+       "answer": "A nuqta α tekislikda yotadi"
+      },
+      {
+       "task": "$a \\subset \\alpha$",
+       "answer": "a to‘g‘ri chiziq α da yotadi"
+      },
+      {
+       "task": "$\\alpha \\cap \\beta = c$",
+       "answer": "Tekisliklar c bo‘ylab kesishadi"
+      },
+      {
+       "task": "$B \\notin \\alpha$",
+       "answer": "B nuqta α da yotmaydi"
+      }
+     ]
+    },
+    {
+     "kind": "logic",
+     "title": "Mantiqiy savollar",
+     "intro": "",
+     "items": [
+      {
+       "task": "Bir to‘g‘ri chiziqda yotgan uch nuqtadan nechta tekislik o‘tadi?",
+       "answer": "Cheksiz ko‘p"
+      },
+      {
+       "task": "To‘g‘ri chiziqning bir nuqtasi tekislikda yotadi, ikkinchisi yotmaydi. Umumiy nuqtalar soni?",
+       "answer": "Bitta"
+      },
+      {
+       "task": "Bir tekislikda yotmagan 4 nuqta nechta tekislikni aniqlaydi?",
+       "answer": "4 ta (tetraedr yoqlari)"
+      }
+     ]
+    },
+    {
+     "kind": "life",
+     "title": "Hayotiy masalalar",
+     "intro": "",
+     "items": [
+      {
+       "task": "Fotoapparat shtativi nega uch oyoqli?",
+       "answer": "Uch nuqta har doim bitta tekislikda yotadi, liqillamaydi"
+      },
+      {
+       "task": "Duradgor taxta tekisligini qanday tekshiradi?",
+       "answer": "To‘g‘ri chizg‘ichni turli yo‘nalishda qo‘yib: A2 aksioma"
+      },
+      {
+       "task": "Xona devori va poli qanday shakl bo‘ylab kesishadi?",
+       "answer": "To‘g‘ri chiziq bo‘ylab"
+      }
+     ]
+    },
+    {
+     "kind": "draw",
+     "title": "Chizing",
+     "intro": "",
+     "items": [
+      {
+       "task": "Kesishuvchi ikki tekislikni va ularning kesishish chizig‘ini chizing.",
+       "answer": ""
+      },
+      {
+       "task": "Kub chizing va uning bitta yog‘ida yotuvchi 4 nuqtani belgilang.",
+       "answer": ""
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "q": "Fazodagi geometriya",
+     "a": "Stereometriya"
+    },
+    {
+     "q": "Tekislikni aniqlovchi nuqtalar soni",
+     "a": "Uchta (bir chiziqda emas)"
+    },
+    {
+     "q": "Ikki tekislik kesishmasi",
+     "a": "To‘g‘ri chiziq"
+    },
+    {
+     "q": "$\\in$",
+     "a": "Tegishli"
+    },
+    {
+     "q": "$\\subset$",
+     "a": "Yotadi (qism to‘plam)"
+    },
+    {
+     "q": "$\\cap$",
+     "a": "Kesishma"
+    },
+    {
+     "q": "Tekisliklar belgilanishi",
+     "a": "Yunon harflari"
+    },
+    {
+     "q": "Liqillamaydigan kursi",
+     "a": "Uch oyoqli"
+    }
+   ],
+   "terms": [
+    "tekislik",
+    "fazo",
+    "nuqta",
+    "aksioma",
+    "kesishma",
+    "stereometriya",
+    "chiziq",
+    "tetraedr",
+    "kub",
+    "yotadi"
+   ],
+   "questions": [
+    {
+     "text": "Stereometriya nimani o‘rganadi?",
+     "options": [
+      "Fazodagi shakllarni",
+      "Tekislikdagi shakllarni",
+      "Sonlarni",
+      "Funksiyalarni"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Yagona tekislik o‘tishi uchun uch nuqta qanday bo‘lishi kerak?",
+     "options": [
+      "Bir to‘g‘ri chiziqda yotmasligi kerak",
+      "Bir to‘g‘ri chiziqda yotishi kerak",
+      "Ustma-ust tushishi kerak",
+      "Ixtiyoriy"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Ikki tekislik umumiy nuqtaga ega bo‘lsa, ular…",
+     "options": [
+      "to‘g‘ri chiziq bo‘ylab kesishadi",
+      "bir nuqtada kesishadi",
+      "ustma-ust tushadi",
+      "kesishmaydi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "To‘g‘ri chiziqning ikki nuqtasi tekislikda yotsa…",
+     "options": [
+      "butun to‘g‘ri chiziq tekislikda yotadi",
+      "faqat shu ikki nuqta yotadi",
+      "to‘g‘ri chiziq tekislikni kesadi",
+      "to‘g‘ri chiziq parallel"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Bir to‘g‘ri chiziqda yotgan uch nuqtadan nechta tekislik o‘tadi?",
+     "options": [
+      "Cheksiz ko‘p",
+      "Bitta",
+      "Uchta",
+      "Hech qancha"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Kesishuvchi ikki to‘g‘ri chiziqdan nechta tekislik o‘tadi?",
+     "options": [
+      "Bitta",
+      "Ikkita",
+      "Cheksiz ko‘p",
+      "Hech qancha"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "To‘g‘ri chiziq va unda yotmagan nuqtadan nechta tekislik o‘tadi?",
+     "options": [
+      "Bitta",
+      "Ikkita",
+      "Cheksiz ko‘p",
+      "Hech qancha"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$A \\in \\alpha$ yozuvi nimani bildiradi?",
+     "options": [
+      "A nuqta α tekislikda yotadi",
+      "A nuqta α da yotmaydi",
+      "A tekislik α ga parallel",
+      "A va α kesishadi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Tekisliklar odatda qanday belgilanadi?",
+     "options": [
+      "Yunon harflari bilan",
+      "Raqamlar bilan",
+      "Katta lotin harflari bilan",
+      "Rim raqamlari bilan"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Bir tekislikda yotmagan to‘rt nuqta nechta tekislik aniqlaydi?",
+     "options": [
+      "4",
+      "1",
+      "3",
+      "6"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Uch oyoqli kursi nega liqillamaydi?",
+     "options": [
+      "Uch nuqtadan doim tekislik o‘tadi",
+      "U og‘ir",
+      "Oyoqlari qisqa",
+      "Pol tekis"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "To‘g‘ri chiziq tekislik bilan nechta umumiy nuqtaga ega bo‘lishi mumkin?",
+     "options": [
+      "0, 1 yoki cheksiz ko‘p",
+      "Faqat 1",
+      "Faqat 2",
+      "0 yoki 2"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Parallel ikki to‘g‘ri chiziqdan nechta tekislik o‘tadi?",
+     "options": [
+      "Bitta",
+      "Ikkita",
+      "Cheksiz ko‘p",
+      "Hech qancha"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Bitta to‘g‘ri chiziqdan nechta tekislik o‘tadi?",
+     "options": [
+      "Cheksiz ko‘p",
+      "Bitta",
+      "Ikkita",
+      "Hech qancha"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Kubning nechta yog‘i bor?",
+     "options": [
+      "6",
+      "8",
+      "12",
+      "4"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Kubning nechta qirrasi bor?",
+     "options": [
+      "12",
+      "6",
+      "8",
+      "10"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Kubning nechta uchi bor?",
+     "options": [
+      "8",
+      "6",
+      "12",
+      "4"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\alpha \\cap \\beta = c$ yozuvi?",
+     "options": [
+      "Tekisliklar c to‘g‘ri chiziq bo‘ylab kesishadi",
+      "Tekisliklar parallel",
+      "c nuqta ikkala tekislikda",
+      "Tekisliklar teng"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Fazoning asosiy shakllari?",
+     "options": [
+      "Nuqta, to‘g‘ri chiziq, tekislik",
+      "Kub, shar, silindr",
+      "Kesma, nur, burchak",
+      "Uchburchak, doira"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Uch tekislik eng ko‘pi bilan fazoni nechta qismga bo‘ladi?",
+     "options": [
+      "8",
+      "6",
+      "4",
+      "7"
+     ],
+     "answer": 0,
+     "explanation": ""
+    }
+   ]
+  },
+  "6": {
+   "slides": [
+    {
+     "kind": "title",
+     "title": "Fazoda to‘g‘ri chiziqlar va tekisliklar",
+     "points": [
+      "Geometriya · 10-sinf",
+      "Ikki to‘g‘ri chiziq kesishmaydi ham, parallel ham emas — shunday bo‘lishi mumkinmi?"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "Ikki to‘g‘ri chiziqning o‘zaro vaziyati",
+     "points": [
+      "Kesishadi: bitta umumiy nuqta, bir tekislikda",
+      "Parallel: bir tekislikda yotadi va kesishmaydi",
+      "Ayqash: bir tekislikda yotmaydi (ko‘prik va uning ostidagi yo‘l)"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "Kesishuvchi",
+       "Parallel",
+       "Ayqash"
+      ],
+      "values": [
+       1,
+       0,
+       0
+      ],
+      "unit": "",
+      "caption": "Umumiy nuqtalar soni"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "To‘g‘ri chiziq va tekislik",
+     "points": [
+      "Tekislikda yotadi: cheksiz ko‘p umumiy nuqta",
+      "Kesadi: bitta umumiy nuqta",
+      "Parallel: umumiy nuqta yo‘q"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "surface",
+      "fn": "0.3*x",
+      "range": [
+       -2,
+       2
+      ],
+      "caption": "Tekislik va unga nisbatan to‘g‘ri chiziqlar"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Parallellik alomati",
+     "points": [
+      "Agar tekislikda yotmagan to‘g‘ri chiziq shu tekislikdagi biror to‘g‘ri chiziqqa parallel bo‘lsa",
+      "u holda u tekislikning o‘ziga ham parallel",
+      "$a \\parallel b$, $b \\subset \\alpha$, $a \\not\\subset \\alpha \\Rightarrow a \\parallel \\alpha$"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "Ikki tekislikning o‘zaro vaziyati",
+     "points": [
+      "Kesishadi: to‘g‘ri chiziq bo‘ylab",
+      "Parallel: umumiy nuqtasi yo‘q (pol va shift)",
+      "Alomat: bir tekislikdagi kesishuvchi ikki to‘g‘ri chiziq ikkinchisidagi ikki to‘g‘ri chiziqqa parallel bo‘lsa"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "surface",
+      "fn": "1",
+      "range": [
+       -2,
+       2
+      ],
+      "caption": "Parallel tekisliklar: pol va shift kabi"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Kubda ko‘ramiz",
+     "points": [
+      "$AB \\parallel DC \\parallel A_1B_1 \\parallel D_1C_1$",
+      "$AB$ va $CC_1$ — ayqash",
+      "$AB \\parallel$ tekislik $A_1B_1C_1D_1$"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "Yoqlar",
+       "Uchlar",
+       "Qirralar"
+      ],
+      "values": [
+       6,
+       8,
+       12
+      ],
+      "unit": "",
+      "caption": "Kub elementlari"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Ayqash to‘g‘ri chiziqlar orasidagi burchak",
+     "points": [
+      "Bir nuqtadan ularga parallel to‘g‘ri chiziqlar o‘tkaziladi",
+      "Shu to‘g‘ri chiziqlar orasidagi burchak izlangan burchak",
+      "Kubda $AB$ va $B_1C_1$ orasidagi burchak $90^\\circ$"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "summary",
+     "title": "Xulosa",
+     "points": [
+      "To‘g‘ri chiziqlar: kesishuvchi, parallel, ayqash",
+      "To‘g‘ri chiziq va tekislik: yotadi, kesadi, parallel",
+      "Tekisliklar: kesishadi yoki parallel"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    }
+   ],
+   "worksheet": [
+    {
+     "kind": "find",
+     "title": "Kubda aniqlang ($ABCDA_1B_1C_1D_1$)",
+     "intro": "",
+     "items": [
+      {
+       "task": "$AB$ va $C_1D_1$",
+       "answer": "Parallel"
+      },
+      {
+       "task": "$AA_1$ va $BC$",
+       "answer": "Ayqash"
+      },
+      {
+       "task": "$AB$ va $BC$",
+       "answer": "Kesishuvchi"
+      },
+      {
+       "task": "$AC$ va $B_1D_1$",
+       "answer": "Ayqash"
+      }
+     ]
+    },
+    {
+     "kind": "truefalse",
+     "title": "To‘g‘ri yoki noto‘g‘ri?",
+     "intro": "",
+     "items": [
+      {
+       "task": "Fazoda kesishmaydigan to‘g‘ri chiziqlar har doim parallel.",
+       "answer": "",
+       "truth": false
+      },
+      {
+       "task": "Ayqash to‘g‘ri chiziqlar bir tekislikda yotmaydi.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Parallel tekisliklarning umumiy nuqtasi yo‘q.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Tekislikka parallel to‘g‘ri chiziq shu tekislikdagi har qanday to‘g‘ri chiziqqa parallel.",
+       "answer": "",
+       "truth": false
+      }
+     ]
+    },
+    {
+     "kind": "calc",
+     "title": "Burchakni toping (kubda)",
+     "intro": "",
+     "items": [
+      {
+       "task": "$AB$ va $A_1D_1$ orasidagi burchak",
+       "answer": "$90^\\circ$"
+      },
+      {
+       "task": "$AB$ va $A_1C_1$ orasidagi burchak",
+       "answer": "$45^\\circ$"
+      },
+      {
+       "task": "$AB_1$ va $BC_1$ orasidagi burchak",
+       "answer": "$60^\\circ$"
+      }
+     ]
+    },
+    {
+     "kind": "life",
+     "title": "Hayotdan misollar",
+     "intro": "",
+     "items": [
+      {
+       "task": "Parallel tekisliklarga misol keltiring.",
+       "answer": "Pol va shift, kitob muqovalari"
+      },
+      {
+       "task": "Ayqash to‘g‘ri chiziqlarga misol keltiring.",
+       "answer": "Ko‘prik va uning ostidan o‘tgan yo‘l"
+      },
+      {
+       "task": "Tekislikka parallel to‘g‘ri chiziqqa misol keltiring.",
+       "answer": "Shiftdagi lampa trubkasi va pol"
+      }
+     ]
+    },
+    {
+     "kind": "draw",
+     "title": "Chizing",
+     "intro": "",
+     "items": [
+      {
+       "task": "Kub chizing, bir juft parallel, bir juft kesishuvchi va bir juft ayqash qirrani turli rangda ajrating.",
+       "answer": ""
+      }
+     ]
+    },
+    {
+     "kind": "logic",
+     "title": "Mantiqiy savollar",
+     "intro": "",
+     "items": [
+      {
+       "task": "$a \\parallel b$ va $b \\parallel c$. $a$ va $c$ haqida nima deyish mumkin?",
+       "answer": "$a \\parallel c$"
+      },
+      {
+       "task": "Ikki to‘g‘ri chiziq uchinchisiga ayqash bo‘lsa, ular o‘zaro qanday bo‘lishi mumkin?",
+       "answer": "Istalgan: kesishuvchi, parallel yoki ayqash"
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "q": "Bir tekislikda yotmaydigan to‘g‘ri chiziqlar",
+     "a": "Ayqash"
+    },
+    {
+     "q": "Bir tekislikda, kesishmaydi",
+     "a": "Parallel"
+    },
+    {
+     "q": "Pol va shift",
+     "a": "Parallel tekisliklar"
+    },
+    {
+     "q": "To‘g‘ri chiziq va tekislik, 1 umumiy nuqta",
+     "a": "Kesadi"
+    },
+    {
+     "q": "Umumiy nuqtasi yo‘q tekisliklar",
+     "a": "Parallel"
+    },
+    {
+     "q": "Kub qirralari soni",
+     "a": "12"
+    },
+    {
+     "q": "$a \\parallel b$, $b \\parallel c$",
+     "a": "$a \\parallel c$"
+    },
+    {
+     "q": "Ko‘prik va ostidagi yo‘l",
+     "a": "Ayqash"
+    }
+   ],
+   "terms": [
+    "parallel",
+    "ayqash",
+    "tekislik",
+    "kesishadi",
+    "kub",
+    "qirra",
+    "burchak",
+    "fazo",
+    "alomat",
+    "yoq"
+   ],
+   "questions": [
+    {
+     "text": "Bir tekislikda yotmaydigan to‘g‘ri chiziqlar?",
+     "options": [
+      "Ayqash",
+      "Parallel",
+      "Kesishuvchi",
+      "Perpendikulyar"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Fazoda ikki to‘g‘ri chiziqning nechta o‘zaro vaziyati bor?",
+     "options": [
+      "3",
+      "2",
+      "4",
+      "1"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Parallel to‘g‘ri chiziqlar…",
+     "options": [
+      "bir tekislikda yotadi va kesishmaydi",
+      "bir tekislikda yotmaydi",
+      "bir nuqtada kesishadi",
+      "ustma-ust tushadi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "To‘g‘ri chiziq tekislikka parallel bo‘lsa, umumiy nuqtalari soni?",
+     "options": [
+      "0",
+      "1",
+      "2",
+      "Cheksiz ko‘p"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Ikki tekislik qanday joylashishi mumkin?",
+     "options": [
+      "Kesishadi yoki parallel",
+      "Faqat kesishadi",
+      "Ayqash",
+      "Faqat parallel"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "To‘g‘ri chiziq va tekislik parallelligi alomati?",
+     "options": [
+      "To‘g‘ri chiziq tekislikdagi biror to‘g‘ri chiziqqa parallel",
+      "To‘g‘ri chiziq tekislikni kesadi",
+      "To‘g‘ri chiziq tekislikda yotadi",
+      "To‘g‘ri chiziq tekislikka perpendikulyar"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Kub $ABCDA_1B_1C_1D_1$ da $AB$ va $CC_1$…",
+     "options": [
+      "ayqash",
+      "parallel",
+      "kesishadi",
+      "ustma-ust"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Kubda $AB$ va $D_1C_1$…",
+     "options": [
+      "parallel",
+      "ayqash",
+      "kesishadi",
+      "perpendikulyar"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Kubda $AB$ va $AD$…",
+     "options": [
+      "kesishadi",
+      "parallel",
+      "ayqash",
+      "ustma-ust"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Kubda $AB$ qirra qaysi tekislikka parallel?",
+     "options": [
+      "$A_1B_1C_1D_1$",
+      "$ABCD$",
+      "$ABB_1A_1$",
+      "$ADD_1A_1$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Kubning qarama-qarshi yoqlari…",
+     "options": [
+      "parallel",
+      "kesishadi",
+      "ayqash",
+      "perpendikulyar"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$a \\parallel b$, $b \\parallel c$ bo‘lsa…",
+     "options": [
+      "$a \\parallel c$",
+      "$a \\perp c$",
+      "$a$ va $c$ ayqash",
+      "$a$ va $c$ kesishadi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Ayqash to‘g‘ri chiziqlar orasidagi burchak qanday topiladi?",
+     "options": [
+      "Bir nuqtadan ularga parallel to‘g‘ri chiziqlar o‘tkazib",
+      "Ular kesishgan nuqtada",
+      "Transportir bilan bevosita",
+      "Topib bo‘lmaydi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Kubda $AB$ va $B_1C_1$ orasidagi burchak?",
+     "options": [
+      "$90^\\circ$",
+      "$45^\\circ$",
+      "$60^\\circ$",
+      "$0^\\circ$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Kubda $AB$ va $A_1C_1$ orasidagi burchak?",
+     "options": [
+      "$45^\\circ$",
+      "$90^\\circ$",
+      "$60^\\circ$",
+      "$30^\\circ$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Kubda $AB_1$ va $BC_1$ orasidagi burchak?",
+     "options": [
+      "$60^\\circ$",
+      "$90^\\circ$",
+      "$45^\\circ$",
+      "$30^\\circ$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Parallel ikki tekislikni uchinchi tekislik kessa, kesishish chiziqlari…",
+     "options": [
+      "parallel",
+      "kesishadi",
+      "ayqash",
+      "perpendikulyar"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Kubda bitta qirraga nechta qirra parallel?",
+     "options": [
+      "3",
+      "4",
+      "2",
+      "7"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Kubda bitta qirraga nechta qirra ayqash?",
+     "options": [
+      "4",
+      "3",
+      "8",
+      "2"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Tekislikda yotmagan nuqtadan shu tekislikka parallel nechta tekislik o‘tadi?",
+     "options": [
+      "Bitta",
+      "Cheksiz ko‘p",
+      "Ikkita",
+      "Hech qancha"
+     ],
+     "answer": 0,
+     "explanation": ""
+    }
+   ]
+  },
+  "8": {
+   "slides": [
+    {
+     "kind": "title",
+     "title": "Fazoviy geometrik shakllar. Ko‘pyoqlar",
+     "points": [
+      "Geometriya · 10-sinf",
+      "Piramidalar, kristallar, futbol to‘pi — barchasi ko‘pyoq"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "Ko‘pyoq nima?",
+     "points": [
+      "Sirti chekli sondagi ko‘pburchaklardan iborat jism",
+      "Yoqlar — ko‘pburchaklar, qirralar — ularning tomonlari, uchlar",
+      "Qavariq ko‘pyoq har bir yog‘i tekisligining bir tomonida yotadi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "Tetraedr",
+       "Kub",
+       "Oktaedr",
+       "Dodekaedr",
+       "Ikosaedr"
+      ],
+      "values": [
+       4,
+       6,
+       8,
+       12,
+       20
+      ],
+      "unit": "",
+      "caption": "Muntazam ko‘pyoqlarning yoqlari soni"
+     }
+    },
+    {
+     "kind": "formula",
+     "title": "Eyler formulasi",
+     "points": [
+      "Har qanday qavariq ko‘pyoq uchun o‘rinli",
+      "$U$ — uchlar, $Q$ — qirralar, $Y$ — yoqlar soni",
+      "Kub: $8 - 12 + 6 = 2$"
+     ],
+     "formula": "U - Q + Y = 2",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "Uchlar",
+       "Qirralar",
+       "Yoqlar"
+      ],
+      "values": [
+       8,
+       12,
+       6
+      ],
+      "unit": "",
+      "caption": "Kub: 8 − 12 + 6 = 2"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Prizma",
+     "points": [
+      "Ikki asosi teng ko‘pburchak, yon yoqlari parallelogramm",
+      "To‘g‘ri prizma: yon qirralari asosga perpendikulyar",
+      "$n$ burchakli prizma: $2n$ uch, $3n$ qirra, $n + 2$ yoq"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "2*x",
+        "label": "uchlar"
+       },
+       {
+        "fn": "3*x",
+        "label": "qirralar"
+       },
+       {
+        "fn": "x+2",
+        "label": "yoqlar"
+       }
+      ],
+      "x": [
+       3,
+       10
+      ],
+      "xlabel": "n",
+      "ylabel": "",
+      "caption": "n burchakli prizma elementlari soni"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Piramida",
+     "points": [
+      "Asosi ko‘pburchak, yon yoqlari umumiy uchli uchburchaklar",
+      "Muntazam piramida: asosi muntazam ko‘pburchak, balandligi asos markaziga tushadi",
+      "$n$ burchakli piramida: $n + 1$ uch, $2n$ qirra, $n + 1$ yoq"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "surface",
+      "fn": "2-abs(x)-abs(y)",
+      "range": [
+       -2,
+       2
+      ],
+      "caption": "Piramida shakli: uchdan asosga tomon kengayadi"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Muntazam ko‘pyoqlar",
+     "points": [
+      "Barcha yoqlari teng muntazam ko‘pburchak, har uchida bir xil sonda qirra",
+      "Faqat 5 ta: tetraedr, kub (geksaedr), oktaedr, dodekaedr, ikosaedr",
+      "Ular Platon jismlari deb ataladi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "Tetraedr",
+       "Kub",
+       "Oktaedr",
+       "Dodekaedr",
+       "Ikosaedr"
+      ],
+      "values": [
+       6,
+       12,
+       12,
+       30,
+       30
+      ],
+      "unit": "",
+      "caption": "Muntazam ko‘pyoqlarning qirralari soni"
+     }
+    },
+    {
+     "kind": "example",
+     "title": "Misol",
+     "points": [
+      "Olti burchakli prizma: $U = 12$, $Q = 18$, $Y = 8$",
+      "Tekshirish: $12 - 18 + 8 = 2$",
+      "Kub diagonali: $d = a\\sqrt{3}$; $a = 2$ da $d \\approx 3{,}46$"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "summary",
+     "title": "Xulosa",
+     "points": [
+      "Ko‘pyoq: yoqlar, qirralar, uchlar",
+      "Eyler: $U - Q + Y = 2$",
+      "5 ta muntazam ko‘pyoq mavjud"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    }
+   ],
+   "worksheet": [
+    {
+     "kind": "calc",
+     "title": "Elementlarni sanang",
+     "intro": "",
+     "items": [
+      {
+       "task": "Uchburchakli prizma: uchlar, qirralar, yoqlar?",
+       "answer": "6, 9, 5"
+      },
+      {
+       "task": "To‘rtburchakli piramida: uchlar, qirralar, yoqlar?",
+       "answer": "5, 8, 5"
+      },
+      {
+       "task": "Besh burchakli prizma: qirralar soni?",
+       "answer": "15"
+      }
+     ]
+    },
+    {
+     "kind": "find",
+     "title": "Eyler formulasidan toping",
+     "intro": "",
+     "items": [
+      {
+       "task": "$U = 10$, $Y = 7$. $Q = ?$",
+       "answer": "15"
+      },
+      {
+       "task": "$Q = 30$, $Y = 20$. $U = ?$",
+       "answer": "12"
+      },
+      {
+       "task": "$U = 20$, $Q = 30$. $Y = ?$",
+       "answer": "12"
+      }
+     ]
+    },
+    {
+     "kind": "truefalse",
+     "title": "To‘g‘ri yoki noto‘g‘ri?",
+     "intro": "",
+     "items": [
+      {
+       "task": "Muntazam ko‘pyoqlar 5 ta.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Piramidaning yon yoqlari to‘rtburchak.",
+       "answer": "",
+       "truth": false
+      },
+      {
+       "task": "Kub — to‘g‘ri prizma.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Tetraedrning 6 ta yog‘i bor.",
+       "answer": "",
+       "truth": false
+      }
+     ]
+    },
+    {
+     "kind": "calc",
+     "title": "Kub va parallelepiped",
+     "intro": "",
+     "items": [
+      {
+       "task": "Kub qirrasi 3. Diagonali?",
+       "answer": "$3\\sqrt3$"
+      },
+      {
+       "task": "O‘lchamlari 2, 3, 6 bo‘lgan to‘g‘ri burchakli parallelepiped diagonali?",
+       "answer": "7"
+      },
+      {
+       "task": "Kub qirrasi 4. To‘la sirti?",
+       "answer": "96"
+      }
+     ]
+    },
+    {
+     "kind": "life",
+     "title": "Hayotiy masalalar",
+     "intro": "",
+     "items": [
+      {
+       "task": "Misr piramidalari qanday ko‘pyoq?",
+       "answer": "To‘rtburchakli muntazam piramida"
+      },
+      {
+       "task": "Osh tuzi kristali qanday shaklda?",
+       "answer": "Kub"
+      },
+      {
+       "task": "Gugurt qutisi qanday ko‘pyoq?",
+       "answer": "To‘g‘ri burchakli parallelepiped"
+      }
+     ]
+    },
+    {
+     "kind": "create",
+     "title": "Mustaqil ijod",
+     "intro": "",
+     "items": [
+      {
+       "task": "Qog‘ozdan kub yoki tetraedr yoyilmasini chizib, qirqib, yelimlang.",
+       "answer": ""
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "q": "Eyler formulasi",
+     "a": "$U - Q + Y = 2$"
+    },
+    {
+     "q": "Muntazam ko‘pyoqlar soni",
+     "a": "5 ta"
+    },
+    {
+     "q": "4 ta uchburchak yoqli",
+     "a": "Tetraedr"
+    },
+    {
+     "q": "8 ta uchburchak yoqli",
+     "a": "Oktaedr"
+    },
+    {
+     "q": "12 ta beshburchak yoqli",
+     "a": "Dodekaedr"
+    },
+    {
+     "q": "20 ta uchburchak yoqli",
+     "a": "Ikosaedr"
+    },
+    {
+     "q": "Kub diagonali",
+     "a": "$a\\sqrt3$"
+    },
+    {
+     "q": "Yon yoqlari uchburchak",
+     "a": "Piramida"
+    }
+   ],
+   "terms": [
+    "prizma",
+    "piramida",
+    "tetraedr",
+    "oktaedr",
+    "kub",
+    "qirra",
+    "yoq",
+    "eyler",
+    "uch",
+    "diagonal"
+   ],
+   "questions": [
+    {
+     "text": "Eyler formulasi?",
+     "options": [
+      "$U - Q + Y = 2$",
+      "$U + Q + Y = 2$",
+      "$U - Q - Y = 2$",
+      "$U + Q - Y = 2$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Muntazam ko‘pyoqlar nechta?",
+     "options": [
+      "5",
+      "4",
+      "6",
+      "Cheksiz ko‘p"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Tetraedrning yoqlari soni?",
+     "options": [
+      "4",
+      "6",
+      "3",
+      "8"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Tetraedrning qirralari soni?",
+     "options": [
+      "6",
+      "4",
+      "8",
+      "12"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Oktaedrning yoqlari soni?",
+     "options": [
+      "8",
+      "6",
+      "12",
+      "4"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Kubning boshqa nomi?",
+     "options": [
+      "Geksaedr",
+      "Oktaedr",
+      "Tetraedr",
+      "Dodekaedr"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Dodekaedrning yoqlari qanday ko‘pburchak?",
+     "options": [
+      "Muntazam beshburchak",
+      "Uchburchak",
+      "Kvadrat",
+      "Oltiburchak"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Ikosaedrning yoqlari soni?",
+     "options": [
+      "20",
+      "12",
+      "30",
+      "8"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Uchburchakli prizmaning qirralari soni?",
+     "options": [
+      "9",
+      "6",
+      "5",
+      "12"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Olti burchakli piramidaning uchlari soni?",
+     "options": [
+      "7",
+      "6",
+      "12",
+      "8"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$n$ burchakli prizmaning yoqlari soni?",
+     "options": [
+      "$n + 2$",
+      "$2n$",
+      "$n + 1$",
+      "$3n$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$n$ burchakli piramidaning qirralari soni?",
+     "options": [
+      "$2n$",
+      "$n + 1$",
+      "$3n$",
+      "$n$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Qavariq ko‘pyoqda $U = 6$, $Y = 8$. $Q$?",
+     "options": [
+      "12",
+      "14",
+      "10",
+      "16"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Kub qirrasi 2. Diagonali?",
+     "options": [
+      "$2\\sqrt3$",
+      "$2\\sqrt2$",
+      "4",
+      "6"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "O‘lchamlari 1, 2, 2 bo‘lgan to‘g‘ri burchakli parallelepiped diagonali?",
+     "options": [
+      "3",
+      "5",
+      "$\\sqrt5$",
+      "9"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Kub qirrasi 5. To‘la sirti?",
+     "options": [
+      "150",
+      "125",
+      "100",
+      "25"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Prizmaning yon yoqlari qanday shakl?",
+     "options": [
+      "Parallelogramm",
+      "Uchburchak",
+      "Trapetsiya",
+      "Doira"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Piramidaning yon yoqlari qanday shakl?",
+     "options": [
+      "Uchburchak",
+      "To‘rtburchak",
+      "Parallelogramm",
+      "Beshburchak"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Muntazam ko‘pyoqlar yana qanday ataladi?",
+     "options": [
+      "Platon jismlari",
+      "Arximed jismlari",
+      "Yevklid jismlari",
+      "Eyler jismlari"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Sakkiz burchakli prizmaning uchlari soni?",
+     "options": [
+      "16",
+      "8",
+      "24",
+      "10"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Kub yog‘ining diagonali ($a = 3$)?",
+     "options": [
+      "$3\\sqrt2$",
+      "$3\\sqrt3$",
+      "6",
+      "9"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "To‘g‘ri prizmada yon qirralar asosga nisbatan…",
+     "options": [
+      "perpendikulyar",
+      "parallel",
+      "qiya",
+      "ayqash"
+     ],
+     "answer": 0,
+     "explanation": ""
+    }
+   ]
+  }
+ }
+}
