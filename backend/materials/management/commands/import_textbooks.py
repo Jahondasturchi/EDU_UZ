@@ -43,6 +43,24 @@ def guess_subject(filename: str) -> str | None:
     return None
 
 
+def read_pdf(path) -> str:
+    """Text of every readable page. A page that is too heavy to unpack is left out, not the whole book."""
+    import pypdf.filters as filters
+    from pypdf import PdfReader
+
+    # The books are the owner's own local files, so the unpacking limits can be wider than for uploads.
+    for name in ("ZLIB_MAX_OUTPUT_LENGTH", "LZW_MAX_OUTPUT_LENGTH", "MAX_DECLARED_STREAM_LENGTH"):
+        if hasattr(filters, name):
+            setattr(filters, name, max(getattr(filters, name), 600_000_000))
+    parts = []
+    for page in PdfReader(str(path)).pages:
+        try:
+            parts.append(page.extract_text() or "")
+        except Exception:
+            parts.append("")
+    return "\n".join(parts)
+
+
 class Command(BaseCommand):
     help = (
         "Read textbook PDFs from a folder with one sub-folder per grade (5-sinf, 6-sinf, ...) "
@@ -55,8 +73,6 @@ class Command(BaseCommand):
         parser.add_argument("--force", action="store_true", help="Read again books already stored")
 
     def handle(self, *args, folder, lang, force, **options):
-        from pypdf import PdfReader
-
         done = empty = skipped = 0
         for path in sorted(Path(folder).rglob("*")):
             if not path.is_file():
@@ -78,7 +94,7 @@ class Command(BaseCommand):
             if hasattr(book, "extracted") and not force:
                 continue
             try:
-                text = "\n".join(page.extract_text() or "" for page in PdfReader(str(path)).pages)
+                text = read_pdf(path)
             except Exception as exc:  # damaged or encrypted file
                 self.stderr.write(self.style.ERROR(f"XATO {path.name}: {exc!r}"))
                 skipped += 1

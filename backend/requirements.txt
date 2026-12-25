@@ -8,3 +8,4 @@ gunicorn>=27,<28
 openpyxl>=3.1,<4
 xlrd>=2.0,<3
 pypdf>=6.17,<7
+cryptography>=45

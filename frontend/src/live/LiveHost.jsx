@@ -84,10 +84,11 @@ function Setup({ lesson, counts, mode, onCreated }) {
           <input
             type="number"
             min="1"
-            max="40"
-            value={count}
+            max={Math.max(1, Math.min(40, available))}
+            value={Math.min(count, Math.max(available, 1))}
             onChange={(e) => setCount(Math.max(1, Math.min(40, Number(e.target.value) || 1)))}
           />
+          {available > 0 && <small className="field-hint">{t.maxCount(Math.min(40, available))}</small>}
         </label>
         <label className="field">
           {race ? t.perQuestion : t.minutes}

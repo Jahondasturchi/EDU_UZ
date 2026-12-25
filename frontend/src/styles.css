@@ -644,3 +644,20 @@ a:hover > .chev { transform: translateX(3px); color: hsl(var(--hue) 55% 38%); }
 .ticket-options { display: grid; grid-template-columns: 1fr 1fr; gap: 0.1rem 0.6rem; margin-top: 0.15rem; }
 .faces { font-size: 1.2rem; letter-spacing: 0.3em; }
 @media (max-width: 640px) { .notes, .tickets, .bingo-sheets, .domino { grid-template-columns: 1fr; } }
+
+.field-hint {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--muted, #6b7280);
+}
+.limit-note {
+  flex-basis: 100%;
+  margin: 0;
+  padding: 0.6rem 0.9rem;
+  border-radius: 12px;
+  background: #fff4d6;
+  color: #7a5200;
+  font-size: 0.92rem;
+}

@@ -159,23 +159,25 @@ class ApiTests(WithPlan):
         data = self.client.get(f"/api/lessons/{self.first.id}/material/").json()
         self.assertTrue(data["ready"])
         self.assertEqual(len(data["slides"]), len(DOC["slides"]))
-        self.assertEqual(data["question_count"], {"lesson": 10, "upto": 10})
+        n = len(DOC["questions"])
+        self.assertEqual(data["question_count"], {"lesson": n, "upto": n})
 
     def test_test_endpoint_scopes_and_shuffling(self):
         save_material(self.first, DOC, Source.DEMO)
         save_material(self.third, DEMO["lessons"]["2"], Source.DEMO)
         url = f"/api/lessons/{self.third.id}/test/"
+        n1, n2 = len(DOC["questions"]), len(DEMO["lessons"]["2"]["questions"])
         own = self.client.get(url, {"count": 50}).json()
-        self.assertEqual((own["available"], len(own["questions"])), (8, 8))
+        self.assertEqual((own["available"], len(own["questions"])), (n2, n2))
         upto = self.client.get(url, {"count": 12, "scope": "upto"}).json()
-        self.assertEqual((upto["available"], len(upto["questions"])), (18, 12))
+        self.assertEqual((upto["available"], len(upto["questions"])), (n1 + n2, 12))
         self.assertEqual(len({q["id"] for q in upto["questions"]}), 12)
         for q in own["questions"]:
             original = Question.objects.get(pk=q["id"])
             self.assertEqual(q["options"][q["answer"]], original.options[original.answer])
         first_only = self.client.get(f"/api/lessons/{self.first.id}/test/", {"scope": "upto"}).json()
-        self.assertEqual(first_only["available"], 10)
-        self.assertEqual(len(self.client.get(url, {"count": "abc"}).json()["questions"]), 8)
+        self.assertEqual(first_only["available"], n1)
+        self.assertEqual(len(self.client.get(url, {"count": "abc"}).json()["questions"]), 10)
 
     def test_unpublished_plan_is_hidden(self):
         self.plan.is_published = False

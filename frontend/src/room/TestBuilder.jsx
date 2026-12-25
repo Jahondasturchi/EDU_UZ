@@ -59,14 +59,16 @@ export default function TestBuilder({ lesson, counts, heading }) {
             type="number"
             min="1"
             max={Math.max(available, 1)}
-            value={count}
+            value={Math.min(count, Math.max(available, 1))}
             onChange={(e) => setCount(Math.max(1, Number(e.target.value) || 1))}
           />
+          {available > 0 && <small className="field-hint">{t.maxCount(available)}</small>}
         </label>
         <button type="button" className="btn primary" onClick={build} disabled={!available || busy}>
           <RefreshCw size={18} aria-hidden="true" /> {test ? t.newVariant : t.buildTest}
         </button>
-        <p className="muted">{available ? t.available(available) : t.noQuestions}</p>
+        {!available && <p className="muted">{t.noQuestions}</p>}
+        {available > 0 && count > available && <p className="limit-note">{t.limited(available)}</p>}
       </div>
 
       {failed && <Status message={t.loadError} />}

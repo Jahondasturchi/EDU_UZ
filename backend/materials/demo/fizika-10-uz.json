@@ -347,6 +347,171 @@
      ],
      "answer": 2,
      "explanation": "$\\sqrt{100 + 100 + 2\\cdot100\\cdot0{,}5} = \\sqrt{300} \\approx 17{,}3$ N."
+    },
+    {
+     "text": "3 N va 4 N perpendikulyar kuchlarning teng ta’sir etuvchisi?",
+     "options": [
+      "5 N",
+      "7 N",
+      "1 N",
+      "12 N"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Bir yo‘nalishdagi 7 N va 9 N kuchlarning teng ta’sir etuvchisi?",
+     "options": [
+      "16 N",
+      "2 N",
+      "63 N",
+      "11,4 N"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "8 N va 15 N perpendikulyar kuchlarning teng ta’sir etuvchisi?",
+     "options": [
+      "17 N",
+      "23 N",
+      "7 N",
+      "120 N"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Har biri 10 N bo‘lgan, orasidagi burchak $120^\\circ$ bo‘lgan ikki kuchning teng ta’sir etuvchisi?",
+     "options": [
+      "10 N",
+      "20 N",
+      "0",
+      "17,3 N"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "6 N va 10 N kuchlarning teng ta’sir etuvchisi qaysi qiymatni qabul qila olmaydi?",
+     "options": [
+      "3 N",
+      "4 N",
+      "10 N",
+      "16 N"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Kuchning SI dagi birligi?",
+     "options": [
+      "Nyuton",
+      "Joul",
+      "Vatt",
+      "Paskal"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "1 N nimaga teng?",
+     "options": [
+      "$1\\ \\text{kg}\\cdot\\text{m/s}^2$",
+      "$1\\ \\text{kg}\\cdot\\text{m/s}$",
+      "$1\\ \\text{kg}\\cdot\\text{m}^2/\\text{s}^2$",
+      "$1\\ \\text{kg/m}$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "2 kg jismga 6 N va 8 N perpendikulyar kuchlar ta’sir qiladi. Tezlanish?",
+     "options": [
+      "5 m/s²",
+      "7 m/s²",
+      "1 m/s²",
+      "10 m/s²"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Ikki kuch orasidagi burchak $0^\\circ$ dan $180^\\circ$ gacha ortsa, teng ta’sir etuvchi…",
+     "options": [
+      "kamayadi",
+      "ortadi",
+      "o‘zgarmaydi",
+      "avval kamayib, keyin ortadi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Kuchlarni qo‘shishning parallelogramm qoidasida teng ta’sir etuvchi nima bilan tasvirlanadi?",
+     "options": [
+      "Parallelogramm diagonali bilan",
+      "Parallelogramm tomoni bilan",
+      "Parallelogramm balandligi bilan",
+      "Parallelogramm yuzi bilan"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "50 N kuch gorizontga $60^\\circ$ burchak ostida yo‘nalgan. Gorizontal tashkil etuvchisi?",
+     "options": [
+      "25 N",
+      "43 N",
+      "50 N",
+      "100 N"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "100 N kuch gorizontga $30^\\circ$ burchak ostida. Vertikal tashkil etuvchisi?",
+     "options": [
+      "50 N",
+      "87 N",
+      "100 N",
+      "30 N"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "5 kg jismga 30 N va 10 N qarama-qarshi kuchlar ta’sir qiladi. Tezlanish?",
+     "options": [
+      "4 m/s²",
+      "8 m/s²",
+      "6 m/s²",
+      "2 m/s²"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Uchta 10 N kuch bir-biriga $120^\\circ$ burchak ostida yo‘nalgan. Teng ta’sir etuvchi?",
+     "options": [
+      "0",
+      "30 N",
+      "10 N",
+      "20 N"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Teng ta’sir etuvchi kuch deb nimaga aytiladi?",
+     "options": [
+      "Bir nechta kuch ta’sirini almashtira oladigan bitta kuchga",
+      "Eng katta kuchga",
+      "Eng kichik kuchga",
+      "Kuchlar modullari ko‘paytmasiga"
+     ],
+     "answer": 0,
+     "explanation": ""
     }
    ],
    "worksheet": [
@@ -763,6 +928,226 @@
      ],
      "answer": 3,
      "explanation": "Kuch yo‘qolgach, jism inersiya bo‘yicha harakat qiladi."
+    },
+    {
+     "text": "Markazga intilma tezlanish qayerga yo‘nalgan?",
+     "options": [
+      "Aylana markaziga",
+      "Urinma bo‘ylab",
+      "Markazdan tashqariga",
+      "Tezlik yo‘nalishida"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Markazga intilma tezlanish formulasi?",
+     "options": [
+      "$a = v^2/R$",
+      "$a = vR$",
+      "$a = v/R^2$",
+      "$a = R/v^2$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$v = 6$ m/s, $R = 3$ m. Markazga intilma tezlanish?",
+     "options": [
+      "12 m/s²",
+      "2 m/s²",
+      "18 m/s²",
+      "0,5 m/s²"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$m = 0{,}5$ kg, $v = 4$ m/s, $R = 2$ m. Markazga intilma kuch?",
+     "options": [
+      "4 N",
+      "16 N",
+      "1 N",
+      "8 N"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Tezlik 2 marta ortsa, markazga intilma kuch…",
+     "options": [
+      "4 marta ortadi",
+      "2 marta ortadi",
+      "2 marta kamayadi",
+      "o‘zgarmaydi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Radius 3 marta ortsa (tezlik o‘zgarmas), markazga intilma tezlanish…",
+     "options": [
+      "3 marta kamayadi",
+      "3 marta ortadi",
+      "9 marta kamayadi",
+      "o‘zgarmaydi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Aylana bo‘ylab tekis harakatda tezlik moduli…",
+     "options": [
+      "o‘zgarmaydi",
+      "ortadi",
+      "kamayadi",
+      "nolga teng"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Aylana bo‘ylab tekis harakatda tezlik vektori qanday yo‘nalgan?",
+     "options": [
+      "Aylanaga urinma bo‘ylab",
+      "Markazga",
+      "Markazdan tashqariga",
+      "Radius bo‘ylab"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Aylanish davri nima?",
+     "options": [
+      "Bir marta to‘liq aylanish vaqti",
+      "1 s dagi aylanishlar soni",
+      "Aylana uzunligi",
+      "Burchak tezlik"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Davr va chastota orasidagi bog‘lanish?",
+     "options": [
+      "$T = 1/\\nu$",
+      "$T = \\nu$",
+      "$T = 2\\pi\\nu$",
+      "$T = \\nu^2$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Chiziqli va burchak tezlik bog‘lanishi?",
+     "options": [
+      "$v = \\omega R$",
+      "$v = \\omega/R$",
+      "$v = \\omega^2 R$",
+      "$v = R/\\omega$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\omega = 4$ rad/s, $R = 0{,}5$ m. Chiziqli tezlik?",
+     "options": [
+      "2 m/s",
+      "8 m/s",
+      "0,125 m/s",
+      "4,5 m/s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\omega = 2$ rad/s, $R = 3$ m. Markazga intilma tezlanish?",
+     "options": [
+      "12 m/s²",
+      "6 m/s²",
+      "1,5 m/s²",
+      "18 m/s²"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Jism 10 s da 20 marta aylandi. Davri?",
+     "options": [
+      "0,5 s",
+      "2 s",
+      "200 s",
+      "10 s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Chastota 5 Hz. Davr?",
+     "options": [
+      "0,2 s",
+      "5 s",
+      "0,5 s",
+      "2 s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Burilishda avtomobilni aylana bo‘ylab ushlab turuvchi kuch?",
+     "options": [
+      "Ishqalanish kuchi",
+      "Og‘irlik kuchi",
+      "Inersiya kuchi",
+      "Arximed kuchi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Ipga bog‘lab aylantirilayotgan tosh uchun markazga intilma kuch vazifasini nima bajaradi?",
+     "options": [
+      "Ipning taranglik kuchi",
+      "Og‘irlik kuchi",
+      "Havo qarshiligi",
+      "Ishqalanish"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "1000 kg avtomobil 10 m/s tezlikda radiusi 50 m burilishdan o‘tmoqda. Markazga intilma kuch?",
+     "options": [
+      "2000 N",
+      "200 N",
+      "5000 N",
+      "20000 N"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Burchak tezlik birligi?",
+     "options": [
+      "rad/s",
+      "m/s",
+      "Hz·m",
+      "s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Radiusi 40 m bo‘lgan qavariq ko‘prikning eng yuqori nuqtasida avtomobil vaznsiz bo‘lishi uchun tezlik? ($g = 10\\ \\text{m/s}^2$)",
+     "options": [
+      "20 m/s",
+      "40 m/s",
+      "10 m/s",
+      "400 m/s"
+     ],
+     "answer": 0,
+     "explanation": ""
     }
    ],
    "worksheet": [
@@ -1188,6 +1573,204 @@
      ],
      "answer": 3,
      "explanation": "$t = 1$ s, $x = 4 \\cdot 1 = 4$ m."
+    },
+    {
+     "text": "Jism 3 s erkin tushdi. Tezligi? ($g = 10$)",
+     "options": [
+      "30 m/s",
+      "45 m/s",
+      "15 m/s",
+      "3 m/s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Jism 3 s erkin tushdi. Bosib o‘tgan yo‘li? ($g = 10$)",
+     "options": [
+      "45 m",
+      "30 m",
+      "90 m",
+      "15 m"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "125 m balandlikdan erkin tushish vaqti? ($g = 10$)",
+     "options": [
+      "5 s",
+      "12,5 s",
+      "25 s",
+      "2,5 s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Tik yuqoriga 20 m/s tezlik bilan otilgan jismning ko‘tarilish vaqti?",
+     "options": [
+      "2 s",
+      "4 s",
+      "1 s",
+      "20 s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Tik yuqoriga 20 m/s tezlik bilan otilgan jismning maksimal balandligi?",
+     "options": [
+      "20 m",
+      "40 m",
+      "10 m",
+      "200 m"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Tik yuqoriga otilgan jismning eng yuqori nuqtadagi tezligi?",
+     "options": [
+      "0",
+      "$g$",
+      "boshlang‘ich tezlikka teng",
+      "cheksiz"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Tik yuqoriga otilgan jismning eng yuqori nuqtadagi tezlanishi?",
+     "options": [
+      "$g$, pastga yo‘nalgan",
+      "0",
+      "$g$, yuqoriga yo‘nalgan",
+      "$2g$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Gorizontal otilgan jismning tushish vaqti nimaga bog‘liq?",
+     "options": [
+      "Faqat balandlikka",
+      "Faqat boshlang‘ich tezlikka",
+      "Massaga",
+      "Tezlik va massaga"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Jism 45 m balandlikdan 10 m/s tezlik bilan gorizontal otildi. Uchish uzoqligi?",
+     "options": [
+      "30 m",
+      "45 m",
+      "15 m",
+      "450 m"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Gorizontga burchak ostida otilgan jism eng uzoqqa qaysi burchakda uchadi?",
+     "options": [
+      "$45^\\circ$",
+      "$30^\\circ$",
+      "$60^\\circ$",
+      "$90^\\circ$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Havo qarshiligi bo‘lmasa, erkin tushish tezlanishi jism massasiga…",
+     "options": [
+      "bog‘liq emas",
+      "to‘g‘ri proporsional",
+      "teskari proporsional",
+      "kvadratiga proporsional"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Butun olam tortishish qonuni?",
+     "options": [
+      "$F = G\\dfrac{m_1 m_2}{r^2}$",
+      "$F = G\\dfrac{m_1 m_2}{r}$",
+      "$F = G m_1 m_2 r^2$",
+      "$F = \\dfrac{m_1 m_2}{G r^2}$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Jismlar orasidagi masofa 2 marta ortsa, tortishish kuchi…",
+     "options": [
+      "4 marta kamayadi",
+      "2 marta kamayadi",
+      "4 marta ortadi",
+      "o‘zgarmaydi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Birinchi kosmik tezlik formulasi?",
+     "options": [
+      "$v = \\sqrt{gR}$",
+      "$v = gR$",
+      "$v = \\sqrt{2gR}$",
+      "$v = g/R$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Yer sirtidan balandlik ortsa, erkin tushish tezlanishi…",
+     "options": [
+      "kamayadi",
+      "ortadi",
+      "o‘zgarmaydi",
+      "nolga teng bo‘ladi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "30 m/s tezlik bilan tik yuqoriga otilgan jism qancha vaqtdan keyin yerga qaytadi?",
+     "options": [
+      "6 s",
+      "3 s",
+      "9 s",
+      "30 s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Erkin tushayotgan jism 2-soniyada qancha yo‘l bosadi? ($g = 10$)",
+     "options": [
+      "15 m",
+      "20 m",
+      "5 m",
+      "10 m"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Gravitatsiya doimiysi $G$ ning birligi?",
+     "options": [
+      "$\\text{N}\\cdot\\text{m}^2/\\text{kg}^2$",
+      "$\\text{N}\\cdot\\text{kg}^2/\\text{m}^2$",
+      "$\\text{m/s}^2$",
+      "$\\text{N/kg}$"
+     ],
+     "answer": 0,
+     "explanation": ""
     }
    ],
    "worksheet": [
@@ -1313,6 +1896,3657 @@
     "tushish",
     "trayektoriya",
     "kosmik"
+   ]
+  },
+  "4": {
+   "slides": [
+    {
+     "kind": "title",
+     "title": "Masalalar yechish",
+     "points": [
+      "Fizika · 10-sinf",
+      "Kuchlarni qo‘shish, markazga intilma kuch va gravitatsiya maydonidagi harakatga doir masalalar"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "Masala yechish tartibi",
+     "points": [
+      "Shartni o‘qing, berilgan va topilishi kerak kattaliklarni yozing",
+      "Birliklarni SI ga keltiring",
+      "Chizma chizing, kuchlarni ko‘rsating",
+      "Formulani yozing, hisoblang, javobni tekshiring"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "formula",
+     "title": "Kerakli formulalar",
+     "points": [
+      "Teng ta’sir etuvchi: $R = \\sqrt{F_1^2 + F_2^2 + 2F_1F_2\\cos\\alpha}$",
+      "Markazga intilma kuch: $F = \\dfrac{mv^2}{R}$",
+      "Erkin tushish: $h = \\dfrac{gt^2}{2}$, $v = gt$"
+     ],
+     "formula": "\\vec{R} = m\\vec{a}",
+     "note": "",
+     "visual": {
+      "type": "scene",
+      "name": "vectors",
+      "caption": "Kuchlar vektor sifatida qo‘shiladi"
+     }
+    },
+    {
+     "kind": "example",
+     "title": "1-masala",
+     "points": [
+      "Berilgan: $m = 4$ kg, $F_1 = 12$ N, $F_2 = 16$ N, kuchlar perpendikulyar",
+      "$R = \\sqrt{12^2 + 16^2} = 20$ N",
+      "$a = R/m = 20/4 = 5\\ \\text{m/s}^2$"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "F₁",
+       "F₂",
+       "R"
+      ],
+      "values": [
+       12,
+       16,
+       20
+      ],
+      "unit": "N",
+      "caption": "Perpendikulyar kuchlar va ularning teng ta’sir etuvchisi"
+     }
+    },
+    {
+     "kind": "example",
+     "title": "2-masala",
+     "points": [
+      "Berilgan: $m = 800$ kg, $v = 20$ m/s, $R = 50$ m",
+      "$F = \\dfrac{mv^2}{R} = \\dfrac{800 \\cdot 400}{50}$",
+      "Javob: $F = 6400$ N"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "scene",
+      "name": "circular",
+      "caption": "Burilishda kuch markazga yo‘nalgan"
+     }
+    },
+    {
+     "kind": "example",
+     "title": "3-masala",
+     "points": [
+      "Jism 20 m balandlikdan 15 m/s tezlik bilan gorizontal otildi",
+      "$t = \\sqrt{2h/g} = \\sqrt{4} = 2$ s",
+      "$x = v_0 t = 15 \\cdot 2 = 30$ m"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "scene",
+      "name": "projectile",
+      "caption": "Gorizontal otilgan jism parabola bo‘ylab harakatlanadi"
+     }
+    },
+    {
+     "kind": "question",
+     "title": "O‘zingiz yeching",
+     "points": [
+      "60 N va 80 N perpendikulyar kuchlar 20 kg jismga qanday tezlanish beradi?",
+      "Radiusi 2 m aylanada 6 m/s tezlik bilan harakatlanayotgan jismning tezlanishi qancha?"
+     ],
+     "formula": "",
+     "note": "Javoblar: 5 m/s² va 18 m/s².",
+     "visual": null
+    },
+    {
+     "kind": "summary",
+     "title": "Xulosa",
+     "points": [
+      "Har bir masalada avval chizma va kuchlar",
+      "Birliklar SI da bo‘lishi shart",
+      "Javobni mantiqan tekshiring: qiymat real bo‘lsinmi?"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    }
+   ],
+   "worksheet": [
+    {
+     "kind": "calc",
+     "title": "Kuchlarni qo‘shish",
+     "intro": "",
+     "items": [
+      {
+       "task": "9 N va 12 N perpendikulyar kuchlarning teng ta’sir etuvchisini toping.",
+       "answer": "15 N"
+      },
+      {
+       "task": "30 N va 18 N qarama-qarshi kuchlar 4 kg jismga qanday tezlanish beradi?",
+       "answer": "$a = 12/4 = 3\\ \\text{m/s}^2$"
+      },
+      {
+       "task": "Har biri 20 N bo‘lgan, orasidagi burchak $60^\\circ$ bo‘lgan ikki kuchning teng ta’sir etuvchisi?",
+       "answer": "$20\\sqrt{3} \\approx 34{,}6$ N"
+      }
+     ]
+    },
+    {
+     "kind": "calc",
+     "title": "Aylana bo‘ylab harakat",
+     "intro": "",
+     "items": [
+      {
+       "task": "$v = 10$ m/s, $R = 25$ m. Markazga intilma tezlanish?",
+       "answer": "4 m/s²"
+      },
+      {
+       "task": "$m = 2$ kg, $v = 3$ m/s, $R = 0{,}5$ m. Markazga intilma kuch?",
+       "answer": "36 N"
+      },
+      {
+       "task": "$a = 8\\ \\text{m/s}^2$, $R = 2$ m. Tezlik?",
+       "answer": "4 m/s"
+      }
+     ]
+    },
+    {
+     "kind": "truefalse",
+     "title": "To‘g‘ri yoki noto‘g‘ri?",
+     "intro": "",
+     "items": [
+      {
+       "task": "Erkin tushayotgan jismning tezligi har soniyada taxminan 10 m/s ga ortadi.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Gorizontal otilgan jismning tushish vaqti boshlang‘ich tezlikka bog‘liq.",
+       "answer": "",
+       "truth": false
+      },
+      {
+       "task": "Markazga intilma kuch tezlik kvadratiga to‘g‘ri proporsional.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Ikki kuchning teng ta’sir etuvchisi har doim ularning yig‘indisiga teng.",
+       "answer": "",
+       "truth": false
+      }
+     ]
+    },
+    {
+     "kind": "life",
+     "title": "Hayotiy masalalar",
+     "intro": "$g = 10\\ \\text{m/s}^2$",
+     "items": [
+      {
+       "task": "Bola 5 m balandlikdagi ko‘prikdan toshni tashlab yubordi. Tosh suvga qancha vaqtda yetadi?",
+       "answer": "1 s"
+      },
+      {
+       "task": "Velosipedchi radiusi 20 m burilishdan 10 m/s tezlikda o‘tmoqda. Uning tezlanishi?",
+       "answer": "5 m/s²"
+      },
+      {
+       "task": "Samolyotdan 2000 m balandlikda yuk tashlandi. Yuk qancha vaqtda yerga tushadi (havo qarshiligisiz)?",
+       "answer": "20 s"
+      }
+     ]
+    },
+    {
+     "kind": "logic",
+     "title": "Mantiqiy savollar",
+     "intro": "",
+     "items": [
+      {
+       "task": "Jism 45 m dan erkin tushdi. Oxirgi soniyada qancha yo‘l bosdi?",
+       "answer": "25 m (3 s da 45 m, 2 s da 20 m)"
+      },
+      {
+       "task": "Tezlik 3 marta ortsa, markazga intilma kuch necha marta ortadi?",
+       "answer": "9 marta"
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "q": "Teng ta’sir etuvchi nolga teng bo‘lsa",
+     "a": "Tezlanish nolga teng"
+    },
+    {
+     "q": "Markazga intilma tezlanish formulasi",
+     "a": "$a = v^2/R$"
+    },
+    {
+     "q": "Erkin tushishda yo‘l formulasi",
+     "a": "$h = gt^2/2$"
+    },
+    {
+     "q": "Perpendikulyar 6 N va 8 N",
+     "a": "10 N"
+    },
+    {
+     "q": "Erkin tushish tezlanishi",
+     "a": "$10\\ \\text{m/s}^2$"
+    },
+    {
+     "q": "Gorizontal otilgan jism trayektoriyasi",
+     "a": "Parabola"
+    },
+    {
+     "q": "Kuch birligi",
+     "a": "Nyuton"
+    },
+    {
+     "q": "Nyutonning ikkinchi qonuni",
+     "a": "$F = ma$"
+    }
+   ],
+   "terms": [
+    "masala",
+    "formula",
+    "tezlanish",
+    "kuch",
+    "radius",
+    "parabola",
+    "tezlik",
+    "balandlik",
+    "chizma",
+    "birlik"
+   ],
+   "questions": [
+    {
+     "text": "5 N va 12 N perpendikulyar kuchlar 13 kg jismga qanday tezlanish beradi?",
+     "options": [
+      "1 m/s²",
+      "17/13 m/s²",
+      "7/13 m/s²",
+      "13 m/s²"
+     ],
+     "answer": 0,
+     "explanation": "R = 13 N, a = 13/13 = 1 m/s²."
+    },
+    {
+     "text": "Jism 80 m balandlikdan erkin tushadi. Tushish vaqti? ($g = 10\\ \\text{m/s}^2$)",
+     "options": [
+      "4 s",
+      "8 s",
+      "2 s",
+      "16 s"
+     ],
+     "answer": 0,
+     "explanation": "$t = \\sqrt{2h/g} = \\sqrt{16} = 4$ s."
+    },
+    {
+     "text": "$m = 3$ kg, $v = 4$ m/s, $R = 2$ m. Markazga intilma kuch?",
+     "options": [
+      "24 N",
+      "6 N",
+      "12 N",
+      "48 N"
+     ],
+     "answer": 0,
+     "explanation": "$F = 3 \\cdot 16 / 2 = 24$ N."
+    },
+    {
+     "text": "Jism 10 m/s tezlik bilan gorizontal otildi va 3 s da yerga tushdi. Uchish uzoqligi?",
+     "options": [
+      "30 m",
+      "45 m",
+      "15 m",
+      "90 m"
+     ],
+     "answer": 0,
+     "explanation": "$x = v_0 t = 30$ m."
+    },
+    {
+     "text": "Gorizontal otilgan jism 3 s da yerga tushdi. U qanday balandlikdan otilgan? ($g = 10$)",
+     "options": [
+      "45 m",
+      "30 m",
+      "15 m",
+      "90 m"
+     ],
+     "answer": 0,
+     "explanation": "$h = gt^2/2 = 45$ m."
+    },
+    {
+     "text": "Qarama-qarshi 40 N va 25 N kuchlarning teng ta’sir etuvchisi?",
+     "options": [
+      "15 N",
+      "65 N",
+      "47 N",
+      "1000 N"
+     ],
+     "answer": 0,
+     "explanation": "40 − 25 = 15 N."
+    },
+    {
+     "text": "Aylana radiusi 2 marta kamaytirilsa (tezlik o‘zgarmasa), markazga intilma tezlanish…",
+     "options": [
+      "2 marta ortadi",
+      "2 marta kamayadi",
+      "4 marta ortadi",
+      "o‘zgarmaydi"
+     ],
+     "answer": 0,
+     "explanation": "$a = v^2/R$."
+    },
+    {
+     "text": "Tik yuqoriga 30 m/s tezlik bilan otilgan jism qancha balandlikka ko‘tariladi?",
+     "options": [
+      "45 m",
+      "90 m",
+      "30 m",
+      "15 m"
+     ],
+     "answer": 0,
+     "explanation": "$H = v_0^2/(2g) = 900/20 = 45$ m."
+    },
+    {
+     "text": "7 N va 24 N perpendikulyar kuchlarning teng ta’sir etuvchisi?",
+     "options": [
+      "25 N",
+      "31 N",
+      "17 N",
+      "168 N"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "6 kg jismga 18 N kuch ta’sir qiladi. Tezlanish?",
+     "options": [
+      "3 m/s²",
+      "108 m/s²",
+      "12 m/s²",
+      "0,33 m/s²"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$v = 12$ m/s, $R = 36$ m. Markazga intilma tezlanish?",
+     "options": [
+      "4 m/s²",
+      "3 m/s²",
+      "0,33 m/s²",
+      "432 m/s²"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Jism 5 s erkin tushdi. Oxirgi tezligi? ($g = 10$)",
+     "options": [
+      "50 m/s",
+      "125 m/s",
+      "25 m/s",
+      "5 m/s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Jism 5 s erkin tushdi. Balandlik? ($g = 10$)",
+     "options": [
+      "125 m",
+      "50 m",
+      "250 m",
+      "25 m"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Tik yuqoriga 40 m/s tezlik bilan otilgan jism qancha balandlikka ko‘tariladi?",
+     "options": [
+      "80 m",
+      "40 m",
+      "160 m",
+      "400 m"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$a = 9\\ \\text{m/s}^2$, $v = 6$ m/s. Aylana radiusi?",
+     "options": [
+      "4 m",
+      "1,5 m",
+      "54 m",
+      "0,67 m"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$F = 50$ N, $m = 2$ kg, $R = 1$ m. Aylana bo‘ylab tezlik?",
+     "options": [
+      "5 m/s",
+      "25 m/s",
+      "100 m/s",
+      "10 m/s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Jism 20 m balandlikdan gorizontal otildi va 16 m uzoqlikka tushdi. Boshlang‘ich tezlik? ($g = 10$)",
+     "options": [
+      "8 m/s",
+      "16 m/s",
+      "4 m/s",
+      "32 m/s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "36 km/soat necha m/s?",
+     "options": [
+      "10 m/s",
+      "36 m/s",
+      "3,6 m/s",
+      "100 m/s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Masala yechishda birliklar qaysi tizimga keltiriladi?",
+     "options": [
+      "SI",
+      "SGS",
+      "Ixtiyoriy",
+      "Texnik tizim"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "10 N va 10 N kuchlar orasidagi burchak $90^\\circ$. Teng ta’sir etuvchi?",
+     "options": [
+      "$10\\sqrt{2}$ N",
+      "20 N",
+      "10 N",
+      "0"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "3 kg jism 2 m/s² tezlanish olishi uchun teng ta’sir etuvchi kuch?",
+     "options": [
+      "6 N",
+      "1,5 N",
+      "5 N",
+      "0,67 N"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Jism 2 s da yerga erkin tushdi. Balandlik? ($g = 10$)",
+     "options": [
+      "20 m",
+      "10 m",
+      "40 m",
+      "5 m"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Jism 10 m/s tezlik bilan tik yuqoriga otildi. 1 s dan keyingi tezligi?",
+     "options": [
+      "0",
+      "10 m/s",
+      "20 m/s",
+      "5 m/s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Davri 2 s, radiusi 1 m bo‘lgan aylana bo‘ylab harakat tezligi?",
+     "options": [
+      "$\\pi$ m/s",
+      "$2\\pi$ m/s",
+      "$\\pi/2$ m/s",
+      "2 m/s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Jism 180 m balandlikdan erkin tushmoqda. Tushish vaqti? ($g = 10$)",
+     "options": [
+      "6 s",
+      "18 s",
+      "9 s",
+      "3 s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "2 kg jismga qarama-qarshi 15 N va 5 N kuchlar ta’sir qiladi. 4 s dan keyingi tezlik (boshida tinch)?",
+     "options": [
+      "20 m/s",
+      "5 m/s",
+      "40 m/s",
+      "10 m/s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Radiusi 100 m burilishda tezlanish 4 m/s² dan oshmasligi uchun eng katta tezlik?",
+     "options": [
+      "20 m/s",
+      "400 m/s",
+      "25 m/s",
+      "40 m/s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Jism gorizontal 20 m/s tezlik bilan otildi. 2 s dan keyin tezligining vertikal tashkil etuvchisi?",
+     "options": [
+      "20 m/s",
+      "40 m/s",
+      "10 m/s",
+      "0"
+     ],
+     "answer": 0,
+     "explanation": ""
+    }
+   ]
+  },
+  "5": {
+   "slides": [
+    {
+     "kind": "title",
+     "title": "Jism og‘irligining harakat turiga bog‘liqligi",
+     "points": [
+      "Fizika · 10-sinf",
+      "Liftda nega goh og‘irlashamiz, goh yengillashamiz?"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "question",
+     "title": "O‘ylab ko‘ring",
+     "points": [
+      "Lift yuqoriga qo‘zg‘alganda oyoqlaringizga nima seziladi?",
+      "Kosmonavtlar nega kemada suzib yuradi? U yerda tortishish yo‘qmi?"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "Og‘irlik kuchi va og‘irlik",
+     "points": [
+      "Og‘irlik kuchi $mg$ — Yer jismni tortadigan kuch, jismga qo‘yilgan",
+      "Og‘irlik $P$ — jism tayanchni bosadigan yoki osmani tortadigan kuch",
+      "Tinch holatda va tekis harakatda $P = mg$"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "scene",
+      "name": "spring",
+      "caption": "Tarozi prujinasi jism og‘irligini ko‘rsatadi"
+     }
+    },
+    {
+     "kind": "formula",
+     "title": "Tezlanish yuqoriga yo‘nalgan",
+     "points": [
+      "Lift yuqoriga tezlanib ko‘tariladi yoki pastga sekinlashib tushadi",
+      "Og‘irlik ortadi: yuklanish",
+      "$n = P/(mg)$ — yuklanish koeffitsiyenti"
+     ],
+     "formula": "P = m(g + a)",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "10+x",
+        "label": "P/m, yuqoriga tezlanish"
+       },
+       {
+        "fn": "10-x",
+        "label": "P/m, pastga tezlanish"
+       }
+      ],
+      "x": [
+       0,
+       10
+      ],
+      "xlabel": "a, m/s²",
+      "ylabel": "P/m",
+      "caption": "Tezlanish ortgan sari og‘irlik qanday o‘zgaradi"
+     }
+    },
+    {
+     "kind": "formula",
+     "title": "Tezlanish pastga yo‘nalgan",
+     "points": [
+      "Lift pastga tezlanib tushadi yoki yuqoriga sekinlashadi",
+      "Og‘irlik kamayadi",
+      "$a = g$ bo‘lsa, $P = 0$ — vaznsizlik"
+     ],
+     "formula": "P = m(g - a)",
+     "note": "",
+     "visual": {
+      "type": "scene",
+      "name": "freefall",
+      "caption": "Erkin tushayotgan jism tayanchni bosmaydi"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Vaznsizlik",
+     "points": [
+      "Jism faqat og‘irlik kuchi ta’sirida harakatlansa, og‘irligi nolga teng",
+      "Orbitadagi kema doimo «tushib» boradi, shuning uchun ichida vaznsizlik",
+      "Tortishish kuchi yo‘qolmaydi, faqat tayanchga bosim yo‘qoladi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "scene",
+      "name": "orbit",
+      "caption": "Kema Yer atrofida erkin tushish holatida aylanadi"
+     }
+    },
+    {
+     "kind": "example",
+     "title": "Masala",
+     "points": [
+      "$m = 60$ kg odam liftda, lift $a = 2\\ \\text{m/s}^2$ tezlanish bilan yuqoriga ko‘tarilmoqda",
+      "$P = m(g + a) = 60 \\cdot 12 = 720$ N",
+      "Pastga shu tezlanish bilan: $P = 60 \\cdot 8 = 480$ N"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "Pastga a",
+       "Tinch",
+       "Yuqoriga a"
+      ],
+      "values": [
+       480,
+       600,
+       720
+      ],
+      "unit": "N",
+      "caption": "60 kg odamning og‘irligi liftda"
+     }
+    },
+    {
+     "kind": "summary",
+     "title": "Xulosa",
+     "points": [
+      "Og‘irlik — tayanchga ta’sir kuchi, u harakatga bog‘liq",
+      "Tezlanish yuqoriga: $P = m(g+a)$, pastga: $P = m(g-a)$",
+      "Erkin tushishda vaznsizlik: $P = 0$"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    }
+   ],
+   "worksheet": [
+    {
+     "kind": "calc",
+     "title": "Hisoblang",
+     "intro": "$g = 10\\ \\text{m/s}^2$",
+     "items": [
+      {
+       "task": "50 kg jism tinch turibdi. Og‘irligi?",
+       "answer": "500 N"
+      },
+      {
+       "task": "70 kg odam $a = 3\\ \\text{m/s}^2$ bilan yuqoriga tezlanayotgan liftda. Og‘irligi?",
+       "answer": "$70 \\cdot 13 = 910$ N"
+      },
+      {
+       "task": "Shu odam $a = 3\\ \\text{m/s}^2$ bilan pastga tezlanayotgan liftda. Og‘irligi?",
+       "answer": "$70 \\cdot 7 = 490$ N"
+      }
+     ]
+    },
+    {
+     "kind": "find",
+     "title": "Yetishmayotganini toping",
+     "intro": "",
+     "items": [
+      {
+       "task": "$m = 40$ kg, $P = 480$ N. Liftning tezlanishi va yo‘nalishi?",
+       "answer": "2 m/s², yuqoriga"
+      },
+      {
+       "task": "$P = 300$ N, $a = 5\\ \\text{m/s}^2$ pastga. $m = ?$",
+       "answer": "60 kg"
+      },
+      {
+       "task": "Yuklanish $n = 3$, $m = 80$ kg. $P = ?$",
+       "answer": "2400 N"
+      }
+     ]
+    },
+    {
+     "kind": "truefalse",
+     "title": "To‘g‘ri yoki noto‘g‘ri?",
+     "intro": "",
+     "items": [
+      {
+       "task": "Og‘irlik kuchi va og‘irlik bitta jismga qo‘yilgan.",
+       "answer": "",
+       "truth": false
+      },
+      {
+       "task": "Tekis ko‘tarilayotgan liftda og‘irlik $mg$ ga teng.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Vaznsizlikda jismga tortishish kuchi ta’sir qilmaydi.",
+       "answer": "",
+       "truth": false
+      },
+      {
+       "task": "Lift pastga tezlanib tushsa, og‘irlik kamayadi.",
+       "answer": "",
+       "truth": true
+      }
+     ]
+    },
+    {
+     "kind": "life",
+     "title": "Hayotiy masalalar",
+     "intro": "",
+     "items": [
+      {
+       "task": "Attraksionda kabina $a = 15\\ \\text{m/s}^2$ bilan yuqoriga tezlanadi. 50 kg bolaning og‘irligi necha marta ortadi?",
+       "answer": "2,5 marta (1250 N)"
+      },
+      {
+       "task": "Arqon uzilib, lift erkin tusha boshladi. Ichidagi tarozi nimani ko‘rsatadi?",
+       "answer": "Nol"
+      },
+      {
+       "task": "Raketa uchirilganda kosmonavtning yuklanishi 4 ga teng. 75 kg kosmonavtning og‘irligi?",
+       "answer": "3000 N"
+      }
+     ]
+    },
+    {
+     "kind": "logic",
+     "title": "Mantiqiy savollar",
+     "intro": "",
+     "items": [
+      {
+       "task": "Lift yuqoriga harakatlanib, to‘xtash oldidan sekinlashmoqda. Og‘irlik ortadimi, kamayadimi?",
+       "answer": "Kamayadi: tezlanish pastga yo‘nalgan"
+      },
+      {
+       "task": "Nima uchun sakrab turgan odam havoda bo‘lganida vaznsiz bo‘ladi?",
+       "answer": "U faqat og‘irlik kuchi ta’sirida harakatlanadi"
+      }
+     ]
+    },
+    {
+     "kind": "match",
+     "title": "Juftini toping",
+     "intro": "",
+     "items": [
+      {
+       "task": "Tezlanish yuqoriga",
+       "answer": "$P = m(g+a)$"
+      },
+      {
+       "task": "Tezlanish pastga",
+       "answer": "$P = m(g-a)$"
+      },
+      {
+       "task": "Tekis harakat",
+       "answer": "$P = mg$"
+      },
+      {
+       "task": "Erkin tushish",
+       "answer": "$P = 0$"
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "q": "Jism tayanchni bosadigan kuch",
+     "a": "Og‘irlik"
+    },
+    {
+     "q": "Yer jismni tortadigan kuch",
+     "a": "Og‘irlik kuchi"
+    },
+    {
+     "q": "$P = 0$ bo‘lgan holat",
+     "a": "Vaznsizlik"
+    },
+    {
+     "q": "Og‘irlikning ortishi",
+     "a": "Yuklanish"
+    },
+    {
+     "q": "Tezlanish yuqoriga bo‘lganda",
+     "a": "$P = m(g+a)$"
+    },
+    {
+     "q": "Tezlanish pastga bo‘lganda",
+     "a": "$P = m(g-a)$"
+    },
+    {
+     "q": "Og‘irlikni o‘lchaydigan asbob",
+     "a": "Dinamometr"
+    },
+    {
+     "q": "Tekis harakatda og‘irlik",
+     "a": "$P = mg$"
+    }
+   ],
+   "terms": [
+    "ogirlik",
+    "vaznsizlik",
+    "yuklanish",
+    "lift",
+    "tayanch",
+    "tezlanish",
+    "massa",
+    "orbita",
+    "tarozi",
+    "kosmonavt"
+   ],
+   "questions": [
+    {
+     "text": "Og‘irlik deb nimaga aytiladi?",
+     "options": [
+      "Jismning tayanchga yoki osmaga ta’sir kuchiga",
+      "Yerning jismni tortish kuchiga",
+      "Jismdagi modda miqdoriga",
+      "Jismning hajmiga"
+     ],
+     "answer": 0,
+     "explanation": "Og‘irlik tayanchga qo‘yilgan."
+    },
+    {
+     "text": "80 kg odam $2\\ \\text{m/s}^2$ tezlanish bilan yuqoriga ko‘tarilayotgan liftda. Og‘irligi? ($g = 10$)",
+     "options": [
+      "960 N",
+      "800 N",
+      "640 N",
+      "160 N"
+     ],
+     "answer": 0,
+     "explanation": "$P = 80 \\cdot 12$."
+    },
+    {
+     "text": "80 kg odam $2\\ \\text{m/s}^2$ tezlanish bilan pastga tezlanayotgan liftda. Og‘irligi? ($g = 10$)",
+     "options": [
+      "640 N",
+      "960 N",
+      "800 N",
+      "0"
+     ],
+     "answer": 0,
+     "explanation": "$P = 80 \\cdot 8$."
+    },
+    {
+     "text": "Vaznsizlik qachon kuzatiladi?",
+     "options": [
+      "Jism erkin tushganda",
+      "Jism tekis ko‘tarilganda",
+      "Jism tinch turganda",
+      "Jism tekis tushganda"
+     ],
+     "answer": 0,
+     "explanation": "$a = g$ bo‘lganda $P = 0$."
+    },
+    {
+     "text": "Lift tekis harakatlanganda 50 kg jismning og‘irligi?",
+     "options": [
+      "500 N",
+      "0",
+      "550 N",
+      "450 N"
+     ],
+     "answer": 0,
+     "explanation": "Tezlanish yo‘q, $P = mg$."
+    },
+    {
+     "text": "Yuklanish koeffitsiyenti 2 bo‘lsa, lift tezlanishi?",
+     "options": [
+      "$g$ ga teng, yuqoriga",
+      "$2g$, yuqoriga",
+      "$g$ ga teng, pastga",
+      "nol"
+     ],
+     "answer": 0,
+     "explanation": "$m(g+a) = 2mg$, $a = g$."
+    },
+    {
+     "text": "Orbital stansiyada kosmonavtga tortishish kuchi…",
+     "options": [
+      "ta’sir qiladi, lekin og‘irligi nol",
+      "ta’sir qilmaydi",
+      "ikki marta ortadi",
+      "itarish kuchiga aylanadi"
+     ],
+     "answer": 0,
+     "explanation": "Stansiya erkin tushish holatida."
+    },
+    {
+     "text": "Lift yuqoriga harakatlanib sekinlashmoqda. Og‘irlik…",
+     "options": [
+      "kamayadi",
+      "ortadi",
+      "o‘zgarmaydi",
+      "nolga teng"
+     ],
+     "answer": 0,
+     "explanation": "Tezlanish pastga yo‘nalgan."
+    },
+    {
+     "text": "Og‘irlik kuchi qaysi formula bilan topiladi?",
+     "options": [
+      "$F = mg$",
+      "$F = ma$",
+      "$F = \\mu N$",
+      "$F = kx$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Og‘irlik qaysi jismga qo‘yilgan?",
+     "options": [
+      "Tayanch yoki osmaga",
+      "Jismning o‘ziga",
+      "Yerga",
+      "Hech narsaga"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "40 kg bola $1\\ \\text{m/s}^2$ tezlanish bilan yuqoriga ko‘tarilayotgan liftda. Og‘irligi? ($g = 10$)",
+     "options": [
+      "440 N",
+      "400 N",
+      "360 N",
+      "40 N"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "40 kg bola $1\\ \\text{m/s}^2$ tezlanish bilan pastga tezlanayotgan liftda. Og‘irligi?",
+     "options": [
+      "360 N",
+      "440 N",
+      "400 N",
+      "0"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Erkin tushayotgan liftdagi 70 kg odamning og‘irligi?",
+     "options": [
+      "0",
+      "700 N",
+      "1400 N",
+      "70 N"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Yuklanish koeffitsiyenti nima?",
+     "options": [
+      "Og‘irlikning $mg$ ga nisbati",
+      "Massaning og‘irlikka nisbati",
+      "Tezlanishning tezlikka nisbati",
+      "Kuchning yo‘lga ko‘paytmasi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Raketa $a = 30\\ \\text{m/s}^2$ bilan tik ko‘tarilmoqda. Yuklanish? ($g = 10$)",
+     "options": [
+      "4",
+      "3",
+      "2",
+      "30"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "100 kg yuk arqonda $a = 2\\ \\text{m/s}^2$ bilan yuqoriga ko‘tarilmoqda. Arqon tarangligi?",
+     "options": [
+      "1200 N",
+      "1000 N",
+      "800 N",
+      "200 N"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "100 kg yuk arqonda $a = 2\\ \\text{m/s}^2$ bilan pastga tushirilmoqda. Arqon tarangligi?",
+     "options": [
+      "800 N",
+      "1200 N",
+      "1000 N",
+      "200 N"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Massa jism harakatiga bog‘liqmi (kichik tezliklarda)?",
+     "options": [
+      "Yo‘q, o‘zgarmaydi",
+      "Ha, liftda ortadi",
+      "Ha, liftda kamayadi",
+      "Vaznsizlikda nolga teng"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Og‘irlik birligi?",
+     "options": [
+      "Nyuton",
+      "Kilogramm",
+      "Joul",
+      "Paskal"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Qavariq ko‘prikning eng yuqori nuqtasida avtomobilning og‘irligi…",
+     "options": [
+      "$mg$ dan kichik",
+      "$mg$ dan katta",
+      "$mg$ ga teng",
+      "cheksiz"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Botiq ko‘prikning eng pastki nuqtasida avtomobilning og‘irligi…",
+     "options": [
+      "$mg$ dan katta",
+      "$mg$ dan kichik",
+      "$mg$ ga teng",
+      "nolga teng"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Qavariq ko‘prik ustidagi og‘irlik formulasi?",
+     "options": [
+      "$P = m(g - v^2/R)$",
+      "$P = m(g + v^2/R)$",
+      "$P = mg$",
+      "$P = mv^2/R$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "60 kg odam liftda, tarozi 660 N ko‘rsatmoqda. Tezlanish? ($g = 10$)",
+     "options": [
+      "1 m/s², yuqoriga",
+      "1 m/s², pastga",
+      "11 m/s², yuqoriga",
+      "0"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Lift pastga harakatlanib, to‘xtash oldidan sekinlashmoqda. Og‘irlik…",
+     "options": [
+      "ortadi",
+      "kamayadi",
+      "o‘zgarmaydi",
+      "nolga teng"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Vaznsizlik holatida mayatnikli soat…",
+     "options": [
+      "ishlamaydi",
+      "tezroq yuradi",
+      "sekinroq yuradi",
+      "odatdagidek yuradi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Sun’iy yo‘ldosh ichida vaznsizlik bo‘lishining sababi?",
+     "options": [
+      "Yo‘ldosh va undagi jismlar bir xil tezlanish bilan erkin tushadi",
+      "U yerda tortishish yo‘q",
+      "Havo yo‘q",
+      "Yo‘ldosh juda tez uchadi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "1000 kg avtomobil 10 m/s tezlikda radiusi 50 m qavariq ko‘prikdan o‘tmoqda. Eng yuqori nuqtadagi og‘irligi?",
+     "options": [
+      "8000 N",
+      "12000 N",
+      "10000 N",
+      "2000 N"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "2 kg jism dinamometrga osilgan, dinamometr 26 N ko‘rsatmoqda. Tezlanish? ($g = 10$)",
+     "options": [
+      "3 m/s², yuqoriga",
+      "3 m/s², pastga",
+      "13 m/s², yuqoriga",
+      "0"
+     ],
+     "answer": 0,
+     "explanation": ""
+    }
+   ]
+  },
+  "6": {
+   "slides": [
+    {
+     "kind": "title",
+     "title": "Jismning bir necha kuch ta’siridagi harakati",
+     "points": [
+      "Fizika · 10-sinf",
+      "Jismga bir vaqtda bir necha kuch ta’sir qilsa, u qanday harakatlanadi?"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "Qanday kuchlar ta’sir qiladi?",
+     "points": [
+      "Og‘irlik kuchi $mg$ — pastga",
+      "Tayanch reaksiyasi $N$ — sirtga tik",
+      "Ishqalanish kuchi $F_{ishq} = \\mu N$ — harakatga qarshi",
+      "Tortish kuchi $F$, ipning tarangligi $T$"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "scene",
+      "name": "incline",
+      "caption": "Jismga ta’sir etuvchi kuchlar"
+     }
+    },
+    {
+     "kind": "formula",
+     "title": "Dinamikaning asosiy tenglamasi",
+     "points": [
+      "Barcha kuchlar vektor ko‘rinishida qo‘shiladi",
+      "Tenglama o‘qlarga proyeksiyalab yoziladi",
+      "$Ox$: harakat yo‘nalishi, $Oy$: unga tik"
+     ],
+     "formula": "m\\vec{a} = \\vec{F}_1 + \\vec{F}_2 + \\dots + \\vec{F}_n",
+     "note": "",
+     "visual": {
+      "type": "scene",
+      "name": "vectors",
+      "caption": "Teng ta’sir etuvchi tezlanish yo‘nalishini belgilaydi"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Gorizontal sirtdagi harakat",
+     "points": [
+      "$Oy$: $N = mg$",
+      "$Ox$: $ma = F - \\mu mg$",
+      "$F > \\mu mg$ bo‘lsa, jism tezlanadi; teng bo‘lsa, tekis harakat"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "(x-8)/4",
+        "label": "a(F), m = 4 kg, μ = 0,2"
+       }
+      ],
+      "x": [
+       8,
+       40
+      ],
+      "xlabel": "F, N",
+      "ylabel": "a, m/s²",
+      "caption": "Tortish kuchi 8 N dan oshgach jism tezlana boshlaydi"
+     }
+    },
+    {
+     "kind": "example",
+     "title": "1-masala",
+     "points": [
+      "$m = 5$ kg, $F = 30$ N, $\\mu = 0{,}2$, $g = 10\\ \\text{m/s}^2$",
+      "$F_{ishq} = \\mu mg = 10$ N",
+      "$a = (30 - 10)/5 = 4\\ \\text{m/s}^2$"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "F",
+       "F ishq",
+       "ma"
+      ],
+      "values": [
+       30,
+       10,
+       20
+      ],
+      "unit": "N",
+      "caption": "Tortish kuchi, ishqalanish va teng ta’sir etuvchi"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Bog‘langan jismlar",
+     "points": [
+      "Ip cho‘zilmas: jismlar tezlanishi bir xil",
+      "Har bir jism uchun alohida tenglama yoziladi",
+      "Blokdan o‘tgan ipdagi ikki yuk: $a = \\dfrac{(m_1 - m_2)g}{m_1 + m_2}$"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "scene",
+      "name": "collision",
+      "caption": "Jismlar tizimi umumiy tezlanish bilan harakatlanadi"
+     }
+    },
+    {
+     "kind": "example",
+     "title": "2-masala",
+     "points": [
+      "Blokka $m_1 = 3$ kg va $m_2 = 2$ kg yuklar osilgan",
+      "$a = \\dfrac{(3-2)\\cdot 10}{5} = 2\\ \\text{m/s}^2$",
+      "$T = m_2(g + a) = 2 \\cdot 12 = 24$ N"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "summary",
+     "title": "Xulosa",
+     "points": [
+      "Barcha kuchlarni chizmada ko‘rsating",
+      "$m\\vec{a} = \\sum \\vec{F}$ ni o‘qlarga proyeksiyalang",
+      "Bog‘langan jismlarda tezlanish umumiy"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    }
+   ],
+   "worksheet": [
+    {
+     "kind": "calc",
+     "title": "Hisoblang",
+     "intro": "$g = 10\\ \\text{m/s}^2$",
+     "items": [
+      {
+       "task": "$m = 10$ kg, $\\mu = 0{,}3$. Gorizontal sirtdagi ishqalanish kuchi?",
+       "answer": "30 N"
+      },
+      {
+       "task": "$m = 2$ kg jismni 14 N kuch tortmoqda, $\\mu = 0{,}2$. Tezlanish?",
+       "answer": "$(14-4)/2 = 5\\ \\text{m/s}^2$"
+      },
+      {
+       "task": "$m = 4$ kg jism 12 N kuch ta’sirida tekis harakatlanmoqda. $\\mu = ?$",
+       "answer": "0,3"
+      }
+     ]
+    },
+    {
+     "kind": "find",
+     "title": "Yetishmayotganini toping",
+     "intro": "",
+     "items": [
+      {
+       "task": "$a = 2\\ \\text{m/s}^2$, $m = 6$ kg, $F_{ishq} = 6$ N. $F = ?$",
+       "answer": "18 N"
+      },
+      {
+       "task": "$F = 50$ N, $a = 3\\ \\text{m/s}^2$, $m = 10$ kg. $F_{ishq} = ?$",
+       "answer": "20 N"
+      },
+      {
+       "task": "Blokda $m_1 = 6$ kg, $m_2 = 4$ kg. $a = ?$",
+       "answer": "2 m/s²"
+      }
+     ]
+    },
+    {
+     "kind": "truefalse",
+     "title": "To‘g‘ri yoki noto‘g‘ri?",
+     "intro": "",
+     "items": [
+      {
+       "task": "Ishqalanish kuchi doimo harakatga qarshi yo‘nalgan.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Tekis harakatda jismga hech qanday kuch ta’sir qilmaydi.",
+       "answer": "",
+       "truth": false
+      },
+      {
+       "task": "Cho‘zilmas ip bilan bog‘langan jismlarning tezlanishi bir xil.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Gorizontal sirtda tayanch reaksiyasi har doim $mg$ dan katta.",
+       "answer": "",
+       "truth": false
+      }
+     ]
+    },
+    {
+     "kind": "life",
+     "title": "Hayotiy masalalar",
+     "intro": "",
+     "items": [
+      {
+       "task": "20 kg chanani bola 60 N gorizontal kuch bilan tortmoqda, $\\mu = 0{,}1$. Chananing tezlanishi?",
+       "answer": "$(60-20)/20 = 2\\ \\text{m/s}^2$"
+      },
+      {
+       "task": "1000 kg avtomobil tormozlanmoqda, $\\mu = 0{,}5$. Sekinlashish tezlanishi?",
+       "answer": "5 m/s²"
+      },
+      {
+       "task": "Shkafni surish uchun kamida qanday kuch kerak? $m = 80$ kg, $\\mu = 0{,}4$.",
+       "answer": "320 N"
+      }
+     ]
+    },
+    {
+     "kind": "draw",
+     "title": "Chizing",
+     "intro": "",
+     "items": [
+      {
+       "task": "Gorizontal sirtda tortilayotgan jismni chizing va unga ta’sir etuvchi to‘rtta kuchni ko‘rsating.",
+       "answer": "mg, N, F, F ishq"
+      }
+     ]
+    },
+    {
+     "kind": "logic",
+     "title": "Mantiqiy savollar",
+     "intro": "",
+     "items": [
+      {
+       "task": "Nima uchun muz ustida yurish qiyin?",
+       "answer": "Ishqalanish kichik, itaruvchi kuch yetarli emas"
+      },
+      {
+       "task": "Blokdagi ikki yuk massalari teng bo‘lsa, tizim qanday harakatlanadi?",
+       "answer": "Tinch turadi yoki tekis harakatlanadi"
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "q": "Sirtga tik yo‘nalgan kuch",
+     "a": "Tayanch reaksiyasi"
+    },
+    {
+     "q": "Harakatga qarshi kuch",
+     "a": "Ishqalanish"
+    },
+    {
+     "q": "Ishqalanish kuchi formulasi",
+     "a": "$F = \\mu N$"
+    },
+    {
+     "q": "Dinamikaning asosiy tenglamasi",
+     "a": "$m\\vec{a} = \\sum\\vec{F}$"
+    },
+    {
+     "q": "Ipdagi kuch",
+     "a": "Taranglik"
+    },
+    {
+     "q": "$\\mu$ nima?",
+     "a": "Ishqalanish koeffitsiyenti"
+    },
+    {
+     "q": "Teng ta’sir etuvchi nol bo‘lsa",
+     "a": "Tekis harakat"
+    },
+    {
+     "q": "Bog‘langan jismlarda umumiy kattalik",
+     "a": "Tezlanish"
+    }
+   ],
+   "terms": [
+    "ishqalanish",
+    "reaksiya",
+    "taranglik",
+    "proyeksiya",
+    "tezlanish",
+    "dinamika",
+    "blok",
+    "koeffitsiyent",
+    "tayanch",
+    "kuch"
+   ],
+   "questions": [
+    {
+     "text": "$m = 4$ kg jismni 20 N kuch tortmoqda, $\\mu = 0{,}25$. Tezlanish? ($g = 10$)",
+     "options": [
+      "2,5 m/s²",
+      "5 m/s²",
+      "7,5 m/s²",
+      "0"
+     ],
+     "answer": 0,
+     "explanation": "$(20-10)/4$."
+    },
+    {
+     "text": "Ishqalanish kuchi qaysi formula bilan topiladi?",
+     "options": [
+      "$F = \\mu N$",
+      "$F = mg$",
+      "$F = ma$",
+      "$F = kx$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Jism tekis harakatlanmoqda. Tortish kuchi 15 N. Ishqalanish kuchi?",
+     "options": [
+      "15 N",
+      "0",
+      "30 N",
+      "7,5 N"
+     ],
+     "answer": 0,
+     "explanation": "Teng ta’sir etuvchi nolga teng."
+    },
+    {
+     "text": "Blokka 5 kg va 3 kg yuklar osilgan. Tezlanish?",
+     "options": [
+      "2,5 m/s²",
+      "10 m/s²",
+      "5 m/s²",
+      "1,25 m/s²"
+     ],
+     "answer": 0,
+     "explanation": "$(5-3)\\cdot10/8$."
+    },
+    {
+     "text": "Gorizontal sirtda tayanch reaksiyasi nimaga teng?",
+     "options": [
+      "$mg$",
+      "$\\mu mg$",
+      "$ma$",
+      "nol"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\mu = 0{,}4$ bo‘lgan yo‘lda tormozlanayotgan avtomobilning tezlanishi?",
+     "options": [
+      "4 m/s²",
+      "0,4 m/s²",
+      "10 m/s²",
+      "40 m/s²"
+     ],
+     "answer": 0,
+     "explanation": "$a = \\mu g$."
+    },
+    {
+     "text": "Dinamika masalasini yechishda birinchi qadam?",
+     "options": [
+      "Kuchlarni chizmada ko‘rsatish",
+      "Javobni yozish",
+      "Tezlikni topish",
+      "Massani o‘lchash"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "10 kg jismga 50 N tortish va 20 N ishqalanish kuchi ta’sir qiladi. Tezlanish?",
+     "options": [
+      "3 m/s²",
+      "5 m/s²",
+      "7 m/s²",
+      "2 m/s²"
+     ],
+     "answer": 0,
+     "explanation": "$(50-20)/10$."
+    },
+    {
+     "text": "Sirpanish ishqalanish kuchi nimaga bog‘liq?",
+     "options": [
+      "Sirtlar turi va bosim kuchiga",
+      "Faqat tezlikka",
+      "Faqat yuzaga",
+      "Faqat hajmga"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$N = 50$ N, $\\mu = 0{,}4$. Ishqalanish kuchi?",
+     "options": [
+      "20 N",
+      "125 N",
+      "50,4 N",
+      "12,5 N"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Jismga uchta kuch ta’sir qilib, u tekis harakatlanmoqda. Kuchlarning vektor yig‘indisi?",
+     "options": [
+      "Nolga teng",
+      "Eng katta kuchga teng",
+      "Massaga teng",
+      "Tezlikka proporsional"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$m = 2$ kg jism 10 N kuch bilan tortilmoqda, ishqalanish yo‘q. Tezlanish?",
+     "options": [
+      "5 m/s²",
+      "20 m/s²",
+      "0,2 m/s²",
+      "8 m/s²"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Gorizontal sirtda 5 kg jismning tayanch reaksiyasi? ($g = 10$)",
+     "options": [
+      "50 N",
+      "5 N",
+      "500 N",
+      "0"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "3 kg va 2 kg jismlar ip bilan bog‘langan, silliq stolda 10 N kuch bilan tortilmoqda. Tezlanish?",
+     "options": [
+      "2 m/s²",
+      "5 m/s²",
+      "3,3 m/s²",
+      "10 m/s²"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "3 kg va 2 kg jismlar ip bilan bog‘langan, silliq stolda 3 kg jism 10 N kuch bilan tortilmoqda. Ip tarangligi?",
+     "options": [
+      "4 N",
+      "6 N",
+      "10 N",
+      "2 N"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Blokka 4 kg va 1 kg yuklar osilgan. Tezlanish? ($g = 10$)",
+     "options": [
+      "6 m/s²",
+      "3 m/s²",
+      "10 m/s²",
+      "2 m/s²"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Blokka 4 kg va 1 kg yuklar osilgan. Ip tarangligi?",
+     "options": [
+      "16 N",
+      "40 N",
+      "10 N",
+      "50 N"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Jism tinch turgan paytdagi ishqalanish qanday ataladi?",
+     "options": [
+      "Tinchlikdagi ishqalanish",
+      "Sirpanish ishqalanishi",
+      "Dumalash ishqalanishi",
+      "Qovushqoq ishqalanish"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Qaysi ishqalanish odatda eng kichik?",
+     "options": [
+      "Dumalash",
+      "Sirpanish",
+      "Tinchlikdagi",
+      "Hammasi teng"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\mu$ ning birligi?",
+     "options": [
+      "Birliksiz",
+      "Nyuton",
+      "N/m",
+      "kg"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "20 kg yashik $\\mu = 0{,}5$ sirtda turibdi. Uni joyidan siljitish uchun eng kichik gorizontal kuch?",
+     "options": [
+      "100 N",
+      "10 N",
+      "200 N",
+      "40 N"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "5 kg jism 40 N kuch bilan tortilmoqda va $a = 6\\ \\text{m/s}^2$ tezlanish olmoqda. Ishqalanish kuchi?",
+     "options": [
+      "10 N",
+      "30 N",
+      "70 N",
+      "8 N"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Avtomobil dvigateli o‘chirilgach 2 m/s² bilan sekinlashdi. $\\mu$? ($g = 10$)",
+     "options": [
+      "0,2",
+      "2",
+      "0,5",
+      "0,02"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Nyutonning uchinchi qonuniga ko‘ra ta’sir va aks ta’sir kuchlari…",
+     "options": [
+      "teng va qarama-qarshi yo‘nalgan",
+      "teng va bir yo‘nalishda",
+      "turli modulli",
+      "bir jismga qo‘yilgan"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Kuch gorizontga $\\alpha$ burchak ostida yuqoriga tortsa, tayanch reaksiyasi…",
+     "options": [
+      "$mg - F\\sin\\alpha$",
+      "$mg + F\\sin\\alpha$",
+      "$mg$",
+      "$F\\cos\\alpha$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Stol ustidagi 2 kg jism blok orqali osilgan 3 kg yukka bog‘langan, ishqalanish yo‘q. Tezlanish?",
+     "options": [
+      "6 m/s²",
+      "10 m/s²",
+      "15 m/s²",
+      "4 m/s²"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Yo‘lga qum sepilsa, ishqalanish…",
+     "options": [
+      "ortadi",
+      "kamayadi",
+      "yo‘qoladi",
+      "o‘zgarmaydi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "4 kg jism tinch holatdan 12 N teng ta’sir etuvchi kuch ostida 2 s harakatlandi. Tezligi?",
+     "options": [
+      "6 m/s",
+      "3 m/s",
+      "24 m/s",
+      "12 m/s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    }
+   ]
+  },
+  "7": {
+   "slides": [
+    {
+     "kind": "title",
+     "title": "Masalalar yechish",
+     "points": [
+      "Fizika · 10-sinf",
+      "Og‘irlik, yuklanish va bir necha kuch ta’siridagi harakatga doir masalalar"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "formula",
+     "title": "Eslab olamiz",
+     "points": [
+      "Og‘irlik: $P = m(g \\pm a)$",
+      "Ishqalanish: $F_{ishq} = \\mu N$",
+      "Blokdagi yuklar: $a = \\dfrac{(m_1 - m_2)g}{m_1 + m_2}$"
+     ],
+     "formula": "m\\vec{a} = \\sum \\vec{F}",
+     "note": "",
+     "visual": {
+      "type": "scene",
+      "name": "vectors",
+      "caption": "Avval kuchlar chizmasi, keyin tenglama"
+     }
+    },
+    {
+     "kind": "example",
+     "title": "1-masala: lift",
+     "points": [
+      "$m = 50$ kg, tarozi 600 N ko‘rsatmoqda",
+      "$P = m(g + a) \\Rightarrow a = P/m - g = 12 - 10$",
+      "Javob: $a = 2\\ \\text{m/s}^2$, yuqoriga yo‘nalgan"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "50*(10+x)",
+        "label": "P(a), m = 50 kg"
+       }
+      ],
+      "x": [
+       0,
+       6
+      ],
+      "xlabel": "a, m/s²",
+      "ylabel": "P, N",
+      "caption": "Liftning tezlanishi ortsa, tarozi ko‘rsatishi ortadi"
+     }
+    },
+    {
+     "kind": "example",
+     "title": "2-masala: ishqalanish",
+     "points": [
+      "$m = 8$ kg, $F = 40$ N, $a = 3\\ \\text{m/s}^2$. $\\mu = ?$",
+      "$F_{ishq} = F - ma = 40 - 24 = 16$ N",
+      "$\\mu = 16/80 = 0{,}2$"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "F",
+       "ma",
+       "F ishq"
+      ],
+      "values": [
+       40,
+       24,
+       16
+      ],
+      "unit": "N",
+      "caption": "Tortish kuchi tezlanish va ishqalanishga sarflanadi"
+     }
+    },
+    {
+     "kind": "example",
+     "title": "3-masala: tormoz yo‘li",
+     "points": [
+      "$v_0 = 20$ m/s, $\\mu = 0{,}5$",
+      "$a = \\mu g = 5\\ \\text{m/s}^2$",
+      "$s = \\dfrac{v_0^2}{2a} = \\dfrac{400}{10} = 40$ m"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "20*x-2.5*x^2",
+        "label": "s(t), m"
+       },
+       {
+        "fn": "20-5*x",
+        "label": "v(t), m/s"
+       }
+      ],
+      "x": [
+       0,
+       4
+      ],
+      "xlabel": "t, s",
+      "ylabel": "",
+      "caption": "Tormozlanishda tezlik chiziqli kamayadi"
+     }
+    },
+    {
+     "kind": "question",
+     "title": "O‘zingiz yeching",
+     "points": [
+      "70 kg odam liftda, og‘irligi 560 N. Lift qanday harakatlanmoqda?",
+      "6 kg jismni 30 N kuch tortmoqda, $\\mu = 0{,}3$. Tezlanishni toping."
+     ],
+     "formula": "",
+     "note": "Javoblar: 2 m/s² pastga yo‘nalgan tezlanish; 2 m/s².",
+     "visual": null
+    },
+    {
+     "kind": "summary",
+     "title": "Xulosa",
+     "points": [
+      "Og‘irlik tezlanish yo‘nalishiga bog‘liq",
+      "Ishqalanish hisobga olinsa, $ma = F - \\mu mg$",
+      "Tormoz yo‘li tezlik kvadratiga proporsional"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    }
+   ],
+   "worksheet": [
+    {
+     "kind": "calc",
+     "title": "Lift masalalari",
+     "intro": "$g = 10\\ \\text{m/s}^2$",
+     "items": [
+      {
+       "task": "60 kg odam, lift $1{,}5\\ \\text{m/s}^2$ bilan yuqoriga tezlanadi. $P = ?$",
+       "answer": "690 N"
+      },
+      {
+       "task": "Tarozi 450 N ko‘rsatmoqda, $m = 50$ kg. Tezlanish?",
+       "answer": "1 m/s², pastga"
+      },
+      {
+       "task": "Yuk 2 marta og‘irlashishi uchun lift qanday tezlanish bilan ko‘tarilishi kerak?",
+       "answer": "$a = g = 10\\ \\text{m/s}^2$"
+      }
+     ]
+    },
+    {
+     "kind": "calc",
+     "title": "Ishqalanishli harakat",
+     "intro": "",
+     "items": [
+      {
+       "task": "$m = 5$ kg, $F = 25$ N, $\\mu = 0{,}1$. $a = ?$",
+       "answer": "4 m/s²"
+      },
+      {
+       "task": "$v_0 = 10$ m/s, $\\mu = 0{,}2$. To‘xtaguncha yo‘l?",
+       "answer": "25 m"
+      },
+      {
+       "task": "$v_0 = 15$ m/s, $\\mu = 0{,}3$. To‘xtash vaqti?",
+       "answer": "5 s"
+      }
+     ]
+    },
+    {
+     "kind": "truefalse",
+     "title": "To‘g‘ri yoki noto‘g‘ri?",
+     "intro": "",
+     "items": [
+      {
+       "task": "Tezlik 2 marta ortsa, tormoz yo‘li 4 marta ortadi.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Yuqoriga tekis harakatlanayotgan liftda og‘irlik ortadi.",
+       "answer": "",
+       "truth": false
+      },
+      {
+       "task": "Ishqalanish koeffitsiyenti birliksiz kattalik.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Og‘irroq jismning tormoz yo‘li har doim uzunroq.",
+       "answer": "",
+       "truth": false
+      }
+     ]
+    },
+    {
+     "kind": "life",
+     "title": "Hayotiy masalalar",
+     "intro": "",
+     "items": [
+      {
+       "task": "Yomg‘irda $\\mu$ 0,6 dan 0,3 ga tushdi. Tormoz yo‘li qanday o‘zgaradi?",
+       "answer": "2 marta ortadi"
+      },
+      {
+       "task": "Avtomobil 72 km/soat tezlikda, $\\mu = 0{,}4$. Tormoz yo‘li?",
+       "answer": "$400/8 = 50$ m"
+      },
+      {
+       "task": "Lift 3 s da 0 dan 6 m/s gacha tezlandi. 80 kg yo‘lovchining og‘irligi?",
+       "answer": "$80 \\cdot 12 = 960$ N"
+      }
+     ]
+    },
+    {
+     "kind": "create",
+     "title": "Mustaqil ijod",
+     "intro": "",
+     "items": [
+      {
+       "task": "Liftga doir o‘z masalangizni tuzing va yeching.",
+       "answer": ""
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "q": "Tormoz yo‘li formulasi",
+     "a": "$s = v_0^2/(2a)$"
+    },
+    {
+     "q": "Tormozlanish tezlanishi",
+     "a": "$a = \\mu g$"
+    },
+    {
+     "q": "Yuqoriga tezlanishda og‘irlik",
+     "a": "Ortadi"
+    },
+    {
+     "q": "Pastga tezlanishda og‘irlik",
+     "a": "Kamayadi"
+    },
+    {
+     "q": "72 km/soat necha m/s?",
+     "a": "20 m/s"
+    },
+    {
+     "q": "To‘xtash vaqti",
+     "a": "$t = v_0/a$"
+    },
+    {
+     "q": "Tekis harakatda teng ta’sir etuvchi",
+     "a": "Nol"
+    },
+    {
+     "q": "Ishqalanish koeffitsiyenti belgisi",
+     "a": "$\\mu$"
+    }
+   ],
+   "terms": [
+    "tormoz",
+    "ogirlik",
+    "lift",
+    "ishqalanish",
+    "tezlanish",
+    "masala",
+    "tarozi",
+    "tezlik",
+    "koeffitsiyent",
+    "yuklanish"
+   ],
+   "questions": [
+    {
+     "text": "$v_0 = 30$ m/s, $\\mu = 0{,}5$. Tormoz yo‘li? ($g = 10$)",
+     "options": [
+      "90 m",
+      "45 m",
+      "180 m",
+      "60 m"
+     ],
+     "answer": 0,
+     "explanation": "$900/10$."
+    },
+    {
+     "text": "50 kg jismning liftdagi og‘irligi 400 N. Lift tezlanishi?",
+     "options": [
+      "2 m/s², pastga",
+      "2 m/s², yuqoriga",
+      "8 m/s², pastga",
+      "nol"
+     ],
+     "answer": 0,
+     "explanation": "$g - a = 8$."
+    },
+    {
+     "text": "$m = 3$ kg, $F = 21$ N, $\\mu = 0{,}2$. Tezlanish?",
+     "options": [
+      "5 m/s²",
+      "7 m/s²",
+      "2 m/s²",
+      "3 m/s²"
+     ],
+     "answer": 0,
+     "explanation": "$(21-6)/3$."
+    },
+    {
+     "text": "Tezlik 3 marta ortsa, tormoz yo‘li…",
+     "options": [
+      "9 marta ortadi",
+      "3 marta ortadi",
+      "o‘zgarmaydi",
+      "6 marta ortadi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "54 km/soat necha m/s?",
+     "options": [
+      "15",
+      "54",
+      "5,4",
+      "150"
+     ],
+     "answer": 0,
+     "explanation": "54 / 3,6."
+    },
+    {
+     "text": "$\\mu = 0{,}25$ da 10 m/s tezlikdagi jism qancha vaqtda to‘xtaydi?",
+     "options": [
+      "4 s",
+      "2,5 s",
+      "25 s",
+      "0,4 s"
+     ],
+     "answer": 0,
+     "explanation": "$t = 10/2{,}5$."
+    },
+    {
+     "text": "Lift tekis tushmoqda. 60 kg odamning og‘irligi?",
+     "options": [
+      "600 N",
+      "0",
+      "540 N",
+      "660 N"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Jism 12 N kuch bilan tekis tortilmoqda, $m = 6$ kg. $\\mu = ?$",
+     "options": [
+      "0,2",
+      "0,5",
+      "2",
+      "0,12"
+     ],
+     "answer": 0,
+     "explanation": "$12/60$."
+    },
+    {
+     "text": "$v_0 = 10$ m/s, $\\mu = 0{,}5$. Tormoz yo‘li? ($g = 10$)",
+     "options": [
+      "10 m",
+      "20 m",
+      "5 m",
+      "100 m"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$v_0 = 25$ m/s, $a = 5\\ \\text{m/s}^2$. To‘xtash vaqti?",
+     "options": [
+      "5 s",
+      "125 s",
+      "0,2 s",
+      "2,5 s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "90 km/soat necha m/s?",
+     "options": [
+      "25",
+      "90",
+      "9",
+      "250"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "90 kg odam liftda, og‘irligi 990 N. Tezlanish?",
+     "options": [
+      "1 m/s², yuqoriga",
+      "1 m/s², pastga",
+      "11 m/s²",
+      "0"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$m = 10$ kg, $F = 60$ N, $\\mu = 0{,}4$. Tezlanish?",
+     "options": [
+      "2 m/s²",
+      "6 m/s²",
+      "10 m/s²",
+      "4 m/s²"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$m = 2$ kg jism 3 m/s² tezlanish bilan harakatlanmoqda, ishqalanish 4 N. Tortish kuchi?",
+     "options": [
+      "10 N",
+      "6 N",
+      "2 N",
+      "14 N"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Tormoz yo‘li formulasi?",
+     "options": [
+      "$s = \\dfrac{v_0^2}{2\\mu g}$",
+      "$s = \\dfrac{v_0}{\\mu g}$",
+      "$s = v_0 \\mu g$",
+      "$s = \\dfrac{2v_0}{\\mu g}$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Lift tezlanishi $g$ ga teng va pastga yo‘nalgan. Og‘irlik?",
+     "options": [
+      "0",
+      "$mg$",
+      "$2mg$",
+      "$mg/2$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Lift tezlanishi $g$ ga teng va yuqoriga yo‘nalgan. Og‘irlik?",
+     "options": [
+      "$2mg$",
+      "0",
+      "$mg$",
+      "$mg/2$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Muz ustida ($\\mu = 0{,}05$) 10 m/s tezlikdagi shayba qancha yo‘l sirpanadi?",
+     "options": [
+      "100 m",
+      "10 m",
+      "50 m",
+      "200 m"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Yuk 500 N ga chidaydigan arqonda ko‘tarilmoqda, $m = 40$ kg. Eng katta tezlanish? ($g = 10$)",
+     "options": [
+      "2,5 m/s²",
+      "12,5 m/s²",
+      "10 m/s²",
+      "5 m/s²"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "8 kg jism 24 N kuch ta’sirida tekis harakatlanmoqda. $\\mu$?",
+     "options": [
+      "0,3",
+      "3",
+      "0,03",
+      "0,33"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Blokda 7 kg va 3 kg yuklar. Tezlanish? ($g = 10$)",
+     "options": [
+      "4 m/s²",
+      "10 m/s²",
+      "2,5 m/s²",
+      "7 m/s²"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Jism 4 m/s² tezlanish bilan 3 s tezlandi (boshida tinch). Bosib o‘tgan yo‘li?",
+     "options": [
+      "18 m",
+      "12 m",
+      "36 m",
+      "6 m"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Avtomobil 20 m/s dan 4 s da to‘xtadi. Yo‘lovchiga ta’sir etuvchi tezlanish moduli?",
+     "options": [
+      "5 m/s²",
+      "80 m/s²",
+      "0,2 m/s²",
+      "16 m/s²"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Avtomobil 20 m/s dan 4 s da to‘xtadi. 60 kg yo‘lovchini ushlab turuvchi kuch?",
+     "options": [
+      "300 N",
+      "600 N",
+      "1200 N",
+      "240 N"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\mu$ 2 marta kamaysa, tormoz yo‘li…",
+     "options": [
+      "2 marta ortadi",
+      "2 marta kamayadi",
+      "4 marta ortadi",
+      "o‘zgarmaydi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "50 kg yuk liftda, lift $a = 2\\ \\text{m/s}^2$ bilan yuqoriga sekinlashib ko‘tarilmoqda. Og‘irlik?",
+     "options": [
+      "400 N",
+      "600 N",
+      "500 N",
+      "100 N"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "1,5 t avtomobilni $2\\ \\text{m/s}^2$ tezlanish bilan tortish uchun, qarshilik 500 N bo‘lsa, tortish kuchi?",
+     "options": [
+      "3500 N",
+      "3000 N",
+      "2500 N",
+      "500 N"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Jism 30 N kuch bilan tortilganda tekis, 50 N bilan tortilganda $4\\ \\text{m/s}^2$ tezlanish bilan harakatlanadi. Massa?",
+     "options": [
+      "5 kg",
+      "12,5 kg",
+      "7,5 kg",
+      "20 kg"
+     ],
+     "answer": 0,
+     "explanation": ""
+    }
+   ]
+  },
+  "8": {
+   "slides": [
+    {
+     "kind": "title",
+     "title": "Jismning qiya tekislikdagi harakati",
+     "points": [
+      "Fizika · 10-sinf",
+      "Nima uchun tik qiyalikdan chana tezroq tushadi?"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "question",
+     "title": "O‘ylab ko‘ring",
+     "points": [
+      "Og‘ir yukni mashinaga ko‘tarish uchun nega taxta qo‘yiladi?",
+      "Qiyalik burchagi ortsa, sirpanayotgan jism tezlanishi qanday o‘zgaradi?"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "Qiya tekislikdagi kuchlar",
+     "points": [
+      "Og‘irlik kuchi $mg$ — tik pastga",
+      "Tayanch reaksiyasi $N$ — tekislikka tik",
+      "Ishqalanish kuchi — tekislik bo‘ylab, harakatga qarshi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "scene",
+      "name": "incline",
+      "caption": "Jismga uchta kuch ta’sir qiladi"
+     }
+    },
+    {
+     "kind": "formula",
+     "title": "Og‘irlik kuchining tashkil etuvchilari",
+     "points": [
+      "Tekislik bo‘ylab: $mg\\sin\\alpha$ — jismni pastga tortadi",
+      "Tekislikka tik: $mg\\cos\\alpha$ — jismni sirtga bosadi",
+      "$N = mg\\cos\\alpha$"
+     ],
+     "formula": "F_{\\parallel} = mg\\sin\\alpha, \\quad F_{\\perp} = mg\\cos\\alpha",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "10*sin(x)",
+        "label": "g·sin α"
+       },
+       {
+        "fn": "10*cos(x)",
+        "label": "g·cos α"
+       }
+      ],
+      "x": [
+       0,
+       1.5708
+      ],
+      "xlabel": "α, rad",
+      "ylabel": "m/s²",
+      "caption": "Burchak ortsa, tortuvchi tashkil etuvchi ortadi, bosuvchi kamayadi"
+     }
+    },
+    {
+     "kind": "formula",
+     "title": "Sirpanib tushish tezlanishi",
+     "points": [
+      "Ishqalanishsiz: $a = g\\sin\\alpha$",
+      "Ishqalanish bilan: $F_{ishq} = \\mu mg\\cos\\alpha$",
+      "$\\mu = \\tan\\alpha$ bo‘lsa, jism tekis sirpanadi"
+     ],
+     "formula": "a = g(\\sin\\alpha - \\mu\\cos\\alpha)",
+     "note": "",
+     "visual": {
+      "type": "surface",
+      "fn": "10*(sin(x)-y*cos(x))",
+      "range": [
+       0,
+       1.5
+      ],
+      "caption": "Tezlanishning burchak (x) va ishqalanish koeffitsiyentiga (y) bog‘liqligi"
+     }
+    },
+    {
+     "kind": "example",
+     "title": "Masala",
+     "points": [
+      "$\\alpha = 30^\\circ$, $\\mu = 0{,}2$, $g = 10\\ \\text{m/s}^2$",
+      "$a = 10(0{,}5 - 0{,}2 \\cdot 0{,}87)$",
+      "Javob: $a \\approx 3{,}3\\ \\text{m/s}^2$"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "15°",
+       "30°",
+       "45°",
+       "60°"
+      ],
+      "values": [
+       2.6,
+       5,
+       7.1,
+       8.7
+      ],
+      "unit": "m/s²",
+      "caption": "Ishqalanishsiz qiyalikda tezlanish"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Yuqoriga tortish",
+     "points": [
+      "Jismni tekis ko‘tarish uchun: $F = mg(\\sin\\alpha + \\mu\\cos\\alpha)$",
+      "Qiyalik qancha yotiq bo‘lsa, kuch shuncha kichik",
+      "Kuchdan yutamiz, yo‘ldan yutqazamiz"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "summary",
+     "title": "Xulosa",
+     "points": [
+      "$mg$ ikki tashkil etuvchiga ajraladi: $mg\\sin\\alpha$ va $mg\\cos\\alpha$",
+      "$a = g(\\sin\\alpha - \\mu\\cos\\alpha)$",
+      "Qiya tekislik — kuchdan yutuq beruvchi oddiy mexanizm"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    }
+   ],
+   "worksheet": [
+    {
+     "kind": "calc",
+     "title": "Hisoblang",
+     "intro": "$g = 10\\ \\text{m/s}^2$, $\\sin 30^\\circ = 0{,}5$, $\\cos 30^\\circ \\approx 0{,}87$",
+     "items": [
+      {
+       "task": "$m = 2$ kg, $\\alpha = 30^\\circ$. Og‘irlik kuchining tekislik bo‘ylab tashkil etuvchisi?",
+       "answer": "$20 \\cdot 0{,}5 = 10$ N"
+      },
+      {
+       "task": "Ishqalanishsiz $30^\\circ$ li qiyalikda tezlanish?",
+       "answer": "5 m/s²"
+      },
+      {
+       "task": "$m = 10$ kg, $\\alpha = 60^\\circ$. Tayanch reaksiyasi?",
+       "answer": "$100 \\cdot 0{,}5 = 50$ N"
+      }
+     ]
+    },
+    {
+     "kind": "find",
+     "title": "Yetishmayotganini toping",
+     "intro": "",
+     "items": [
+      {
+       "task": "Ishqalanishsiz qiyalikda $a = 5\\ \\text{m/s}^2$. $\\alpha = ?$",
+       "answer": "$30^\\circ$"
+      },
+      {
+       "task": "Jism $45^\\circ$ li qiyalikda tekis sirpanmoqda. $\\mu = ?$",
+       "answer": "1"
+      },
+      {
+       "task": "$\\alpha = 30^\\circ$, jism tekis sirpanadi. $\\mu = ?$",
+       "answer": "$\\tan 30^\\circ \\approx 0{,}58$"
+      }
+     ]
+    },
+    {
+     "kind": "truefalse",
+     "title": "To‘g‘ri yoki noto‘g‘ri?",
+     "intro": "",
+     "items": [
+      {
+       "task": "Qiyalik burchagi ortsa, tayanch reaksiyasi kamayadi.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Ishqalanishsiz qiyalikda tezlanish massaga bog‘liq.",
+       "answer": "",
+       "truth": false
+      },
+      {
+       "task": "$\\mu = \\tan\\alpha$ bo‘lsa, jism tekis sirpanadi.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Qiya tekislikda tayanch reaksiyasi $mg$ ga teng.",
+       "answer": "",
+       "truth": false
+      }
+     ]
+    },
+    {
+     "kind": "life",
+     "title": "Hayotiy masalalar",
+     "intro": "",
+     "items": [
+      {
+       "task": "Chana $30^\\circ$ li tepalikdan ishqalanishsiz tushmoqda. 4 s da qancha yo‘l bosadi?",
+       "answer": "$s = at^2/2 = 5 \\cdot 16/2 = 40$ m"
+      },
+      {
+       "task": "50 kg yukni $30^\\circ$ li taxta bo‘ylab ishqalanishsiz tekis ko‘tarish uchun qanday kuch kerak?",
+       "answer": "250 N"
+      },
+      {
+       "task": "Nega tog‘ yo‘llari ilon izi qilib quriladi?",
+       "answer": "Qiyalik burchagi kichrayadi, kerakli tortish kuchi kamayadi"
+      }
+     ]
+    },
+    {
+     "kind": "draw",
+     "title": "Chizing",
+     "intro": "",
+     "items": [
+      {
+       "task": "Qiya tekislikdagi jismni chizing, $mg$, $N$, $F_{ishq}$ kuchlarini va $mg$ ning ikki tashkil etuvchisini ko‘rsating.",
+       "answer": ""
+      }
+     ]
+    },
+    {
+     "kind": "logic",
+     "title": "Mantiqiy savollar",
+     "intro": "",
+     "items": [
+      {
+       "task": "$\\alpha = 90^\\circ$ bo‘lsa, formula qanday tezlanish beradi?",
+       "answer": "$a = g$: erkin tushish"
+      },
+      {
+       "task": "Burchak ortganda ishqalanish kuchi nega kamayadi?",
+       "answer": "$N = mg\\cos\\alpha$ kamayadi"
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "q": "Tekislik bo‘ylab tashkil etuvchi",
+     "a": "$mg\\sin\\alpha$"
+    },
+    {
+     "q": "Tekislikka tik tashkil etuvchi",
+     "a": "$mg\\cos\\alpha$"
+    },
+    {
+     "q": "Ishqalanishsiz tezlanish",
+     "a": "$g\\sin\\alpha$"
+    },
+    {
+     "q": "Tekis sirpanish sharti",
+     "a": "$\\mu = \\tan\\alpha$"
+    },
+    {
+     "q": "Qiyalikdagi tayanch reaksiyasi",
+     "a": "$mg\\cos\\alpha$"
+    },
+    {
+     "q": "$\\sin 30^\\circ$",
+     "a": "0,5"
+    },
+    {
+     "q": "Qiya tekislik nimadan yutuq beradi?",
+     "a": "Kuchdan"
+    },
+    {
+     "q": "Ishqalanish kuchi qiyalikda",
+     "a": "$\\mu mg\\cos\\alpha$"
+    }
+   ],
+   "terms": [
+    "qiyalik",
+    "tekislik",
+    "burchak",
+    "sinus",
+    "kosinus",
+    "ishqalanish",
+    "reaksiya",
+    "tezlanish",
+    "sirpanish",
+    "mexanizm"
+   ],
+   "questions": [
+    {
+     "text": "Ishqalanishsiz $30^\\circ$ li qiyalikda jism tezlanishi? ($g = 10$)",
+     "options": [
+      "5 m/s²",
+      "10 m/s²",
+      "8,7 m/s²",
+      "3 m/s²"
+     ],
+     "answer": 0,
+     "explanation": "$g\\sin 30^\\circ$."
+    },
+    {
+     "text": "Qiya tekislikda tayanch reaksiyasi nimaga teng?",
+     "options": [
+      "$mg\\cos\\alpha$",
+      "$mg\\sin\\alpha$",
+      "$mg$",
+      "$mg\\tan\\alpha$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Jismni tekislik bo‘ylab pastga tortuvchi kuch?",
+     "options": [
+      "$mg\\sin\\alpha$",
+      "$mg\\cos\\alpha$",
+      "$\\mu mg$",
+      "$N$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Jism tekis sirpanishi uchun shart?",
+     "options": [
+      "$\\mu = \\tan\\alpha$",
+      "$\\mu = \\sin\\alpha$",
+      "$\\mu = 0$",
+      "$\\mu = \\cos\\alpha$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Burchak ortsa, ishqalanishsiz qiyalikda tezlanish…",
+     "options": [
+      "ortadi",
+      "kamayadi",
+      "o‘zgarmaydi",
+      "nolga teng bo‘ladi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "4 kg jism $30^\\circ$ li qiyalikda. Og‘irlik kuchining tekislik bo‘ylab tashkil etuvchisi?",
+     "options": [
+      "20 N",
+      "40 N",
+      "34,8 N",
+      "10 N"
+     ],
+     "answer": 0,
+     "explanation": "$40 \\cdot 0{,}5$."
+    },
+    {
+     "text": "Ishqalanishsiz qiyalikda tezlanish massaga…",
+     "options": [
+      "bog‘liq emas",
+      "to‘g‘ri proporsional",
+      "teskari proporsional",
+      "kvadratiga proporsional"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\alpha = 45^\\circ$, $\\mu = 0{,}5$. Tezlanish? ($\\sin 45^\\circ = \\cos 45^\\circ \\approx 0{,}7$)",
+     "options": [
+      "3,5 m/s²",
+      "7 m/s²",
+      "10,5 m/s²",
+      "0"
+     ],
+     "answer": 0,
+     "explanation": "$10(0{,}7 - 0{,}35)$."
+    },
+    {
+     "text": "Ishqalanishsiz $45^\\circ$ li qiyalikda tezlanish? ($g = 10$, $\\sin 45^\\circ \\approx 0{,}7$)",
+     "options": [
+      "7 m/s²",
+      "5 m/s²",
+      "10 m/s²",
+      "4,5 m/s²"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "10 kg jism $30^\\circ$ li qiyalikda. Tayanch reaksiyasi? ($\\cos 30^\\circ \\approx 0{,}87$)",
+     "options": [
+      "87 N",
+      "50 N",
+      "100 N",
+      "58 N"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\sin 60^\\circ$ taxminan?",
+     "options": [
+      "0,87",
+      "0,5",
+      "0,71",
+      "1"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\cos 60^\\circ$?",
+     "options": [
+      "0,5",
+      "0,87",
+      "0,71",
+      "0"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Jismni qiyalik bo‘ylab ishqalanishsiz tekis ko‘tarish uchun kuch?",
+     "options": [
+      "$mg\\sin\\alpha$",
+      "$mg\\cos\\alpha$",
+      "$mg$",
+      "$mg\\tan\\alpha$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Qiyalikda ishqalanish kuchi formulasi?",
+     "options": [
+      "$\\mu mg\\cos\\alpha$",
+      "$\\mu mg\\sin\\alpha$",
+      "$\\mu mg$",
+      "$mg\\sin\\alpha$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Jism qiyalikda tinch turishi uchun shart?",
+     "options": [
+      "$\\mu \\ge \\tan\\alpha$",
+      "$\\mu \\le \\tan\\alpha$",
+      "$\\mu = 0$",
+      "$\\mu \\ge \\sin\\alpha$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\alpha = 30^\\circ$, $\\mu = 0{,}3$, jism pastga sirpanadi. Tezlanish? ($\\cos 30^\\circ \\approx 0{,}87$)",
+     "options": [
+      "≈ 2,4 m/s²",
+      "5 m/s²",
+      "≈ 7,6 m/s²",
+      "3 m/s²"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Ishqalanishsiz $30^\\circ$ li qiyalikdan 10 m yo‘lni jism qancha vaqtda bosadi (boshida tinch)?",
+     "options": [
+      "2 s",
+      "1 s",
+      "4 s",
+      "1,4 s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Jism ishqalanishsiz $30^\\circ$ li qiyalikdan tinch holatdan 10 m sirpandi. Oxirgi tezligi? ($g = 10$)",
+     "options": [
+      "10 m/s",
+      "5 m/s",
+      "20 m/s",
+      "14 m/s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Qiyalik balandligi 5 m, ishqalanish yo‘q. Pastdagi tezlik? ($g = 10$)",
+     "options": [
+      "10 m/s",
+      "5 m/s",
+      "50 m/s",
+      "7 m/s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Ishqalanishsiz qiyalik pastidagi tezlik nimaga bog‘liq?",
+     "options": [
+      "Faqat balandlikka",
+      "Qiyalik burchagiga",
+      "Massaga",
+      "Qiyalik uzunligiga"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Qiyalik burchagi nolga teng bo‘lsa, tayanch reaksiyasi?",
+     "options": [
+      "$mg$",
+      "0",
+      "$mg/2$",
+      "$2mg$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Qiyalik bo‘ylab yuqoriga otilgan jismning tezlanish moduli (ishqalanish bilan)?",
+     "options": [
+      "$g(\\sin\\alpha + \\mu\\cos\\alpha)$",
+      "$g(\\sin\\alpha - \\mu\\cos\\alpha)$",
+      "$g\\sin\\alpha$",
+      "$g\\cos\\alpha$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "20 kg yukni $30^\\circ$ li silliq qiyalik bo‘ylab tekis tortish uchun kuch?",
+     "options": [
+      "100 N",
+      "200 N",
+      "174 N",
+      "50 N"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Qiya tekislikka misol?",
+     "options": [
+      "Pandus",
+      "Richag",
+      "Blok",
+      "Chig‘ir"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\tan 45^\\circ$?",
+     "options": [
+      "1",
+      "0,5",
+      "0,71",
+      "0"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Jism qiyalikda $\\alpha = 20^\\circ$ da tekis sirpana boshladi. Bu nimani anglatadi?",
+     "options": [
+      "$\\mu = \\tan 20^\\circ$",
+      "$\\mu = \\sin 20^\\circ$",
+      "$\\mu = 0$",
+      "$\\mu = 20$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "2 kg jism $30^\\circ$ li qiyalikda $2\\ \\text{m/s}^2$ tezlanish bilan sirpanmoqda. Ishqalanish kuchi?",
+     "options": [
+      "6 N",
+      "10 N",
+      "4 N",
+      "14 N"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Qiyalik burchagi ortsa, jismning sirtga bosim kuchi…",
+     "options": [
+      "kamayadi",
+      "ortadi",
+      "o‘zgarmaydi",
+      "avval ortib, keyin kamayadi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    }
+   ]
+  },
+  "9": {
+   "slides": [
+    {
+     "kind": "title",
+     "title": "Qiya tekislikda bajarilgan ish. Qiya tekislikning FIK",
+     "points": [
+      "Fizika · 10-sinf",
+      "Qiya tekislik kuchdan yutuq beradi. Ishdan-chi?"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "Foydali va to‘liq ish",
+     "points": [
+      "Foydali ish — yukni $h$ balandlikka ko‘tarish: $A_f = mgh$",
+      "To‘liq ish — tortish kuchining $l$ yo‘ldagi ishi: $A_t = Fl$",
+      "Ishqalanish tufayli $A_t > A_f$"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "scene",
+      "name": "incline",
+      "caption": "Yuk l uzunlikdagi qiyalik bo‘ylab h balandlikka ko‘tariladi"
+     }
+    },
+    {
+     "kind": "formula",
+     "title": "Mexanikaning oltin qoidasi",
+     "points": [
+      "Hech bir oddiy mexanizm ishdan yutuq bermaydi",
+      "Kuchdan necha marta yutsak, yo‘ldan shuncha marta yutqazamiz",
+      "Ishqalanishsiz: $Fl = mgh$"
+     ],
+     "formula": "\\dfrac{F}{mg} = \\dfrac{h}{l}",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "100/x",
+        "label": "F(l), mg = 100 N, h = 1 m"
+       }
+      ],
+      "x": [
+       1,
+       10
+      ],
+      "xlabel": "l, m",
+      "ylabel": "F, N",
+      "caption": "Qiyalik uzunroq bo‘lsa, kerakli kuch kichikroq"
+     }
+    },
+    {
+     "kind": "formula",
+     "title": "Foydali ish koeffitsiyenti",
+     "points": [
+      "FIK foydali ishning to‘liq ishga nisbati",
+      "Har doim 100 % dan kichik",
+      "Ishqalanish kamaysa, FIK ortadi"
+     ],
+     "formula": "\\eta = \\dfrac{A_f}{A_t} \\cdot 100\\% = \\dfrac{mgh}{Fl} \\cdot 100\\%",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "Foydali ish",
+       "Ishqalanishga",
+       "To‘liq ish"
+      ],
+      "values": [
+       600,
+       200,
+       800
+      ],
+      "unit": "J",
+      "caption": "To‘liq ish foydali ish va yo‘qotishlardan iborat"
+     }
+    },
+    {
+     "kind": "formula",
+     "title": "FIK burchak orqali",
+     "points": [
+      "$F = mg(\\sin\\alpha + \\mu\\cos\\alpha)$ ekanini hisobga olsak",
+      "Burchak ortsa, FIK ortadi",
+      "$\\mu = 0$ da $\\eta = 100\\%$"
+     ],
+     "formula": "\\eta = \\dfrac{\\sin\\alpha}{\\sin\\alpha + \\mu\\cos\\alpha}",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "sin(x)/(sin(x)+0.2*cos(x))",
+        "label": "μ = 0,2"
+       },
+       {
+        "fn": "sin(x)/(sin(x)+0.5*cos(x))",
+        "label": "μ = 0,5"
+       }
+      ],
+      "x": [
+       0.1,
+       1.5
+      ],
+      "xlabel": "α, rad",
+      "ylabel": "η",
+      "caption": "FIK burchak ortishi bilan ortadi",
+      "y": [
+       0,
+       1
+      ]
+     }
+    },
+    {
+     "kind": "example",
+     "title": "Masala",
+     "points": [
+      "$m = 40$ kg yuk $l = 5$ m, $h = 1{,}5$ m qiyalik bo‘ylab $F = 160$ N kuch bilan ko‘tarildi",
+      "$A_f = mgh = 600$ J, $A_t = Fl = 800$ J",
+      "$\\eta = 600/800 = 75\\%$"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "question",
+     "title": "O‘ylab ko‘ring",
+     "points": [
+      "FIK ni oshirish uchun nima qilish mumkin?",
+      "Nega FIK hech qachon 100 % dan katta bo‘lmaydi?"
+     ],
+     "formula": "",
+     "note": "G‘ildiraklar, moylash, silliq sirt; energiya saqlanish qonuni.",
+     "visual": null
+    },
+    {
+     "kind": "summary",
+     "title": "Xulosa",
+     "points": [
+      "$A_f = mgh$, $A_t = Fl$",
+      "$\\eta = \\dfrac{mgh}{Fl} \\cdot 100\\%$",
+      "Oddiy mexanizmlar ishdan yutuq bermaydi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    }
+   ],
+   "worksheet": [
+    {
+     "kind": "calc",
+     "title": "Hisoblang",
+     "intro": "$g = 10\\ \\text{m/s}^2$",
+     "items": [
+      {
+       "task": "$m = 20$ kg, $h = 2$ m. Foydali ish?",
+       "answer": "400 J"
+      },
+      {
+       "task": "$F = 150$ N, $l = 4$ m. To‘liq ish?",
+       "answer": "600 J"
+      },
+      {
+       "task": "$A_f = 450$ J, $A_t = 600$ J. FIK?",
+       "answer": "75 %"
+      }
+     ]
+    },
+    {
+     "kind": "find",
+     "title": "Yetishmayotganini toping",
+     "intro": "",
+     "items": [
+      {
+       "task": "$\\eta = 80\\%$, $A_t = 500$ J. $A_f = ?$",
+       "answer": "400 J"
+      },
+      {
+       "task": "$\\eta = 60\\%$, $A_f = 300$ J. $A_t = ?$",
+       "answer": "500 J"
+      },
+      {
+       "task": "$m = 50$ kg, $h = 1$ m, $l = 5$ m, ishqalanish yo‘q. $F = ?$",
+       "answer": "100 N"
+      }
+     ]
+    },
+    {
+     "kind": "truefalse",
+     "title": "To‘g‘ri yoki noto‘g‘ri?",
+     "intro": "",
+     "items": [
+      {
+       "task": "Qiya tekislik ishdan yutuq beradi.",
+       "answer": "",
+       "truth": false
+      },
+      {
+       "task": "FIK har doim 100 % dan kichik.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Ishqalanish kamaysa, FIK ortadi.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "To‘liq ish foydali ishdan kichik bo‘lishi mumkin.",
+       "answer": "",
+       "truth": false
+      }
+     ]
+    },
+    {
+     "kind": "life",
+     "title": "Hayotiy masalalar",
+     "intro": "",
+     "items": [
+      {
+       "task": "Ishchi 60 kg bochkani 3 m uzunlikdagi taxta bo‘ylab 1 m balandlikka 250 N kuch bilan dumalatib chiqardi. FIK?",
+       "answer": "$600/750 = 80\\%$"
+      },
+      {
+       "task": "Pandus uzunligi 6 m, balandligi 1 m. Ishqalanishsiz 90 kg aravachani ko‘tarish uchun qanday kuch kerak?",
+       "answer": "150 N"
+      },
+      {
+       "task": "Yuqoridagi pandusda aslida 200 N kuch kerak bo‘ldi. FIK?",
+       "answer": "$900/1200 = 75\\%$"
+      }
+     ]
+    },
+    {
+     "kind": "logic",
+     "title": "Mantiqiy savollar",
+     "intro": "",
+     "items": [
+      {
+       "task": "Bir xil balandlikka ikki xil uzunlikdagi qiyalikdan ko‘tarildi. Foydali ish farq qiladimi?",
+       "answer": "Yo‘q, $mgh$ bir xil"
+      },
+      {
+       "task": "FIK 100 % bo‘lishi uchun qanday shart kerak?",
+       "answer": "Ishqalanish umuman bo‘lmasligi kerak"
+      }
+     ]
+    },
+    {
+     "kind": "create",
+     "title": "Mustaqil ijod",
+     "intro": "",
+     "items": [
+      {
+       "task": "Uyingiz yoki maktabingizdagi qiya tekislikka misol toping, uning uzunligi va balandligini chamalab, kuchdan yutuqni hisoblang.",
+       "answer": ""
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "q": "Foydali ish",
+     "a": "$mgh$"
+    },
+    {
+     "q": "To‘liq ish",
+     "a": "$Fl$"
+    },
+    {
+     "q": "FIK formulasi",
+     "a": "$\\eta = A_f/A_t$"
+    },
+    {
+     "q": "Ishning birligi",
+     "a": "Joul"
+    },
+    {
+     "q": "Oddiy mexanizmlar nimadan yutuq bermaydi?",
+     "a": "Ishdan"
+    },
+    {
+     "q": "FIK ni kamaytiruvchi kuch",
+     "a": "Ishqalanish"
+    },
+    {
+     "q": "Kuchdan yutuq",
+     "a": "$l/h$"
+    },
+    {
+     "q": "FIK ning eng katta qiymati",
+     "a": "100 % dan kichik"
+    }
+   ],
+   "terms": [
+    "foydali",
+    "ish",
+    "joul",
+    "mexanizm",
+    "qiyalik",
+    "balandlik",
+    "uzunlik",
+    "ishqalanish",
+    "energiya",
+    "koeffitsiyent"
+   ],
+   "questions": [
+    {
+     "text": "30 kg yukni 2 m balandlikka ko‘tarishdagi foydali ish? ($g = 10$)",
+     "options": [
+      "600 J",
+      "60 J",
+      "300 J",
+      "15 J"
+     ],
+     "answer": 0,
+     "explanation": "$mgh$."
+    },
+    {
+     "text": "$A_f = 300$ J, $A_t = 400$ J. FIK?",
+     "options": [
+      "75 %",
+      "133 %",
+      "25 %",
+      "70 %"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Mexanikaning oltin qoidasi nima deydi?",
+     "options": [
+      "Mexanizmlar ishdan yutuq bermaydi",
+      "Kuch doimo saqlanadi",
+      "FIK 100 % ga teng",
+      "Ishqalanish foydali"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "FIK nima uchun 100 % dan kichik?",
+     "options": [
+      "Ishqalanishni yengishga ish sarflanadi",
+      "Og‘irlik kuchi kamayadi",
+      "Yo‘l qisqaradi",
+      "Massa ortadi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$l = 4$ m, $h = 1$ m, ishqalanish yo‘q. Kuchdan yutuq?",
+     "options": [
+      "4 marta",
+      "2 marta",
+      "1 marta",
+      "0,25 marta"
+     ],
+     "answer": 0,
+     "explanation": "$l/h$."
+    },
+    {
+     "text": "$F = 200$ N, $l = 5$ m. To‘liq ish?",
+     "options": [
+      "1000 J",
+      "40 J",
+      "205 J",
+      "100 J"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\eta = 50\\%$, $A_t = 800$ J. Foydali ish?",
+     "options": [
+      "400 J",
+      "1600 J",
+      "800 J",
+      "50 J"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Qiyalik burchagi ortsa (μ o‘zgarmasa), FIK…",
+     "options": [
+      "ortadi",
+      "kamayadi",
+      "o‘zgarmaydi",
+      "nolga teng bo‘ladi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Ish formulasi (kuch yo‘nalishi ko‘chish bilan bir xil)?",
+     "options": [
+      "$A = Fs$",
+      "$A = F/s$",
+      "$A = ms$",
+      "$A = Fv$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Ish birligi?",
+     "options": [
+      "Joul",
+      "Vatt",
+      "Nyuton",
+      "Paskal"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "1 J nimaga teng?",
+     "options": [
+      "$1\\ \\text{N}\\cdot\\text{m}$",
+      "$1\\ \\text{N/m}$",
+      "$1\\ \\text{N}\\cdot\\text{s}$",
+      "$1\\ \\text{kg}\\cdot\\text{m}$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "50 kg yukni 4 m balandlikka ko‘tarishdagi foydali ish? ($g = 10$)",
+     "options": [
+      "2000 J",
+      "200 J",
+      "500 J",
+      "12,5 J"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$F = 300$ N, $l = 6$ m. To‘liq ish?",
+     "options": [
+      "1800 J",
+      "50 J",
+      "306 J",
+      "900 J"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$A_f = 1200$ J, $A_t = 1500$ J. FIK?",
+     "options": [
+      "80 %",
+      "125 %",
+      "20 %",
+      "75 %"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\eta = 70\\%$, $A_t = 1000$ J. Ishqalanishni yengishga sarflangan ish?",
+     "options": [
+      "300 J",
+      "700 J",
+      "1000 J",
+      "70 J"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\eta = 90\\%$, $A_f = 450$ J. To‘liq ish?",
+     "options": [
+      "500 J",
+      "405 J",
+      "540 J",
+      "4050 J"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "FIK qaysi harf bilan belgilanadi?",
+     "options": [
+      "$\\eta$",
+      "$\\mu$",
+      "$\\alpha$",
+      "$\\omega$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$l = 10$ m, $h = 2$ m silliq qiyalik. 100 kg yukni tortish kuchi? ($g = 10$)",
+     "options": [
+      "200 N",
+      "1000 N",
+      "500 N",
+      "20 N"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "100 kg yuk $l = 10$ m, $h = 2$ m qiyalik bo‘ylab 250 N kuch bilan ko‘tarildi. FIK? ($g = 10$)",
+     "options": [
+      "80 %",
+      "125 %",
+      "25 %",
+      "75 %"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Qiya tekislik uzunligi 2 marta oshirilsa (balandlik o‘zgarmas, ishqalanish yo‘q), kerakli kuch…",
+     "options": [
+      "2 marta kamayadi",
+      "2 marta ortadi",
+      "o‘zgarmaydi",
+      "4 marta kamayadi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Silliq qiya tekislik uzunligi 2 marta oshirilsa (balandlik o‘zgarmas), yukni ko‘tarishda bajarilgan ish…",
+     "options": [
+      "o‘zgarmaydi",
+      "2 marta ortadi",
+      "2 marta kamayadi",
+      "nolga teng"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "FIK ni oshirish usuli?",
+     "options": [
+      "Ishqalanishni kamaytirish",
+      "Yuk massasini oshirish",
+      "Qiyalikni uzaytirish",
+      "Sirtni g‘adir-budur qilish"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\eta = \\dfrac{\\sin\\alpha}{\\sin\\alpha + \\mu\\cos\\alpha}$ formulada $\\mu = 0$ bo‘lsa, FIK?",
+     "options": [
+      "100 %",
+      "0",
+      "50 %",
+      "$\\sin\\alpha$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "30 kg yuk $l = 4$ m, $h = 2$ m qiyalik bo‘ylab 200 N kuch bilan ko‘tarildi. FIK?",
+     "options": [
+      "75 %",
+      "50 %",
+      "133 %",
+      "60 %"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "30 kg yuk $l = 4$ m, $h = 2$ m qiyalik bo‘ylab 200 N kuch bilan tekis ko‘tarildi. Ishqalanish kuchi? ($g = 10$)",
+     "options": [
+      "50 N",
+      "200 N",
+      "150 N",
+      "100 N"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Kuch ko‘chishga tik yo‘nalgan bo‘lsa, ish?",
+     "options": [
+      "Nolga teng",
+      "Maksimal",
+      "Manfiy",
+      "$Fs$ ga teng"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Qiyalikda tayanch reaksiya kuchining ishi?",
+     "options": [
+      "0",
+      "$mgh$",
+      "$Fl$",
+      "$Nl$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\alpha = 45^\\circ$, $\\mu = 0{,}25$. Qiya tekislikning FIK?",
+     "options": [
+      "80 %",
+      "75 %",
+      "25 %",
+      "100 %"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Quvvat nima?",
+     "options": [
+      "Vaqt birligida bajarilgan ish",
+      "Kuchning yo‘lga ko‘paytmasi",
+      "Massaning tezlikka ko‘paytmasi",
+      "Kuchning vaqtga ko‘paytmasi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    }
    ]
   }
  }

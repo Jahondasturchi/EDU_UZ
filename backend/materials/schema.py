@@ -2,7 +2,7 @@
 so the frontend can trust what it receives."""
 
 SLIDE_KINDS = ("title", "content", "formula", "example", "question", "summary")
-LIMITS = {"slides": (3, 14), "handout": (0, 12), "cards": (4, 16), "questions": (4, 20)}
+LIMITS = {"slides": (3, 14), "handout": (0, 12), "cards": (4, 16), "questions": (4, 40)}
 
 # Animated pictures a slide can show. The frontend draws them; nothing is downloaded.
 SCENES = (
