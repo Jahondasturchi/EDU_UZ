@@ -1,0 +1,2641 @@
+{
+ "subject": "kimyo",
+ "grade": 10,
+ "language": "uz",
+ "lessons": {
+  "1": {
+   "slides": [
+    {
+     "kind": "title",
+     "title": "Organik kimyo tarixi. Organik birikmalarning o‘ziga xos xususiyati",
+     "points": [
+      "Kimyo · 10-sinf",
+      "Shakar, benzin, plastmassa, DNK — barchasining asosi uglerod"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "Organik kimyo nimani o‘rganadi?",
+     "points": [
+      "Uglerod birikmalari (uglevodorodlar va ularning hosilalari) kimyosi",
+      "Istisno: $\\text{CO}$, $\\text{CO}_2$, karbonatlar, karbidlar — anorganik",
+      "Tarkibida asosan C, H, O, N, shuningdek S, P, galogenlar"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "Organik",
+       "Anorganik"
+      ],
+      "values": [
+       30,
+       0.7
+      ],
+      "unit": "mln",
+      "caption": "Ma’lum birikmalar soni (taxminan)"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Tarixdan",
+     "points": [
+      "1807: Berselius «organik kimyo» atamasini kiritdi, «hayotiy kuch» (vitalizm) nazariyasi",
+      "1828: Vyoler anorganik moddadan mochevina oldi — vitalizmga zarba",
+      "1861: Butlerov kimyoviy tuzilish nazariyasini yaratdi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "1807",
+       "1828",
+       "1845",
+       "1861"
+      ],
+      "values": [
+       1,
+       2,
+       3,
+       4
+      ],
+      "unit": "",
+      "caption": "Berselius → Vyoler → Kolbe (sirka kislota) → Butlerov"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Nega organik birikmalar bunchalik ko‘p?",
+     "points": [
+      "Uglerod to‘rt valentli",
+      "Uglerod atomlari o‘zaro bog‘lanib zanjir va halqalar hosil qiladi",
+      "Oddiy, qo‘sh va uch bog‘lar; izomeriya hodisasi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "scene",
+      "name": "atom",
+      "caption": "Uglerod atomi: tashqi qavatda 4 ta elektron"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "O‘ziga xos xususiyatlari",
+     "points": [
+      "Bog‘lanish asosan kovalent",
+      "Past suyuqlanish va qaynash harorati, ko‘pi yonuvchan",
+      "Qizdirilganda parchalanadi, ko‘pchiligi suvda erimaydi",
+      "Reaksiyalari sekin va bir necha yo‘nalishda boradi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "Osh tuzi",
+       "Shakar",
+       "Parafin"
+      ],
+      "values": [
+       801,
+       186,
+       55
+      ],
+      "unit": "°C",
+      "caption": "Suyuqlanish harorati: organik moddalarda ancha past"
+     }
+    },
+    {
+     "kind": "formula",
+     "title": "Yonish",
+     "points": [
+      "Organik moddalar yonganda $\\text{CO}_2$ va $\\text{H}_2\\text{O}$ hosil bo‘ladi",
+      "Metan — tabiiy gazning asosiy qismi",
+      "Yonishda ko‘p issiqlik ajraladi"
+     ],
+     "formula": "\\text{CH}_4 + 2\\text{O}_2 \\rightarrow \\text{CO}_2 + 2\\text{H}_2\\text{O}",
+     "note": "",
+     "visual": {
+      "type": "scene",
+      "name": "molecules",
+      "caption": "Molekulalar to‘qnashib, yangi moddalar hosil qiladi"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Ahamiyati",
+     "points": [
+      "Yoqilg‘i: gaz, benzin, kerosin",
+      "Polimerlar: plastmassa, kauchuk, tolalar",
+      "Dori-darmon, bo‘yoq, oziq-ovqat, tirik organizm moddalari"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "summary",
+     "title": "Xulosa",
+     "points": [
+      "Organik kimyo — uglerod birikmalari kimyosi",
+      "Vyoler tajribasi vitalizmni rad etdi",
+      "Kovalent bog‘, past suyuqlanish harorati, yonuvchanlik"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    }
+   ],
+   "worksheet": [
+    {
+     "kind": "match",
+     "title": "Olim va kashfiyot",
+     "intro": "",
+     "items": [
+      {
+       "task": "Berselius",
+       "answer": "«Organik kimyo» atamasi"
+      },
+      {
+       "task": "Vyoler",
+       "answer": "Mochevina sintezi"
+      },
+      {
+       "task": "Butlerov",
+       "answer": "Tuzilish nazariyasi"
+      },
+      {
+       "task": "Kolbe",
+       "answer": "Sirka kislota sintezi"
+      }
+     ]
+    },
+    {
+     "kind": "truefalse",
+     "title": "To‘g‘ri yoki noto‘g‘ri?",
+     "intro": "",
+     "items": [
+      {
+       "task": "$\\text{CO}_2$ organik moddalarga kiradi.",
+       "answer": "",
+       "truth": false
+      },
+      {
+       "task": "Organik birikmalarda uglerod to‘rt valentli.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Ko‘pchilik organik moddalar yonuvchan.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Organik moddalar faqat tirik organizmda hosil bo‘ladi.",
+       "answer": "",
+       "truth": false
+      }
+     ]
+    },
+    {
+     "kind": "find",
+     "title": "Organik moddalarni ajrating",
+     "intro": "",
+     "items": [
+      {
+       "task": "$\\text{CH}_4$, $\\text{NaCl}$, $\\text{C}_2\\text{H}_5\\text{OH}$, $\\text{CaCO}_3$",
+       "answer": "$\\text{CH}_4$, $\\text{C}_2\\text{H}_5\\text{OH}$"
+      },
+      {
+       "task": "$\\text{H}_2\\text{O}$, $\\text{C}_6\\text{H}_{12}\\text{O}_6$, $\\text{CO}$, $\\text{CH}_3\\text{COOH}$",
+       "answer": "$\\text{C}_6\\text{H}_{12}\\text{O}_6$, $\\text{CH}_3\\text{COOH}$"
+      }
+     ]
+    },
+    {
+     "kind": "calc",
+     "title": "Hisoblang",
+     "intro": "$A_r(\\text{C}) = 12$, $A_r(\\text{H}) = 1$",
+     "items": [
+      {
+       "task": "$\\text{CH}_4$ ning molyar massasi?",
+       "answer": "16 g/mol"
+      },
+      {
+       "task": "Metandagi uglerodning massa ulushi?",
+       "answer": "75 %"
+      },
+      {
+       "task": "$\\text{C}_2\\text{H}_6$ ning molyar massasi?",
+       "answer": "30 g/mol"
+      }
+     ]
+    },
+    {
+     "kind": "life",
+     "title": "Hayotiy savollar",
+     "intro": "",
+     "items": [
+      {
+       "task": "Uyingizdagi beshta organik moddani ayting.",
+       "answer": "Shakar, sirka, yog‘, sovun, plastmassa…"
+      },
+      {
+       "task": "Nima uchun shakar qizdirilganda qorayadi?",
+       "answer": "Parchalanib, ko‘mir (uglerod) hosil bo‘ladi"
+      },
+      {
+       "task": "Tabiiy gaz yonganda qanday moddalar hosil bo‘ladi?",
+       "answer": "Karbonat angidrid va suv"
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "q": "Uglerod birikmalari kimyosi",
+     "a": "Organik kimyo"
+    },
+    {
+     "q": "Mochevinani sintez qilgan",
+     "a": "Vyoler"
+    },
+    {
+     "q": "Tuzilish nazariyasi muallifi",
+     "a": "Butlerov"
+    },
+    {
+     "q": "Uglerod valentligi",
+     "a": "IV"
+    },
+    {
+     "q": "«Hayotiy kuch» nazariyasi",
+     "a": "Vitalizm"
+    },
+    {
+     "q": "Metan formulasi",
+     "a": "$\\text{CH}_4$"
+    },
+    {
+     "q": "Organik moddalardagi bog‘",
+     "a": "Kovalent"
+    },
+    {
+     "q": "Yonish mahsulotlari",
+     "a": "$\\text{CO}_2$ va $\\text{H}_2\\text{O}$"
+    }
+   ],
+   "terms": [
+    "uglerod",
+    "organik",
+    "metan",
+    "vitalizm",
+    "butlerov",
+    "kovalent",
+    "mochevina",
+    "valentlik",
+    "sintez",
+    "yonish"
+   ],
+   "questions": [
+    {
+     "text": "Organik kimyo nimani o‘rganadi?",
+     "options": [
+      "Uglerod birikmalarini",
+      "Metallarni",
+      "Kislotalar va asoslarni",
+      "Faqat tirik organizmlarni"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "«Organik kimyo» atamasini kim kiritgan?",
+     "options": [
+      "Berselius",
+      "Butlerov",
+      "Vyoler",
+      "Mendeleyev"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Mochevinani anorganik moddadan kim sintez qilgan?",
+     "options": [
+      "Vyoler",
+      "Berselius",
+      "Kolbe",
+      "Butlerov"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Vyoler mochevinani qaysi yili oldi?",
+     "options": [
+      "1828",
+      "1807",
+      "1861",
+      "1869"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Kimyoviy tuzilish nazariyasi muallifi?",
+     "options": [
+      "Butlerov",
+      "Vyoler",
+      "Lomonosov",
+      "Avogadro"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Organik birikmalarda uglerod valentligi?",
+     "options": [
+      "IV",
+      "II",
+      "III",
+      "VI"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Qaysi modda organik?",
+     "options": [
+      "$\\text{C}_2\\text{H}_5\\text{OH}$",
+      "$\\text{CO}_2$",
+      "$\\text{CaCO}_3$",
+      "$\\text{NaCl}$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Qaysi modda organik emas?",
+     "options": [
+      "$\\text{CO}$",
+      "$\\text{CH}_4$",
+      "$\\text{C}_6\\text{H}_6$",
+      "$\\text{CH}_3\\text{OH}$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Organik moddalardagi asosiy bog‘lanish turi?",
+     "options": [
+      "Kovalent",
+      "Ion",
+      "Metall",
+      "Vodorod"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Organik moddalar to‘la yonganda nima hosil bo‘ladi?",
+     "options": [
+      "$\\text{CO}_2$ va $\\text{H}_2\\text{O}$",
+      "$\\text{CO}$ va $\\text{H}_2$",
+      "$\\text{C}$ va $\\text{O}_2$",
+      "$\\text{H}_2\\text{O}_2$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "«Hayotiy kuch» haqidagi ta’limot?",
+     "options": [
+      "Vitalizm",
+      "Atomizm",
+      "Flogiston",
+      "Alkimyo"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Organik moddalarning ko‘pligi sababi?",
+     "options": [
+      "Uglerod atomlari zanjir va halqa hosil qiladi",
+      "Uglerod kam uchraydi",
+      "Uglerod inert",
+      "Uglerod metall"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Metanning molyar massasi?",
+     "options": [
+      "16 g/mol",
+      "12 g/mol",
+      "18 g/mol",
+      "44 g/mol"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Metanda uglerodning massa ulushi?",
+     "options": [
+      "75 %",
+      "25 %",
+      "50 %",
+      "80 %"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Tabiiy gazning asosiy tarkibiy qismi?",
+     "options": [
+      "Metan",
+      "Propan",
+      "Butan",
+      "Etilen"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Organik moddalarning suyuqlanish harorati odatda…",
+     "options": [
+      "past",
+      "juda yuqori",
+      "1000 °C dan yuqori",
+      "aniqlanmaydi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Sirka kislotani birinchi sintez qilgan olim?",
+     "options": [
+      "Kolbe",
+      "Vyoler",
+      "Bertlo",
+      "Zinin"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Organik birikmalar tarkibida doimo qaysi element bo‘ladi?",
+     "options": [
+      "Uglerod",
+      "Kislorod",
+      "Azot",
+      "Oltingugurt"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Hozir ma’lum organik birikmalar soni taxminan?",
+     "options": [
+      "Bir necha o‘n million",
+      "Bir necha ming",
+      "Yuz ming",
+      "Yuzta"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Shakar qizdirilganda qorayishi nimani ko‘rsatadi?",
+     "options": [
+      "Tarkibida uglerod borligini",
+      "Tarkibida metall borligini",
+      "Uning tuz ekanini",
+      "Uning erimasligini"
+     ],
+     "answer": 0,
+     "explanation": ""
+    }
+   ]
+  },
+  "2": {
+   "slides": [
+    {
+     "kind": "title",
+     "title": "Organik birikmalarning tuzilish nazariyasi",
+     "points": [
+      "Kimyo · 10-sinf",
+      "Bir xil tarkib — har xil modda. Qanday qilib?"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "Butlerov nazariyasining asosiy qoidalari",
+     "points": [
+      "1. Atomlar molekulada valentligiga muvofiq ma’lum tartibda bog‘langan",
+      "2. Moddaning xossalari tarkibigagina emas, tuzilishiga ham bog‘liq",
+      "3. Molekuladagi atomlar va atomlar guruhi bir-biriga o‘zaro ta’sir ko‘rsatadi",
+      "4. Xossalarga qarab tuzilishni, tuzilishga qarab xossalarni aytish mumkin"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "Formulalar turlari",
+     "points": [
+      "Molekulyar: $\\text{C}_4\\text{H}_{10}$",
+      "Tuzilish (struktura): har bir bog‘ chiziqcha bilan",
+      "Qisqartirilgan tuzilish: $\\text{CH}_3{-}\\text{CH}_2{-}\\text{CH}_2{-}\\text{CH}_3$"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "scene",
+      "name": "molecules",
+      "caption": "Atomlar ma’lum tartibda bog‘lanib molekula hosil qiladi"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Uglerod zanjirlari",
+     "points": [
+      "To‘g‘ri (tarmoqlanmagan) zanjir",
+      "Tarmoqlangan zanjir",
+      "Yopiq zanjir (halqa)",
+      "Oddiy $\\text{C}{-}\\text{C}$, qo‘sh $\\text{C}{=}\\text{C}$, uch $\\text{C}{\\equiv}\\text{C}$ bog‘lar"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "C–C",
+       "C=C",
+       "C≡C"
+      ],
+      "values": [
+       0.154,
+       0.134,
+       0.12
+      ],
+      "unit": "nm",
+      "caption": "Bog‘ karraliligi ortsa, uzunligi qisqaradi"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Izomerlar",
+     "points": [
+      "Tarkibi bir xil, tuzilishi va xossalari har xil moddalar",
+      "$\\text{C}_4\\text{H}_{10}$: butan (qaynash $-0{,}5$ °C) va izobutan ($-11{,}7$ °C)",
+      "$\\text{C}_2\\text{H}_6\\text{O}$: etil spirt (suyuqlik) va dimetil efir (gaz)"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "Butan",
+       "Izobutan",
+       "Etanol",
+       "Dimetil efir"
+      ],
+      "values": [
+       -0.5,
+       -11.7,
+       78,
+       -24
+      ],
+      "unit": "°C",
+      "caption": "Izomerlarning qaynash haroratlari farq qiladi"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Atomlarning o‘zaro ta’siri",
+     "points": [
+      "$\\text{CH}_4$ dagi vodorod va $\\text{CH}_3\\text{OH}$ dagi OH vodorodi turlicha",
+      "Spirtdagi OH vodorodi natriy bilan almashinadi, metandagi — yo‘q",
+      "Sirka kislotada OH vodorodi yanada harakatchan"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "Gomologlar",
+     "points": [
+      "Tuzilishi va xossalari o‘xshash, tarkibi bir yoki bir necha $\\text{CH}_2$ guruhga farq qiladigan moddalar",
+      "$\\text{CH}_4$, $\\text{C}_2\\text{H}_6$, $\\text{C}_3\\text{H}_8$ … — alkanlar: $\\text{C}_n\\text{H}_{2n+2}$",
+      "$\\text{CH}_2$ — gomologik farq"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "14*x+2",
+        "label": "M(CₙH₂ₙ₊₂)"
+       }
+      ],
+      "x": [
+       1,
+       10
+      ],
+      "xlabel": "n",
+      "ylabel": "M, g/mol",
+      "caption": "Alkanlar molyar massasi har gomologda 14 ga ortadi"
+     }
+    },
+    {
+     "kind": "summary",
+     "title": "Xulosa",
+     "points": [
+      "Xossalar tuzilishga bog‘liq",
+      "Izomerlar: tarkib bir xil, tuzilish har xil",
+      "Gomologlar: $\\text{CH}_2$ ga farq qiladi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    }
+   ],
+   "worksheet": [
+    {
+     "kind": "find",
+     "title": "Formulani yozing",
+     "intro": "",
+     "items": [
+      {
+       "task": "Propanning qisqartirilgan tuzilish formulasi",
+       "answer": "$\\text{CH}_3{-}\\text{CH}_2{-}\\text{CH}_3$"
+      },
+      {
+       "task": "$\\text{C}_5\\text{H}_{12}$ dan keyingi gomolog",
+       "answer": "$\\text{C}_6\\text{H}_{14}$"
+      },
+      {
+       "task": "7 ta uglerodli alkan formulasi",
+       "answer": "$\\text{C}_7\\text{H}_{16}$"
+      }
+     ]
+    },
+    {
+     "kind": "truefalse",
+     "title": "To‘g‘ri yoki noto‘g‘ri?",
+     "intro": "",
+     "items": [
+      {
+       "task": "Izomerlarning molekulyar formulasi bir xil.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Gomologlar tarkibi $\\text{CH}_3$ guruhga farq qiladi.",
+       "answer": "",
+       "truth": false
+      },
+      {
+       "task": "Moddaning xossalari faqat tarkibiga bog‘liq.",
+       "answer": "",
+       "truth": false
+      },
+      {
+       "task": "Butan va izobutan — izomerlar.",
+       "answer": "",
+       "truth": true
+      }
+     ]
+    },
+    {
+     "kind": "calc",
+     "title": "Hisoblang",
+     "intro": "$A_r(\\text{C}) = 12$, $A_r(\\text{H}) = 1$",
+     "items": [
+      {
+       "task": "$\\text{C}_3\\text{H}_8$ molyar massasi?",
+       "answer": "44 g/mol"
+      },
+      {
+       "task": "Molyar massasi 72 bo‘lgan alkan?",
+       "answer": "$\\text{C}_5\\text{H}_{12}$"
+      },
+      {
+       "task": "$\\text{C}_4\\text{H}_{10}$ da vodorodning massa ulushi?",
+       "answer": "≈ 17,2 %"
+      }
+     ]
+    },
+    {
+     "kind": "draw",
+     "title": "Tuzilish formulalarini chizing",
+     "intro": "",
+     "items": [
+      {
+       "task": "$\\text{C}_4\\text{H}_{10}$ ning ikki izomerini chizing.",
+       "answer": "Butan va 2-metilpropan"
+      },
+      {
+       "task": "$\\text{C}_5\\text{H}_{12}$ ning uch izomerini chizing.",
+       "answer": "Pentan, 2-metilbutan, 2,2-dimetilpropan"
+      }
+     ]
+    },
+    {
+     "kind": "match",
+     "title": "Juftini toping",
+     "intro": "",
+     "items": [
+      {
+       "task": "Tarkibi bir xil, tuzilishi har xil",
+       "answer": "Izomerlar"
+      },
+      {
+       "task": "$\\text{CH}_2$ ga farq qiladi",
+       "answer": "Gomologlar"
+      },
+      {
+       "task": "$\\text{C}_n\\text{H}_{2n+2}$",
+       "answer": "Alkanlar"
+      },
+      {
+       "task": "Bog‘lar chiziqcha bilan",
+       "answer": "Tuzilish formulasi"
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "q": "Tuzilish nazariyasi",
+     "a": "Butlerov, 1861"
+    },
+    {
+     "q": "Tarkibi bir xil, tuzilishi har xil",
+     "a": "Izomerlar"
+    },
+    {
+     "q": "$\\text{CH}_2$ ga farq qiluvchi qator",
+     "a": "Gomologlar"
+    },
+    {
+     "q": "Alkanlar umumiy formulasi",
+     "a": "$\\text{C}_n\\text{H}_{2n+2}$"
+    },
+    {
+     "q": "Gomologik farq",
+     "a": "$\\text{CH}_2$"
+    },
+    {
+     "q": "$\\text{C}_4\\text{H}_{10}$ izomerlari soni",
+     "a": "2"
+    },
+    {
+     "q": "$\\text{C}_5\\text{H}_{12}$ izomerlari soni",
+     "a": "3"
+    },
+    {
+     "q": "Yopiq uglerod zanjiri",
+     "a": "Halqa"
+    }
+   ],
+   "terms": [
+    "izomer",
+    "gomolog",
+    "tuzilish",
+    "zanjir",
+    "butan",
+    "formula",
+    "valentlik",
+    "molekula",
+    "halqa",
+    "nazariya"
+   ],
+   "questions": [
+    {
+     "text": "Tuzilish nazariyasini kim yaratgan?",
+     "options": [
+      "Butlerov",
+      "Mendeleyev",
+      "Vyoler",
+      "Berselius"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Tuzilish nazariyasi qaysi yili e’lon qilingan?",
+     "options": [
+      "1861",
+      "1828",
+      "1869",
+      "1807"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Izomerlar nima?",
+     "options": [
+      "Tarkibi bir xil, tuzilishi har xil moddalar",
+      "Tarkibi $\\text{CH}_2$ ga farq qiladigan moddalar",
+      "Bir xil moddaning turli holati",
+      "Turli elementlar atomlari"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Gomologlar nima?",
+     "options": [
+      "Tuzilishi o‘xshash, tarkibi $\\text{CH}_2$ ga farq qiluvchi moddalar",
+      "Tarkibi bir xil moddalar",
+      "Izotoplar",
+      "Allotropik shakllar"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Gomologik farq?",
+     "options": [
+      "$\\text{CH}_2$",
+      "$\\text{CH}_3$",
+      "$\\text{CH}_4$",
+      "$\\text{H}_2$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Alkanlarning umumiy formulasi?",
+     "options": [
+      "$\\text{C}_n\\text{H}_{2n+2}$",
+      "$\\text{C}_n\\text{H}_{2n}$",
+      "$\\text{C}_n\\text{H}_{2n-2}$",
+      "$\\text{C}_n\\text{H}_{n}$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\text{C}_4\\text{H}_{10}$ ning nechta izomeri bor?",
+     "options": [
+      "2",
+      "3",
+      "1",
+      "4"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\text{C}_5\\text{H}_{12}$ ning nechta izomeri bor?",
+     "options": [
+      "3",
+      "2",
+      "4",
+      "5"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Butanning izomeri?",
+     "options": [
+      "2-metilpropan",
+      "Propan",
+      "Pentan",
+      "Buten"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Etil spirtning izomeri?",
+     "options": [
+      "Dimetil efir",
+      "Metil spirt",
+      "Etan",
+      "Sirka kislota"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Propanning molyar massasi?",
+     "options": [
+      "44 g/mol",
+      "42 g/mol",
+      "30 g/mol",
+      "58 g/mol"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Metanning gomologi?",
+     "options": [
+      "Etan",
+      "Etilen",
+      "Atsetilen",
+      "Benzol"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Butlerov nazariyasiga ko‘ra moddaning xossalari nimaga bog‘liq?",
+     "options": [
+      "Tarkibi va tuzilishiga",
+      "Faqat tarkibiga",
+      "Faqat massasiga",
+      "Faqat rangiga"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "8 ta uglerodli alkan formulasi?",
+     "options": [
+      "$\\text{C}_8\\text{H}_{18}$",
+      "$\\text{C}_8\\text{H}_{16}$",
+      "$\\text{C}_8\\text{H}_{14}$",
+      "$\\text{C}_8\\text{H}_{20}$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Molyar massasi 58 g/mol bo‘lgan alkan?",
+     "options": [
+      "$\\text{C}_4\\text{H}_{10}$",
+      "$\\text{C}_3\\text{H}_8$",
+      "$\\text{C}_5\\text{H}_{12}$",
+      "$\\text{C}_2\\text{H}_6$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Qaysi bog‘ eng qisqa?",
+     "options": [
+      "Uch bog‘",
+      "Qo‘sh bog‘",
+      "Oddiy bog‘",
+      "Hammasi teng"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Uglerod zanjirlari qanday bo‘lishi mumkin?",
+     "options": [
+      "To‘g‘ri, tarmoqlangan, yopiq",
+      "Faqat to‘g‘ri",
+      "Faqat yopiq",
+      "Faqat tarmoqlangan"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Butan va izobutan nimasi bilan farq qiladi?",
+     "options": [
+      "Tuzilishi va qaynash harorati bilan",
+      "Molekulyar formulasi bilan",
+      "Molyar massasi bilan",
+      "Atomlar soni bilan"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Qo‘shni gomologlar molyar massasi qanchaga farq qiladi?",
+     "options": [
+      "14",
+      "12",
+      "16",
+      "2"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\text{C}_3\\text{H}_8$ dagi uglerodning massa ulushi?",
+     "options": [
+      "≈ 81,8 %",
+      "75 %",
+      "≈ 18,2 %",
+      "80 %"
+     ],
+     "answer": 0,
+     "explanation": ""
+    }
+   ]
+  },
+  "3": {
+   "slides": [
+    {
+     "kind": "title",
+     "title": "Organik birikmalarda uglerodning valentligi va oksidlanish darajasi",
+     "points": [
+      "Kimyo · 10-sinf",
+      "Valentlik doim IV, oksidlanish darajasi esa −4 dan +4 gacha"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "Uglerod atomining tuzilishi",
+     "points": [
+      "Asosiy holat: $1s^2 2s^2 2p^2$ — 2 ta juftlashmagan elektron",
+      "Qo‘zg‘algan holat: $1s^2 2s^1 2p^3$ — 4 ta juftlashmagan elektron",
+      "Shuning uchun organik birikmalarda uglerod IV valentli"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "scene",
+      "name": "atom",
+      "caption": "Uglerod: yadro atrofida 6 ta elektron, tashqi qavatda 4 ta"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Gibridlanish",
+     "points": [
+      "$sp^3$: 4 ta oddiy bog‘, burchak $109{,}5^\\circ$, tetraedr (metan)",
+      "$sp^2$: qo‘sh bog‘, burchak $120^\\circ$, yassi (etilen)",
+      "$sp$: uch bog‘, burchak $180^\\circ$, chiziqli (atsetilen)"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "sp³",
+       "sp²",
+       "sp"
+      ],
+      "values": [
+       109.5,
+       120,
+       180
+      ],
+      "unit": "°",
+      "caption": "Gibridlanish turiga ko‘ra valent burchak"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Sigma va pi bog‘lar",
+     "points": [
+      "$\\sigma$-bog‘: orbitallar yadrolarni tutashtiruvchi chiziq bo‘ylab qoplanadi, mustahkam",
+      "$\\pi$-bog‘: yon tomondan qoplanish, kuchsizroq",
+      "Oddiy bog‘: $1\\sigma$; qo‘sh: $1\\sigma + 1\\pi$; uch: $1\\sigma + 2\\pi$"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "C–C",
+       "C=C",
+       "C≡C"
+      ],
+      "values": [
+       348,
+       612,
+       838
+      ],
+      "unit": "kJ/mol",
+      "caption": "Bog‘ energiyasi karralilik bilan ortadi"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Oksidlanish darajasi qanday topiladi?",
+     "points": [
+      "Har bir uglerod atomi uchun alohida hisoblanadi",
+      "$\\text{C}{-}\\text{H}$ bog‘i: $-1$; $\\text{C}{-}\\text{C}$: $0$; $\\text{C}{-}\\text{O}$, $\\text{C}{-}\\text{Cl}$: $+1$ (har bir bog‘ uchun)",
+      "Valentlik baribir IV bo‘lib qoladi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "example",
+     "title": "Misollar",
+     "points": [
+      "$\\text{CH}_4$: $-4$; $\\text{CH}_3\\text{OH}$: $-2$; $\\text{HCHO}$: $0$",
+      "$\\text{HCOOH}$: $+2$; $\\text{CO}_2$: $+4$",
+      "$\\text{CH}_3{-}\\text{CH}_3$: har biri $-3$"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "CH₄",
+       "CH₃OH",
+       "HCHO",
+       "HCOOH",
+       "CO₂"
+      ],
+      "values": [
+       -4,
+       -2,
+       0,
+       2,
+       4
+      ],
+      "unit": "",
+      "caption": "Oksidlanish qatorida uglerodning oksidlanish darajasi"
+     }
+    },
+    {
+     "kind": "example",
+     "title": "Etanol misolida",
+     "points": [
+      "$\\text{CH}_3{-}\\text{CH}_2{-}\\text{OH}$",
+      "$\\text{CH}_3$ dagi uglerod: 3 ta H → $-3$",
+      "$\\text{CH}_2\\text{OH}$ dagi uglerod: 2 ta H ($-2$) va 1 ta O ($+1$) → $-1$"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "summary",
+     "title": "Xulosa",
+     "points": [
+      "Valentlik — IV, oksidlanish darajasi $-4 \\dots +4$",
+      "$sp^3$, $sp^2$, $sp$ gibridlanish",
+      "Oddiy bog‘ $\\sigma$, karrali bog‘larda $\\pi$ ham bor"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    }
+   ],
+   "worksheet": [
+    {
+     "kind": "calc",
+     "title": "Oksidlanish darajasini toping",
+     "intro": "",
+     "items": [
+      {
+       "task": "$\\text{CH}_4$ dagi C",
+       "answer": "−4"
+      },
+      {
+       "task": "$\\text{CH}_3\\text{Cl}$ dagi C",
+       "answer": "−2"
+      },
+      {
+       "task": "$\\text{CCl}_4$ dagi C",
+       "answer": "+4"
+      },
+      {
+       "task": "$\\text{C}_2\\text{H}_4$ dagi har bir C",
+       "answer": "−2"
+      }
+     ]
+    },
+    {
+     "kind": "find",
+     "title": "Gibridlanish turini aniqlang",
+     "intro": "",
+     "items": [
+      {
+       "task": "Metandagi uglerod",
+       "answer": "$sp^3$"
+      },
+      {
+       "task": "Etilendagi uglerod",
+       "answer": "$sp^2$"
+      },
+      {
+       "task": "Atsetilendagi uglerod",
+       "answer": "$sp$"
+      },
+      {
+       "task": "$\\text{CO}_2$ dagi uglerod",
+       "answer": "$sp$"
+      }
+     ]
+    },
+    {
+     "kind": "truefalse",
+     "title": "To‘g‘ri yoki noto‘g‘ri?",
+     "intro": "",
+     "items": [
+      {
+       "task": "Organik birikmalarda uglerod valentligi har doim IV.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Qo‘sh bog‘ ikkita $\\sigma$-bog‘dan iborat.",
+       "answer": "",
+       "truth": false
+      },
+      {
+       "task": "Metan molekulasi tetraedr shaklida.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "$\\pi$-bog‘ $\\sigma$-bog‘dan mustahkam.",
+       "answer": "",
+       "truth": false
+      }
+     ]
+    },
+    {
+     "kind": "calc",
+     "title": "Bog‘larni sanang",
+     "intro": "",
+     "items": [
+      {
+       "task": "$\\text{C}_2\\text{H}_6$ da nechta $\\sigma$-bog‘?",
+       "answer": "7"
+      },
+      {
+       "task": "$\\text{C}_2\\text{H}_4$ da $\\sigma$ va $\\pi$ bog‘lar?",
+       "answer": "5 ta σ, 1 ta π"
+      },
+      {
+       "task": "$\\text{C}_2\\text{H}_2$ da $\\sigma$ va $\\pi$ bog‘lar?",
+       "answer": "3 ta σ, 2 ta π"
+      }
+     ]
+    },
+    {
+     "kind": "match",
+     "title": "Juftini toping",
+     "intro": "",
+     "items": [
+      {
+       "task": "$sp^3$",
+       "answer": "$109{,}5^\\circ$, tetraedr"
+      },
+      {
+       "task": "$sp^2$",
+       "answer": "$120^\\circ$, yassi"
+      },
+      {
+       "task": "$sp$",
+       "answer": "$180^\\circ$, chiziqli"
+      },
+      {
+       "task": "Uch bog‘",
+       "answer": "$1\\sigma + 2\\pi$"
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "q": "Uglerod valentligi",
+     "a": "IV"
+    },
+    {
+     "q": "Metandagi C oksidlanish darajasi",
+     "a": "−4"
+    },
+    {
+     "q": "$\\text{CO}_2$ dagi C oksidlanish darajasi",
+     "a": "+4"
+    },
+    {
+     "q": "$sp^3$ burchagi",
+     "a": "$109{,}5^\\circ$"
+    },
+    {
+     "q": "$sp^2$ burchagi",
+     "a": "$120^\\circ$"
+    },
+    {
+     "q": "$sp$ burchagi",
+     "a": "$180^\\circ$"
+    },
+    {
+     "q": "Qo‘sh bog‘ tarkibi",
+     "a": "$1\\sigma + 1\\pi$"
+    },
+    {
+     "q": "Metan shakli",
+     "a": "Tetraedr"
+    }
+   ],
+   "terms": [
+    "valentlik",
+    "gibridlanish",
+    "sigma",
+    "orbital",
+    "tetraedr",
+    "elektron",
+    "oksidlanish",
+    "uglerod",
+    "etilen",
+    "atsetilen"
+   ],
+   "questions": [
+    {
+     "text": "Organik birikmalarda uglerod valentligi?",
+     "options": [
+      "IV",
+      "II",
+      "III",
+      "V"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Metanda uglerodning oksidlanish darajasi?",
+     "options": [
+      "−4",
+      "+4",
+      "0",
+      "−2"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\text{CO}_2$ da uglerodning oksidlanish darajasi?",
+     "options": [
+      "+4",
+      "−4",
+      "+2",
+      "0"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Metandagi uglerodning gibridlanish turi?",
+     "options": [
+      "$sp^3$",
+      "$sp^2$",
+      "$sp$",
+      "Gibridlanmagan"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Etilendagi uglerodning gibridlanish turi?",
+     "options": [
+      "$sp^2$",
+      "$sp^3$",
+      "$sp$",
+      "$sp^3d$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Atsetilendagi uglerodning gibridlanish turi?",
+     "options": [
+      "$sp$",
+      "$sp^2$",
+      "$sp^3$",
+      "$sp^3d^2$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$sp^3$ gibridlanishda valent burchak?",
+     "options": [
+      "$109{,}5^\\circ$",
+      "$120^\\circ$",
+      "$180^\\circ$",
+      "$90^\\circ$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$sp^2$ gibridlanishda valent burchak?",
+     "options": [
+      "$120^\\circ$",
+      "$109{,}5^\\circ$",
+      "$180^\\circ$",
+      "$90^\\circ$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Metan molekulasining shakli?",
+     "options": [
+      "Tetraedr",
+      "Yassi uchburchak",
+      "Chiziqli",
+      "Kub"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Qo‘sh bog‘ nimalardan iborat?",
+     "options": [
+      "$1\\sigma + 1\\pi$",
+      "$2\\sigma$",
+      "$2\\pi$",
+      "$1\\sigma + 2\\pi$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Uch bog‘ nimalardan iborat?",
+     "options": [
+      "$1\\sigma + 2\\pi$",
+      "$3\\sigma$",
+      "$2\\sigma + 1\\pi$",
+      "$3\\pi$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Qo‘zg‘algan holatdagi uglerodning juftlashmagan elektronlari soni?",
+     "options": [
+      "4",
+      "2",
+      "6",
+      "3"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Uglerodning asosiy holatdagi elektron formulasi?",
+     "options": [
+      "$1s^2 2s^2 2p^2$",
+      "$1s^2 2s^1 2p^3$",
+      "$1s^2 2s^2 2p^4$",
+      "$1s^2 2s^2$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\text{CH}_3\\text{OH}$ da uglerodning oksidlanish darajasi?",
+     "options": [
+      "−2",
+      "−4",
+      "0",
+      "+2"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\text{HCHO}$ da uglerodning oksidlanish darajasi?",
+     "options": [
+      "0",
+      "−2",
+      "+2",
+      "+4"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\text{HCOOH}$ da uglerodning oksidlanish darajasi?",
+     "options": [
+      "+2",
+      "0",
+      "+4",
+      "−2"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Etandagi har bir uglerodning oksidlanish darajasi?",
+     "options": [
+      "−3",
+      "−4",
+      "−2",
+      "0"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Etan molekulasida nechta $\\sigma$-bog‘ bor?",
+     "options": [
+      "7",
+      "6",
+      "8",
+      "1"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Etilen molekulasida nechta $\\pi$-bog‘ bor?",
+     "options": [
+      "1",
+      "2",
+      "0",
+      "5"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Qaysi bog‘ mustahkamroq?",
+     "options": [
+      "$\\sigma$-bog‘",
+      "$\\pi$-bog‘",
+      "Ikkalasi teng",
+      "Vodorod bog‘"
+     ],
+     "answer": 0,
+     "explanation": ""
+    }
+   ]
+  },
+  "4": {
+   "slides": [
+    {
+     "kind": "title",
+     "title": "Izomeriya va uning turlari",
+     "points": [
+      "Kimyo · 10-sinf",
+      "Bir xil atomlar — turlicha yig‘ilgan «konstruktor»"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "Izomeriya nima?",
+     "points": [
+      "Tarkibi va molekulyar massasi bir xil, tuzilishi va xossalari har xil moddalar mavjud bo‘lishi",
+      "Bunday moddalar izomerlar deyiladi",
+      "Ikki katta guruh: tuzilish (struktura) va fazoviy izomeriya"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "2^(x-3)",
+        "label": "izomerlar soni (taxminiy o‘sish)"
+       }
+      ],
+      "x": [
+       4,
+       10
+      ],
+      "xlabel": "C atomlari soni",
+      "ylabel": "izomerlar",
+      "caption": "Uglerod atomlari ko‘paygan sari izomerlar soni keskin ortadi"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Uglerod skeleti izomeriyasi",
+     "points": [
+      "Zanjirning tarmoqlanishi bilan farq qiladi",
+      "$\\text{C}_4\\text{H}_{10}$: butan va 2-metilpropan",
+      "$\\text{C}_5\\text{H}_{12}$: pentan, 2-metilbutan, 2,2-dimetilpropan"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "C₄H₁₀",
+       "C₅H₁₂",
+       "C₆H₁₄",
+       "C₇H₁₆",
+       "C₈H₁₈"
+      ],
+      "values": [
+       2,
+       3,
+       5,
+       9,
+       18
+      ],
+      "unit": "",
+      "caption": "Alkanlar izomerlari soni"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Holat izomeriyasi",
+     "points": [
+      "Karrali bog‘ yoki funksional guruh o‘rni bilan farq qiladi",
+      "Buten-1: $\\text{CH}_2{=}\\text{CH}{-}\\text{CH}_2{-}\\text{CH}_3$ va buten-2: $\\text{CH}_3{-}\\text{CH}{=}\\text{CH}{-}\\text{CH}_3$",
+      "Propanol-1 va propanol-2"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "Sinflararo izomeriya",
+     "points": [
+      "Izomerlar turli sinflarga mansub",
+      "$\\text{C}_2\\text{H}_6\\text{O}$: etanol (spirt) va dimetil efir (oddiy efir)",
+      "$\\text{C}_3\\text{H}_6$: propen (alken) va siklopropan (sikloalkan)"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "Etanol",
+       "Dimetil efir"
+      ],
+      "values": [
+       78,
+       -24
+      ],
+      "unit": "°C",
+      "caption": "Sinflararo izomerlar qaynash harorati keskin farq qiladi"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Fazoviy izomeriya",
+     "points": [
+      "Geometrik (sis-trans): o‘rinbosarlar qo‘sh bog‘ning bir yoki turli tomonida",
+      "Sis-buten-2 va trans-buten-2",
+      "Optik: molekula va uning ko‘zgudagi aksi ustma-ust tushmaydi (o‘ng va chap qo‘l kabi)"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "example",
+     "title": "Misol",
+     "points": [
+      "$\\text{C}_4\\text{H}_8$ izomerlari: buten-1, sis-buten-2, trans-buten-2, 2-metilpropen",
+      "shuningdek siklobutan va metilsiklopropan",
+      "Jami 6 ta izomer"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "summary",
+     "title": "Xulosa",
+     "points": [
+      "Tuzilish izomeriyasi: skelet, holat, sinflararo",
+      "Fazoviy izomeriya: geometrik (sis-trans) va optik",
+      "Izomerlar xossalari bilan farq qiladi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    }
+   ],
+   "worksheet": [
+    {
+     "kind": "find",
+     "title": "Izomeriya turini aniqlang",
+     "intro": "",
+     "items": [
+      {
+       "task": "Butan va 2-metilpropan",
+       "answer": "Uglerod skeleti"
+      },
+      {
+       "task": "Buten-1 va buten-2",
+       "answer": "Holat (qo‘sh bog‘ o‘rni)"
+      },
+      {
+       "task": "Etanol va dimetil efir",
+       "answer": "Sinflararo"
+      },
+      {
+       "task": "Sis-buten-2 va trans-buten-2",
+       "answer": "Geometrik"
+      }
+     ]
+    },
+    {
+     "kind": "truefalse",
+     "title": "To‘g‘ri yoki noto‘g‘ri?",
+     "intro": "",
+     "items": [
+      {
+       "task": "Izomerlarning molyar massasi bir xil.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Propanning izomerlari bor.",
+       "answer": "",
+       "truth": false
+      },
+      {
+       "task": "Propen va siklopropan — sinflararo izomerlar.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Sis-trans izomeriya alkanlarda uchraydi.",
+       "answer": "",
+       "truth": false
+      }
+     ]
+    },
+    {
+     "kind": "draw",
+     "title": "Izomerlarni yozing",
+     "intro": "",
+     "items": [
+      {
+       "task": "$\\text{C}_5\\text{H}_{12}$ ning barcha izomerlari tuzilish formulasi",
+       "answer": "3 ta"
+      },
+      {
+       "task": "$\\text{C}_3\\text{H}_8\\text{O}$ ning uch izomeri",
+       "answer": "Propanol-1, propanol-2, metil etil efir"
+      }
+     ]
+    },
+    {
+     "kind": "calc",
+     "title": "Sanang",
+     "intro": "",
+     "items": [
+      {
+       "task": "$\\text{C}_6\\text{H}_{14}$ ning nechta izomeri bor?",
+       "answer": "5"
+      },
+      {
+       "task": "$\\text{C}_3\\text{H}_7\\text{Cl}$ ning nechta izomeri bor?",
+       "answer": "2"
+      },
+      {
+       "task": "$\\text{C}_4\\text{H}_9\\text{Cl}$ ning nechta tuzilish izomeri bor?",
+       "answer": "4"
+      }
+     ]
+    },
+    {
+     "kind": "match",
+     "title": "Juftini toping",
+     "intro": "",
+     "items": [
+      {
+       "task": "Zanjir tarmoqlanishi",
+       "answer": "Skelet izomeriyasi"
+      },
+      {
+       "task": "Funksional guruh o‘rni",
+       "answer": "Holat izomeriyasi"
+      },
+      {
+       "task": "Spirt va efir",
+       "answer": "Sinflararo izomeriya"
+      },
+      {
+       "task": "Ko‘zgudagi aks",
+       "answer": "Optik izomeriya"
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "q": "Zanjir tarmoqlanishi bilan farq",
+     "a": "Skelet izomeriyasi"
+    },
+    {
+     "q": "Qo‘sh bog‘ o‘rni bilan farq",
+     "a": "Holat izomeriyasi"
+    },
+    {
+     "q": "Turli sinf moddalari",
+     "a": "Sinflararo izomeriya"
+    },
+    {
+     "q": "Sis-trans",
+     "a": "Geometrik izomeriya"
+    },
+    {
+     "q": "Ko‘zgu aksi",
+     "a": "Optik izomeriya"
+    },
+    {
+     "q": "Etanolning izomeri",
+     "a": "Dimetil efir"
+    },
+    {
+     "q": "Propenning izomeri",
+     "a": "Siklopropan"
+    },
+    {
+     "q": "$\\text{C}_6\\text{H}_{14}$ izomerlari",
+     "a": "5 ta"
+    }
+   ],
+   "terms": [
+    "izomeriya",
+    "skelet",
+    "holat",
+    "optik",
+    "geometrik",
+    "buten",
+    "efir",
+    "spirt",
+    "zanjir",
+    "fazoviy"
+   ],
+   "questions": [
+    {
+     "text": "Izomeriya nima?",
+     "options": [
+      "Tarkibi bir xil, tuzilishi har xil moddalar mavjudligi",
+      "Moddaning agregat holati o‘zgarishi",
+      "Atomlar yadrosi farqi",
+      "Moddaning erishi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Butan va 2-metilpropan qaysi izomeriya turi?",
+     "options": [
+      "Uglerod skeleti",
+      "Holat",
+      "Sinflararo",
+      "Optik"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Buten-1 va buten-2 qaysi izomeriya turi?",
+     "options": [
+      "Holat",
+      "Skelet",
+      "Sinflararo",
+      "Geometrik"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Etanol va dimetil efir qaysi izomeriya turi?",
+     "options": [
+      "Sinflararo",
+      "Skelet",
+      "Holat",
+      "Optik"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Sis-trans izomeriya qaysi turga kiradi?",
+     "options": [
+      "Geometrik (fazoviy)",
+      "Skelet",
+      "Sinflararo",
+      "Holat"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Qaysi alkandan boshlab izomerlar mavjud?",
+     "options": [
+      "Butan",
+      "Metan",
+      "Etan",
+      "Propan"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\text{C}_5\\text{H}_{12}$ izomerlari soni?",
+     "options": [
+      "3",
+      "2",
+      "4",
+      "5"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\text{C}_6\\text{H}_{14}$ izomerlari soni?",
+     "options": [
+      "5",
+      "3",
+      "6",
+      "9"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Propenning sinflararo izomeri?",
+     "options": [
+      "Siklopropan",
+      "Propan",
+      "Propin",
+      "Buten"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Propanol-1 va propanol-2 qaysi izomeriya?",
+     "options": [
+      "Holat",
+      "Skelet",
+      "Sinflararo",
+      "Geometrik"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Molekula ko‘zgudagi aksi bilan ustma-ust tushmasa, bu…",
+     "options": [
+      "optik izomeriya",
+      "holat izomeriyasi",
+      "skelet izomeriyasi",
+      "gomologiya"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Sis-trans izomeriya uchun nima zarur?",
+     "options": [
+      "Qo‘sh bog‘",
+      "Faqat oddiy bog‘lar",
+      "Uch bog‘",
+      "Gidroksil guruh"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Sis-izomerda o‘rinbosarlar…",
+     "options": [
+      "qo‘sh bog‘ning bir tomonida",
+      "qo‘sh bog‘ning turli tomonida",
+      "bitta uglerodda",
+      "zanjir uchida"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\text{C}_3\\text{H}_7\\text{Cl}$ izomerlari soni?",
+     "options": [
+      "2",
+      "1",
+      "3",
+      "4"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Izomerlarda nima bir xil?",
+     "options": [
+      "Molekulyar formula",
+      "Tuzilish",
+      "Qaynash harorati",
+      "Kimyoviy xossalar"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Pentanning izomeri?",
+     "options": [
+      "2-metilbutan",
+      "2-metilpropan",
+      "Geksan",
+      "Penten"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\text{C}_2\\text{H}_6\\text{O}$ formulaga nechta modda mos keladi?",
+     "options": [
+      "2",
+      "1",
+      "3",
+      "4"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Tuzilish izomeriyasiga kirmaydi?",
+     "options": [
+      "Geometrik",
+      "Skelet",
+      "Holat",
+      "Sinflararo"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Buten-2 ning nechta geometrik izomeri bor?",
+     "options": [
+      "2",
+      "1",
+      "3",
+      "0"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Buten-1 da sis-trans izomeriya bormi?",
+     "options": [
+      "Yo‘q",
+      "Ha",
+      "Faqat past haroratda",
+      "Faqat eritmada"
+     ],
+     "answer": 0,
+     "explanation": ""
+    }
+   ]
+  },
+  "5": {
+   "slides": [
+    {
+     "kind": "title",
+     "title": "Organik birikmalarning sinflanishi",
+     "points": [
+      "Kimyo · 10-sinf",
+      "Millionlab moddani qanday tartibga solish mumkin?"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "Uglerod skeletiga ko‘ra",
+     "points": [
+      "Atsiklik (ochiq zanjirli): to‘yingan va to‘yinmagan",
+      "Siklik (yopiq zanjirli): karbosiklik va geterosiklik",
+      "Karbosiklik: alisiklik (siklogeksan) va aromatik (benzol)"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "Atsiklik",
+       "Alisiklik",
+       "Aromatik",
+       "Geterosiklik"
+      ],
+      "values": [
+       1,
+       2,
+       3,
+       4
+      ],
+      "unit": "",
+      "caption": "Skeletga ko‘ra to‘rt asosiy guruh"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Uglevodorodlar",
+     "points": [
+      "Alkanlar $\\text{C}_n\\text{H}_{2n+2}$: faqat oddiy bog‘lar",
+      "Alkenlar $\\text{C}_n\\text{H}_{2n}$: bitta qo‘sh bog‘",
+      "Alkinlar $\\text{C}_n\\text{H}_{2n-2}$: bitta uch bog‘; arenlar $\\text{C}_n\\text{H}_{2n-6}$"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "2*x+2",
+        "label": "alkanlar"
+       },
+       {
+        "fn": "2*x",
+        "label": "alkenlar"
+       },
+       {
+        "fn": "2*x-2",
+        "label": "alkinlar"
+       }
+      ],
+      "x": [
+       2,
+       10
+      ],
+      "xlabel": "n (C)",
+      "ylabel": "H soni",
+      "caption": "Vodorod atomlari soni uglerod soniga bog‘liq"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Funksional guruh",
+     "points": [
+      "Moddaning sinfini va xossalarini belgilovchi atomlar guruhi",
+      "$-\\text{OH}$: spirtlar; $-\\text{CHO}$: aldegidlar",
+      "$-\\text{COOH}$: karbon kislotalar; $-\\text{NH}_2$: aminlar"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "Kislorodli birikmalar",
+     "points": [
+      "Spirtlar $\\text{R}{-}\\text{OH}$: etanol",
+      "Aldegidlar $\\text{R}{-}\\text{CHO}$ va ketonlar $\\text{R}{-}\\text{CO}{-}\\text{R}$",
+      "Karbon kislotalar $\\text{R}{-}\\text{COOH}$, efirlar: oddiy $\\text{R}{-}\\text{O}{-}\\text{R}$, murakkab $\\text{R}{-}\\text{COO}{-}\\text{R}$"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "Etan",
+       "Etanol",
+       "Sirka kislota"
+      ],
+      "values": [
+       -89,
+       78,
+       118
+      ],
+      "unit": "°C",
+      "caption": "Funksional guruh qaynash haroratini keskin o‘zgartiradi"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Azotli birikmalar va boshqalar",
+     "points": [
+      "Aminlar $\\text{R}{-}\\text{NH}_2$, nitrobirikmalar $\\text{R}{-}\\text{NO}_2$",
+      "Aminokislotalar: $-\\text{NH}_2$ va $-\\text{COOH}$ birga",
+      "Galogenli hosilalar $\\text{R}{-}\\text{Cl}$; uglevodlar, oqsillar, yog‘lar"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "example",
+     "title": "Sinfini aniqlang",
+     "points": [
+      "$\\text{C}_3\\text{H}_8$ — alkan; $\\text{C}_3\\text{H}_6$ — alken (yoki sikloalkan)",
+      "$\\text{CH}_3\\text{OH}$ — spirt; $\\text{HCOOH}$ — karbon kislota",
+      "$\\text{CH}_3\\text{NH}_2$ — amin; $\\text{C}_6\\text{H}_6$ — aren"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "summary",
+     "title": "Xulosa",
+     "points": [
+      "Ikki belgi: uglerod skeleti va funksional guruh",
+      "Uglevodorodlar: alkan, alken, alkin, aren",
+      "Funksional guruh sinfni belgilaydi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    }
+   ],
+   "worksheet": [
+    {
+     "kind": "find",
+     "title": "Sinfini aniqlang",
+     "intro": "",
+     "items": [
+      {
+       "task": "$\\text{C}_5\\text{H}_{12}$",
+       "answer": "Alkan"
+      },
+      {
+       "task": "$\\text{C}_2\\text{H}_5\\text{OH}$",
+       "answer": "Spirt"
+      },
+      {
+       "task": "$\\text{CH}_3\\text{COOH}$",
+       "answer": "Karbon kislota"
+      },
+      {
+       "task": "$\\text{C}_2\\text{H}_2$",
+       "answer": "Alkin"
+      }
+     ]
+    },
+    {
+     "kind": "match",
+     "title": "Funksional guruh va sinf",
+     "intro": "",
+     "items": [
+      {
+       "task": "$-\\text{OH}$",
+       "answer": "Spirtlar"
+      },
+      {
+       "task": "$-\\text{CHO}$",
+       "answer": "Aldegidlar"
+      },
+      {
+       "task": "$-\\text{COOH}$",
+       "answer": "Karbon kislotalar"
+      },
+      {
+       "task": "$-\\text{NH}_2$",
+       "answer": "Aminlar"
+      }
+     ]
+    },
+    {
+     "kind": "truefalse",
+     "title": "To‘g‘ri yoki noto‘g‘ri?",
+     "intro": "",
+     "items": [
+      {
+       "task": "Alkenlarning umumiy formulasi $\\text{C}_n\\text{H}_{2n}$.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Benzol — atsiklik birikma.",
+       "answer": "",
+       "truth": false
+      },
+      {
+       "task": "Funksional guruh moddaning xossalarini belgilaydi.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Alkinlarda qo‘sh bog‘ bor.",
+       "answer": "",
+       "truth": false
+      }
+     ]
+    },
+    {
+     "kind": "calc",
+     "title": "Formulani toping",
+     "intro": "",
+     "items": [
+      {
+       "task": "6 ta uglerodli alken",
+       "answer": "$\\text{C}_6\\text{H}_{12}$"
+      },
+      {
+       "task": "4 ta uglerodli alkin",
+       "answer": "$\\text{C}_4\\text{H}_6$"
+      },
+      {
+       "task": "Molyar massasi 28 bo‘lgan alken",
+       "answer": "$\\text{C}_2\\text{H}_4$"
+      }
+     ]
+    },
+    {
+     "kind": "life",
+     "title": "Hayotiy savollar",
+     "intro": "",
+     "items": [
+      {
+       "task": "Sirkada qaysi sinf moddasi bor?",
+       "answer": "Karbon kislota (sirka kislota)"
+      },
+      {
+       "task": "Tibbiy spirt qaysi sinfga kiradi?",
+       "answer": "Spirtlar (etanol)"
+      },
+      {
+       "task": "Tabiiy gaz qaysi sinf moddasi?",
+       "answer": "Alkan (metan)"
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "q": "$\\text{C}_n\\text{H}_{2n+2}$",
+     "a": "Alkanlar"
+    },
+    {
+     "q": "$\\text{C}_n\\text{H}_{2n}$",
+     "a": "Alkenlar"
+    },
+    {
+     "q": "$\\text{C}_n\\text{H}_{2n-2}$",
+     "a": "Alkinlar"
+    },
+    {
+     "q": "$-\\text{OH}$",
+     "a": "Spirtlar"
+    },
+    {
+     "q": "$-\\text{COOH}$",
+     "a": "Karbon kislotalar"
+    },
+    {
+     "q": "$-\\text{CHO}$",
+     "a": "Aldegidlar"
+    },
+    {
+     "q": "$-\\text{NH}_2$",
+     "a": "Aminlar"
+    },
+    {
+     "q": "Benzol sinfi",
+     "a": "Arenlar"
+    }
+   ],
+   "terms": [
+    "alkan",
+    "alken",
+    "alkin",
+    "aren",
+    "spirt",
+    "aldegid",
+    "kislota",
+    "amin",
+    "efir",
+    "guruh"
+   ],
+   "questions": [
+    {
+     "text": "Alkenlarning umumiy formulasi?",
+     "options": [
+      "$\\text{C}_n\\text{H}_{2n}$",
+      "$\\text{C}_n\\text{H}_{2n+2}$",
+      "$\\text{C}_n\\text{H}_{2n-2}$",
+      "$\\text{C}_n\\text{H}_{2n-6}$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Alkinlarning umumiy formulasi?",
+     "options": [
+      "$\\text{C}_n\\text{H}_{2n-2}$",
+      "$\\text{C}_n\\text{H}_{2n}$",
+      "$\\text{C}_n\\text{H}_{2n+2}$",
+      "$\\text{C}_n\\text{H}_{2n-6}$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Arenlarning (benzol gomologlari) umumiy formulasi?",
+     "options": [
+      "$\\text{C}_n\\text{H}_{2n-6}$",
+      "$\\text{C}_n\\text{H}_{2n-2}$",
+      "$\\text{C}_n\\text{H}_{2n}$",
+      "$\\text{C}_n\\text{H}_{n}$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Spirtlarning funksional guruhi?",
+     "options": [
+      "$-\\text{OH}$",
+      "$-\\text{COOH}$",
+      "$-\\text{CHO}$",
+      "$-\\text{NH}_2$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Karbon kislotalarning funksional guruhi?",
+     "options": [
+      "$-\\text{COOH}$",
+      "$-\\text{OH}$",
+      "$-\\text{CHO}$",
+      "$-\\text{NO}_2$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Aldegidlarning funksional guruhi?",
+     "options": [
+      "$-\\text{CHO}$",
+      "$-\\text{COOH}$",
+      "$-\\text{OH}$",
+      "$-\\text{NH}_2$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Aminlarning funksional guruhi?",
+     "options": [
+      "$-\\text{NH}_2$",
+      "$-\\text{NO}_2$",
+      "$-\\text{OH}$",
+      "$-\\text{CHO}$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\text{C}_2\\text{H}_4$ qaysi sinfga kiradi?",
+     "options": [
+      "Alkenlar",
+      "Alkanlar",
+      "Alkinlar",
+      "Arenlar"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\text{C}_3\\text{H}_4$ qaysi sinfga kirishi mumkin?",
+     "options": [
+      "Alkinlar",
+      "Alkanlar",
+      "Arenlar",
+      "Spirtlar"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\text{C}_6\\text{H}_6$ (benzol) qaysi sinf?",
+     "options": [
+      "Arenlar",
+      "Alkenlar",
+      "Alkinlar",
+      "Sikloalkanlar"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\text{CH}_3\\text{COOH}$ qaysi sinf?",
+     "options": [
+      "Karbon kislotalar",
+      "Spirtlar",
+      "Aldegidlar",
+      "Efirlar"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\text{CH}_3{-}\\text{O}{-}\\text{CH}_3$ qaysi sinf?",
+     "options": [
+      "Oddiy efirlar",
+      "Spirtlar",
+      "Ketonlar",
+      "Aldegidlar"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Funksional guruh nima?",
+     "options": [
+      "Moddaning sinfi va xossalarini belgilovchi atomlar guruhi",
+      "Uglerod zanjiri",
+      "Vodorod atomlari yig‘indisi",
+      "Izomerlar to‘plami"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Faqat oddiy bog‘li ochiq zanjirli uglevodorodlar?",
+     "options": [
+      "Alkanlar",
+      "Alkenlar",
+      "Alkinlar",
+      "Arenlar"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Halqasida ugleroddan boshqa atom ham bor birikmalar?",
+     "options": [
+      "Geterosiklik",
+      "Karbosiklik",
+      "Atsiklik",
+      "Alisiklik"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Aminokislotalarda qaysi guruhlar bor?",
+     "options": [
+      "$-\\text{NH}_2$ va $-\\text{COOH}$",
+      "$-\\text{OH}$ va $-\\text{CHO}$",
+      "faqat $-\\text{NH}_2$",
+      "$-\\text{NO}_2$ va $-\\text{OH}$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "5 ta uglerodli alken formulasi?",
+     "options": [
+      "$\\text{C}_5\\text{H}_{10}$",
+      "$\\text{C}_5\\text{H}_{12}$",
+      "$\\text{C}_5\\text{H}_8$",
+      "$\\text{C}_5\\text{H}_6$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Sikloalkanlarning umumiy formulasi?",
+     "options": [
+      "$\\text{C}_n\\text{H}_{2n}$",
+      "$\\text{C}_n\\text{H}_{2n+2}$",
+      "$\\text{C}_n\\text{H}_{2n-2}$",
+      "$\\text{C}_n\\text{H}_{2n-6}$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Molyar massasi 26 g/mol bo‘lgan uglevodorod?",
+     "options": [
+      "$\\text{C}_2\\text{H}_2$",
+      "$\\text{C}_2\\text{H}_4$",
+      "$\\text{C}_2\\text{H}_6$",
+      "$\\text{CH}_4$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Ketonlarning funksional guruhi?",
+     "options": [
+      "Karbonil $>\\text{C}{=}\\text{O}$",
+      "Gidroksil",
+      "Karboksil",
+      "Aminoguruh"
+     ],
+     "answer": 0,
+     "explanation": ""
+    }
+   ]
+  }
+ }
+}
