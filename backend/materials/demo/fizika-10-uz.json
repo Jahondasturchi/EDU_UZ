@@ -5548,6 +5548,3327 @@
      "explanation": ""
     }
    ]
+  },
+  "11": {
+   "slides": [
+    {
+     "kind": "title",
+     "title": "Masalalar yechish",
+     "points": [
+      "Fizika · 10-sinf",
+      "Qiya tekislikdagi harakat, bajarilgan ish va FIK ga doir masalalar"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "formula",
+     "title": "Eslab olamiz",
+     "points": [
+      "Tezlanish: $a = g(\\sin\\alpha - \\mu\\cos\\alpha)$",
+      "Tayanch reaksiyasi: $N = mg\\cos\\alpha$",
+      "FIK: $\\eta = \\dfrac{mgh}{Fl}\\cdot 100\\%$"
+     ],
+     "formula": "F = mg(\\sin\\alpha + \\mu\\cos\\alpha)",
+     "note": "",
+     "visual": {
+      "type": "scene",
+      "name": "incline",
+      "caption": "Qiya tekislikdagi kuchlar"
+     }
+    },
+    {
+     "kind": "example",
+     "title": "1-masala",
+     "points": [
+      "Chana $30^\\circ$ li silliq qiyalikdan tinch holatdan sirpanadi, yo‘l 40 m",
+      "$a = g\\sin 30^\\circ = 5\\ \\text{m/s}^2$",
+      "$t = \\sqrt{2s/a} = 4$ s, $v = at = 20$ m/s"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "2.5*x^2",
+        "label": "s(t), m"
+       },
+       {
+        "fn": "5*x",
+        "label": "v(t), m/s"
+       }
+      ],
+      "x": [
+       0,
+       4
+      ],
+      "xlabel": "t, s",
+      "ylabel": "",
+      "caption": "Silliq qiyalikda yo‘l va tezlik"
+     }
+    },
+    {
+     "kind": "example",
+     "title": "2-masala",
+     "points": [
+      "$m = 10$ kg, $\\alpha = 30^\\circ$, $\\mu = 0{,}2$. Tekis ko‘tarish kuchi?",
+      "$F = mg(\\sin\\alpha + \\mu\\cos\\alpha) = 100(0{,}5 + 0{,}174)$",
+      "Javob: $F \\approx 67$ N"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "mg·sin α",
+       "Ishqalanish",
+       "F"
+      ],
+      "values": [
+       50,
+       17,
+       67
+      ],
+      "unit": "N",
+      "caption": "Tortish kuchi ikki qismdan iborat"
+     }
+    },
+    {
+     "kind": "example",
+     "title": "3-masala",
+     "points": [
+      "80 kg yuk $l = 5$ m, $h = 2$ m qiyalikdan 400 N kuch bilan ko‘tarildi",
+      "$A_f = 1600$ J, $A_t = 2000$ J",
+      "$\\eta = 80\\%$, ishqalanish kuchi $= (2000 - 1600)/5 = 80$ N"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "Foydali",
+       "Yo‘qotish",
+       "To‘liq"
+      ],
+      "values": [
+       1600,
+       400,
+       2000
+      ],
+      "unit": "J",
+      "caption": "Ishning taqsimlanishi"
+     }
+    },
+    {
+     "kind": "question",
+     "title": "O‘zingiz yeching",
+     "points": [
+      "$45^\\circ$ li qiyalikda $\\mu = 0{,}2$. Sirpanish tezlanishi? ($\\sin 45^\\circ \\approx 0{,}7$)",
+      "$\\eta = 75\\%$, $A_t = 1200$ J. Foydali ish?"
+     ],
+     "formula": "",
+     "note": "Javoblar: 5,6 m/s² va 900 J.",
+     "visual": null
+    },
+    {
+     "kind": "summary",
+     "title": "Xulosa",
+     "points": [
+      "Og‘irlik kuchini ikki tashkil etuvchiga ajrating",
+      "Ishqalanish $N = mg\\cos\\alpha$ orqali topiladi",
+      "FIK doimo 100 % dan kichik"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    }
+   ],
+   "worksheet": [
+    {
+     "kind": "calc",
+     "title": "Qiyalikdagi harakat",
+     "intro": "$g = 10\\ \\text{m/s}^2$",
+     "items": [
+      {
+       "task": "Silliq $30^\\circ$ li qiyalik, yo‘l 10 m. Oxirgi tezlik?",
+       "answer": "10 m/s"
+      },
+      {
+       "task": "$\\alpha = 30^\\circ$, $\\mu = 0{,}4$. Tezlanish? ($\\cos 30^\\circ \\approx 0{,}87$)",
+       "answer": "$\\approx 1{,}5\\ \\text{m/s}^2$"
+      },
+      {
+       "task": "$m = 5$ kg, $\\alpha = 60^\\circ$. Tayanch reaksiyasi?",
+       "answer": "25 N"
+      }
+     ]
+    },
+    {
+     "kind": "calc",
+     "title": "Ish va FIK",
+     "intro": "",
+     "items": [
+      {
+       "task": "$m = 60$ kg, $h = 3$ m. Foydali ish?",
+       "answer": "1800 J"
+      },
+      {
+       "task": "$F = 250$ N, $l = 8$ m, $A_f = 1500$ J. FIK?",
+       "answer": "75 %"
+      },
+      {
+       "task": "$\\eta = 80\\%$, $m = 40$ kg, $h = 2$ m. To‘liq ish?",
+       "answer": "1000 J"
+      }
+     ]
+    },
+    {
+     "kind": "truefalse",
+     "title": "To‘g‘ri yoki noto‘g‘ri?",
+     "intro": "",
+     "items": [
+      {
+       "task": "Silliq qiyalik pastidagi tezlik faqat balandlikka bog‘liq.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Qiyalik uzunroq bo‘lsa, foydali ish ortadi.",
+       "answer": "",
+       "truth": false
+      },
+      {
+       "task": "Ishqalanish ortsa, FIK kamayadi.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Qiyalikda tayanch reaksiyasi ish bajaradi.",
+       "answer": "",
+       "truth": false
+      }
+     ]
+    },
+    {
+     "kind": "life",
+     "title": "Hayotiy masalalar",
+     "intro": "",
+     "items": [
+      {
+       "task": "Nogironlar aravachasi uchun pandus: $h = 0{,}5$ m, $l = 6$ m. 90 kg aravachani ishqalanishsiz ko‘tarish kuchi?",
+       "answer": "75 N"
+      },
+      {
+       "task": "Yuk mashinasiga 120 kg bochka 4 m taxta orqali 1 m balandlikka 400 N kuch bilan chiqarildi. FIK?",
+       "answer": "75 %"
+      },
+      {
+       "task": "Chang‘ichi 20 m balandlikdagi tepalikdan ishqalanishsiz tushdi. Pastdagi tezligi?",
+       "answer": "20 m/s"
+      }
+     ]
+    },
+    {
+     "kind": "logic",
+     "title": "Mantiqiy savollar",
+     "intro": "",
+     "items": [
+      {
+       "task": "Bir xil balandlikdagi tik va yotiq silliq qiyalikdan tushgan jismlarning pastdagi tezligi farq qiladimi?",
+       "answer": "Yo‘q, bir xil; faqat vaqt farq qiladi"
+      },
+      {
+       "task": "Nima uchun vint ham qiya tekislik hisoblanadi?",
+       "answer": "Uning rezbasi silindrga o‘ralgan qiya tekislik"
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "q": "Silliq qiyalikda tezlanish",
+     "a": "$g\\sin\\alpha$"
+    },
+    {
+     "q": "Qiyalik pastidagi tezlik",
+     "a": "$\\sqrt{2gh}$"
+    },
+    {
+     "q": "FIK",
+     "a": "$mgh/(Fl)$"
+    },
+    {
+     "q": "Tekis ko‘tarish kuchi",
+     "a": "$mg(\\sin\\alpha+\\mu\\cos\\alpha)$"
+    },
+    {
+     "q": "Kuchdan yutuq",
+     "a": "$l/h$"
+    },
+    {
+     "q": "$\\cos 30^\\circ$",
+     "a": "≈ 0,87"
+    },
+    {
+     "q": "Yo‘qotilgan ish",
+     "a": "$A_t - A_f$"
+    },
+    {
+     "q": "Tekis sirpanish",
+     "a": "$\\mu = \\tan\\alpha$"
+    }
+   ],
+   "terms": [
+    "qiyalik",
+    "pandus",
+    "foydali",
+    "tezlanish",
+    "ishqalanish",
+    "balandlik",
+    "masala",
+    "sinus",
+    "kosinus",
+    "joul"
+   ],
+   "questions": [
+    {
+     "text": "Silliq $30^\\circ$ li qiyalikdan jism tinch holatdan 2 s sirpandi. Tezligi? ($g = 10$)",
+     "options": [
+      "10 m/s",
+      "20 m/s",
+      "5 m/s",
+      "17 m/s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Silliq qiyalik balandligi 20 m. Pastdagi tezlik?",
+     "options": [
+      "20 m/s",
+      "10 m/s",
+      "40 m/s",
+      "200 m/s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\alpha = 30^\\circ$, $\\mu = 0{,}2$. Sirpanish tezlanishi? ($\\cos 30^\\circ \\approx 0{,}87$)",
+     "options": [
+      "≈ 3,3 m/s²",
+      "5 m/s²",
+      "≈ 6,7 m/s²",
+      "2 m/s²"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "6 kg jism $30^\\circ$ li qiyalikda. Tayanch reaksiyasi? ($\\cos 30^\\circ \\approx 0{,}87$)",
+     "options": [
+      "≈ 52 N",
+      "30 N",
+      "60 N",
+      "≈ 35 N"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "100 kg yuk $l = 5$ m, $h = 1$ m silliq qiyalikdan tekis ko‘tariladi. Kuch?",
+     "options": [
+      "200 N",
+      "500 N",
+      "1000 N",
+      "100 N"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$A_f = 900$ J, $A_t = 1200$ J. FIK?",
+     "options": [
+      "75 %",
+      "133 %",
+      "25 %",
+      "80 %"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\eta = 60\\%$, $A_t = 2000$ J. Foydali ish?",
+     "options": [
+      "1200 J",
+      "800 J",
+      "3333 J",
+      "1400 J"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\eta = 80\\%$, $A_f = 1600$ J. Yo‘qotilgan ish?",
+     "options": [
+      "400 J",
+      "320 J",
+      "2000 J",
+      "1280 J"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "50 kg yuk $l = 4$ m, $h = 1$ m qiyalikdan 200 N kuch bilan ko‘tarildi. FIK?",
+     "options": [
+      "62,5 %",
+      "80 %",
+      "50 %",
+      "160 %"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Shunday qiyalikda ($m = 50$ kg, $l = 4$ m, $h = 1$ m, $F = 200$ N) ishqalanish kuchi?",
+     "options": [
+      "75 N",
+      "200 N",
+      "125 N",
+      "50 N"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Jism $\\alpha = 45^\\circ$ da tekis sirpanadi. $\\mu$?",
+     "options": [
+      "1",
+      "0,5",
+      "0,71",
+      "0"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Jism qiyalik bo‘ylab yuqoriga otildi. Ishqalanish kuchi qayerga yo‘nalgan?",
+     "options": [
+      "Qiyalik bo‘ylab pastga",
+      "Qiyalik bo‘ylab yuqoriga",
+      "Tik pastga",
+      "Sirtga tik"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Silliq qiyalikda tezlanish 5 m/s². 4 s da bosilgan yo‘l (boshida tinch)?",
+     "options": [
+      "40 m",
+      "20 m",
+      "80 m",
+      "10 m"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Qiyalik burchagi 2 marta kichraytirilsa, silliq qiyalik pastidagi tezlik (balandlik o‘zgarmas)…",
+     "options": [
+      "o‘zgarmaydi",
+      "2 marta kamayadi",
+      "2 marta ortadi",
+      "$\\sqrt{2}$ marta kamayadi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Kuchdan 5 marta yutuq beruvchi silliq qiyalik balandligi 1 m. Uzunligi?",
+     "options": [
+      "5 m",
+      "0,2 m",
+      "6 m",
+      "25 m"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "2 kg jism $30^\\circ$ li qiyalikda tinch turibdi. Tinchlikdagi ishqalanish kuchi?",
+     "options": [
+      "10 N",
+      "20 N",
+      "17,4 N",
+      "0"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "40 kg yukni 2 m balandlikka FIK 80 % bo‘lgan qiyalik orqali ko‘tarishda to‘liq ish?",
+     "options": [
+      "1000 J",
+      "800 J",
+      "640 J",
+      "1600 J"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "FIK ni topish uchun qaysi kattaliklarni o‘lchash kerak?",
+     "options": [
+      "$m$, $h$, $F$, $l$",
+      "faqat $m$ va $h$",
+      "faqat $F$ va $l$",
+      "$\\mu$ va $g$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Silliq $30^\\circ$ li qiyalik bo‘ylab 10 m/s tezlik bilan yuqoriga otilgan jism qancha yo‘l bosib to‘xtaydi?",
+     "options": [
+      "10 m",
+      "5 m",
+      "20 m",
+      "100 m"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Qiyalikda $mg\\sin\\alpha < \\mu mg\\cos\\alpha$ bo‘lsa, tinch qo‘yilgan jism…",
+     "options": [
+      "tinch qoladi",
+      "pastga tezlanadi",
+      "yuqoriga harakatlanadi",
+      "tekis sirpanadi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\alpha = 30^\\circ$, $\\mu = 0{,}2$ qiyalikning FIK? ($\\cos 30^\\circ \\approx 0{,}87$)",
+     "options": [
+      "≈ 74 %",
+      "80 %",
+      "50 %",
+      "≈ 87 %"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Vint, pona va pandus qaysi oddiy mexanizm turiga kiradi?",
+     "options": [
+      "Qiya tekislik",
+      "Richag",
+      "Blok",
+      "Chig‘ir"
+     ],
+     "answer": 0,
+     "explanation": ""
+    }
+   ]
+  },
+  "13": {
+   "slides": [
+    {
+     "kind": "title",
+     "title": "Massa markazi. Muvozanat turlari. Kuch momenti",
+     "points": [
+      "Fizika · 10-sinf",
+      "Nima uchun qo‘g‘irchoq «Vanka-vstanka» yiqilmaydi?"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "Massa markazi",
+     "points": [
+      "Jismning butun massasi to‘plangan deb hisoblash mumkin bo‘lgan nuqta",
+      "Bir jinsli simmetrik jismlarda geometrik markazda joylashgan",
+      "Ikki jism uchun: $x_c = \\dfrac{m_1x_1 + m_2x_2}{m_1 + m_2}$"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "x₁ (2 kg)",
+       "x_c",
+       "x₂ (6 kg)"
+      ],
+      "values": [
+       0,
+       3,
+       4
+      ],
+      "unit": "m",
+      "caption": "Massa markazi og‘irroq jismga yaqinroq"
+     }
+    },
+    {
+     "kind": "formula",
+     "title": "Kuch momenti",
+     "points": [
+      "Kuchning aylantiruvchi ta’sirini ifodalaydi",
+      "$d$ — kuch yelkasi: aylanish o‘qidan kuch ta’sir chizig‘igacha eng qisqa masofa",
+      "Birligi: N·m"
+     ],
+     "formula": "M = F \\cdot d",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "20/x",
+        "label": "F(d), M = 20 N·m"
+       }
+      ],
+      "x": [
+       0.2,
+       2
+      ],
+      "xlabel": "d, m",
+      "ylabel": "F, N",
+      "caption": "Yelka uzun bo‘lsa, shu momentni kichik kuch hosil qiladi"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Muvozanat shartlari",
+     "points": [
+      "1-shart: kuchlarning vektor yig‘indisi nolga teng",
+      "2-shart: kuch momentlarining yig‘indisi nolga teng",
+      "Soat strelkasi bo‘yicha va unga qarshi momentlar teng: $M_1 = M_2$"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "scene",
+      "name": "vectors",
+      "caption": "Kuchlar muvozanatlashganda teng ta’sir etuvchi nol"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Muvozanat turlari",
+     "points": [
+      "Turg‘un: jism chetlatilsa, qaytib keladi; massa markazi eng pastda",
+      "Turg‘unmas: chetlatilsa, uzoqlashadi; massa markazi eng yuqorida",
+      "Farqsiz: har qanday holatda muvozanatda (tekislikdagi shar)"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "x^2",
+        "label": "turg‘un: chuqurlik"
+       },
+       {
+        "fn": "-x^2",
+        "label": "turg‘unmas: do‘nglik"
+       }
+      ],
+      "x": [
+       -2,
+       2
+      ],
+      "xlabel": "x",
+      "ylabel": "E",
+      "caption": "Potensial energiya shakli muvozanat turini belgilaydi"
+     }
+    },
+    {
+     "kind": "example",
+     "title": "Masala",
+     "points": [
+      "Richagning chap yelkasi 0,4 m, unga 30 N yuk osilgan",
+      "O‘ng yelka 0,6 m. Muvozanat uchun kuch?",
+      "$F_2 = \\dfrac{F_1 d_1}{d_2} = \\dfrac{30\\cdot 0{,}4}{0{,}6} = 20$ N"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "Tayanch yuzali jismlar",
+     "points": [
+      "Massa markazidan o‘tgan tik chiziq tayanch yuzasidan chiqmasa, jism ag‘darilmaydi",
+      "Tayanch yuzasi keng va massa markazi past bo‘lsa, turg‘unlik katta",
+      "Poyga mashinalari shuning uchun past va keng"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "summary",
+     "title": "Xulosa",
+     "points": [
+      "$M = Fd$ — kuch momenti",
+      "Muvozanat: $\\sum\\vec F = 0$ va $\\sum M = 0$",
+      "Turg‘un, turg‘unmas va farqsiz muvozanat"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    }
+   ],
+   "worksheet": [
+    {
+     "kind": "calc",
+     "title": "Hisoblang",
+     "intro": "",
+     "items": [
+      {
+       "task": "$F = 15$ N, $d = 0{,}4$ m. Kuch momenti?",
+       "answer": "6 N·m"
+      },
+      {
+       "task": "$M = 12$ N·m, $d = 0{,}3$ m. Kuch?",
+       "answer": "40 N"
+      },
+      {
+       "task": "2 kg ($x = 0$) va 3 kg ($x = 5$ m) jismlarning massa markazi?",
+       "answer": "$x_c = 3$ m"
+      }
+     ]
+    },
+    {
+     "kind": "find",
+     "title": "Yetishmayotganini toping",
+     "intro": "",
+     "items": [
+      {
+       "task": "$F_1 = 60$ N, $d_1 = 0{,}2$ m, $d_2 = 0{,}8$ m. $F_2 = ?$",
+       "answer": "15 N"
+      },
+      {
+       "task": "$F_1 = 10$ N, $d_1 = 0{,}9$ m, $F_2 = 30$ N. $d_2 = ?$",
+       "answer": "0,3 m"
+      },
+      {
+       "task": "$M = 50$ N·m, $F = 100$ N. $d = ?$",
+       "answer": "0,5 m"
+      }
+     ]
+    },
+    {
+     "kind": "truefalse",
+     "title": "To‘g‘ri yoki noto‘g‘ri?",
+     "intro": "",
+     "items": [
+      {
+       "task": "Kuch yelkasi ortsa, kuch momenti ortadi.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Massa markazi har doim jism ichida joylashgan.",
+       "answer": "",
+       "truth": false
+      },
+      {
+       "task": "Turg‘un muvozanatda massa markazi eng past holatda.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Aylanish o‘qidan o‘tuvchi kuchning momenti maksimal.",
+       "answer": "",
+       "truth": false
+      }
+     ]
+    },
+    {
+     "kind": "life",
+     "title": "Hayotiy masalalar",
+     "intro": "",
+     "items": [
+      {
+       "task": "Eshik dastasi nega oshiq-moshiqdan eng uzoqda o‘rnatiladi?",
+       "answer": "Yelka uzun, kichik kuch yetarli"
+      },
+      {
+       "task": "Arg‘imchoqda 30 kg bola o‘qdan 2 m, otasi 80 kg. Ota qayerga o‘tirishi kerak?",
+       "answer": "0,75 m masofaga"
+      },
+      {
+       "task": "Gayka kalitining dastasi 0,25 m, kuch 80 N. Moment?",
+       "answer": "20 N·m"
+      }
+     ]
+    },
+    {
+     "kind": "draw",
+     "title": "Chizing",
+     "intro": "",
+     "items": [
+      {
+       "task": "Turg‘un, turg‘unmas va farqsiz muvozanatdagi sharni chizing (chuqurlikda, do‘nglikda, tekislikda).",
+       "answer": ""
+      }
+     ]
+    },
+    {
+     "kind": "match",
+     "title": "Juftini toping",
+     "intro": "",
+     "items": [
+      {
+       "task": "Chuqurlikdagi shar",
+       "answer": "Turg‘un muvozanat"
+      },
+      {
+       "task": "Do‘nglik ustidagi shar",
+       "answer": "Turg‘unmas muvozanat"
+      },
+      {
+       "task": "Tekis stoldagi shar",
+       "answer": "Farqsiz muvozanat"
+      },
+      {
+       "task": "$M = Fd$",
+       "answer": "Kuch momenti"
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "q": "Kuch momenti",
+     "a": "$M = Fd$"
+    },
+    {
+     "q": "Moment birligi",
+     "a": "N·m"
+    },
+    {
+     "q": "O‘qdan kuch chizig‘igacha masofa",
+     "a": "Kuch yelkasi"
+    },
+    {
+     "q": "Chetlatilsa qaytadi",
+     "a": "Turg‘un muvozanat"
+    },
+    {
+     "q": "Chetlatilsa uzoqlashadi",
+     "a": "Turg‘unmas muvozanat"
+    },
+    {
+     "q": "Tekislikdagi shar",
+     "a": "Farqsiz muvozanat"
+    },
+    {
+     "q": "Momentlar qoidasi",
+     "a": "$F_1d_1 = F_2d_2$"
+    },
+    {
+     "q": "Halqaning massa markazi",
+     "a": "Markazida, jismdan tashqarida"
+    }
+   ],
+   "terms": [
+    "moment",
+    "yelka",
+    "muvozanat",
+    "markaz",
+    "massa",
+    "richag",
+    "tayanch",
+    "aylanish",
+    "kuch",
+    "tarozi"
+   ],
+   "questions": [
+    {
+     "text": "Kuch momenti formulasi?",
+     "options": [
+      "$M = Fd$",
+      "$M = F/d$",
+      "$M = md$",
+      "$M = Fv$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Kuch momentining birligi?",
+     "options": [
+      "N·m",
+      "N/m",
+      "J/s",
+      "kg·m"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Kuch yelkasi nima?",
+     "options": [
+      "Aylanish o‘qidan kuch ta’sir chizig‘igacha eng qisqa masofa",
+      "Kuch qo‘yilgan nuqtadan jism uchigacha masofa",
+      "Jism uzunligi",
+      "Kuch moduli"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$F = 20$ N, $d = 0{,}5$ m. Moment?",
+     "options": [
+      "10 N·m",
+      "40 N·m",
+      "20,5 N·m",
+      "2,5 N·m"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$M = 30$ N·m, $F = 60$ N. Yelka?",
+     "options": [
+      "0,5 m",
+      "2 m",
+      "1800 m",
+      "0,2 m"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Richag muvozanatda: $F_1 = 40$ N, $d_1 = 0{,}3$ m, $d_2 = 0{,}6$ m. $F_2$?",
+     "options": [
+      "20 N",
+      "80 N",
+      "12 N",
+      "24 N"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Chetlatilganda jism dastlabki holatiga qaytsa, bu qanday muvozanat?",
+     "options": [
+      "Turg‘un",
+      "Turg‘unmas",
+      "Farqsiz",
+      "Dinamik"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Do‘nglik ustidagi shar qanday muvozanatda?",
+     "options": [
+      "Turg‘unmas",
+      "Turg‘un",
+      "Farqsiz",
+      "Muvozanatda emas"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Gorizontal tekislikdagi shar qanday muvozanatda?",
+     "options": [
+      "Farqsiz",
+      "Turg‘un",
+      "Turg‘unmas",
+      "Muvozanatda emas"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Bir jinsli sterjenning massa markazi qayerda?",
+     "options": [
+      "O‘rtasida",
+      "Bir uchida",
+      "Uchdan bir qismida",
+      "Sterjendan tashqarida"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "1 kg ($x = 0$) va 3 kg ($x = 4$ m) jismlarning massa markazi?",
+     "options": [
+      "3 m",
+      "1 m",
+      "2 m",
+      "4 m"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Muvozanatning ikkinchi sharti?",
+     "options": [
+      "Momentlar yig‘indisi nolga teng",
+      "Kuchlar yig‘indisi nolga teng",
+      "Tezlik nolga teng",
+      "Massa o‘zgarmas"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Aylanish o‘qidan o‘tuvchi kuchning momenti?",
+     "options": [
+      "Nolga teng",
+      "Maksimal",
+      "$F$ ga teng",
+      "Manfiy"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Turg‘unlikni oshirish uchun nima qilinadi?",
+     "options": [
+      "Tayanch yuzasi kengaytiriladi, massa markazi pasaytiriladi",
+      "Massa markazi ko‘tariladi",
+      "Tayanch yuzasi kichraytiriladi",
+      "Massa kamaytiriladi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Jism ag‘darilmasligi uchun massa markazidan o‘tgan tik chiziq…",
+     "options": [
+      "tayanch yuzasi ichidan o‘tishi kerak",
+      "tayanch yuzasidan tashqarida bo‘lishi kerak",
+      "gorizontal bo‘lishi kerak",
+      "jismdan chiqib ketishi kerak"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Arg‘imchoqda 40 kg bola o‘qdan 1,5 m da. 60 kg bola qayerga o‘tirsa muvozanat bo‘ladi?",
+     "options": [
+      "1 m",
+      "2,25 m",
+      "1,5 m",
+      "0,5 m"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Yelka 3 marta uzaytirilsa, shu kuchning momenti…",
+     "options": [
+      "3 marta ortadi",
+      "3 marta kamayadi",
+      "9 marta ortadi",
+      "o‘zgarmaydi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Halqaning massa markazi qayerda?",
+     "options": [
+      "Halqa markazida",
+      "Halqa chetida",
+      "Halqa ustida",
+      "Aniqlab bo‘lmaydi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Bir jinsli uchburchak plastinaning massa markazi?",
+     "options": [
+      "Medianalar kesishgan nuqtada",
+      "Balandliklar asosida",
+      "Eng katta burchak uchida",
+      "Tomon o‘rtasida"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "2 m uzunlikdagi 10 kg bir jinsli to‘sin bir uchidan oshiq-moshiqqa mahkamlangan. Og‘irlik kuchining o‘qqa nisbatan momenti? ($g = 10$)",
+     "options": [
+      "100 N·m",
+      "200 N·m",
+      "20 N·m",
+      "50 N·m"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Turg‘un muvozanatda potensial energiya…",
+     "options": [
+      "minimal",
+      "maksimal",
+      "nolga teng",
+      "o‘zgarmas"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Kanatda yuruvchi nega uzun tayoq ushlaydi?",
+     "options": [
+      "Muvozanatni saqlashni osonlashtirish uchun",
+      "Og‘irligini kamaytirish uchun",
+      "Tezroq yurish uchun",
+      "Kanatni taranglash uchun"
+     ],
+     "answer": 0,
+     "explanation": ""
+    }
+   ]
+  },
+  "14": {
+   "slides": [
+    {
+     "kind": "title",
+     "title": "Momentlar qoidasiga asoslangan oddiy mexanizmlar",
+     "points": [
+      "Fizika · 10-sinf",
+      "«Menga tayanch nuqtasi bering, Yerni ko‘taraman» — Arximed"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "Richag",
+     "points": [
+      "Qo‘zg‘almas tayanch atrofida aylana oladigan qattiq jism",
+      "Muvozanat sharti: $F_1 d_1 = F_2 d_2$",
+      "Kuchdan yutuq: $\\dfrac{F_2}{F_1} = \\dfrac{d_1}{d_2}$"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "600/x",
+        "label": "F(d₁), yuk 600 N, d₂ = 1 m"
+       }
+      ],
+      "x": [
+       1,
+       10
+      ],
+      "xlabel": "d₁, m",
+      "ylabel": "F, N",
+      "caption": "Yelka uzaygan sari kerakli kuch kamayadi"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Bloklar",
+     "points": [
+      "Qo‘zg‘almas blok: kuchdan yutuq bermaydi, yo‘nalishni o‘zgartiradi",
+      "Qo‘zg‘aluvchan blok: kuchdan 2 marta yutuq, yo‘ldan 2 marta yutqiziq",
+      "Polispast: $n$ ta qo‘zg‘aluvchan blok kuchdan $2n$ marta yutuq beradi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "Qo‘zg‘almas",
+       "Qo‘zg‘aluvchan",
+       "Polispast (2)"
+      ],
+      "values": [
+       400,
+       200,
+       100
+      ],
+      "unit": "N",
+      "caption": "400 N yukni ko‘tarish uchun kerakli kuch"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Chig‘ir va tishli uzatma",
+     "points": [
+      "Chig‘ir: dasta radiusi $R$, val radiusi $r$",
+      "$F \\cdot R = P \\cdot r$, yutuq $R/r$",
+      "Velosiped pedali, quduq chig‘iri, rul shu qoidada ishlaydi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "scene",
+      "name": "circular",
+      "caption": "Katta radiusdagi kichik kuch kichik radiusda katta kuch beradi"
+     }
+    },
+    {
+     "kind": "formula",
+     "title": "Oltin qoida va FIK",
+     "points": [
+      "Kuchdan necha marta yutsak, yo‘ldan shuncha yutqazamiz",
+      "Ishdan yutuq yo‘q: $F_1 s_1 = F_2 s_2$",
+      "Real mexanizmda $\\eta = \\dfrac{A_f}{A_t} < 100\\%$"
+     ],
+     "formula": "\\dfrac{F_2}{F_1} = \\dfrac{s_1}{s_2}",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "example",
+     "title": "Masala",
+     "points": [
+      "Lom yordamida 1200 N toshni ko‘tarish kerak. Qisqa yelka 0,2 m, uzun yelka 1,2 m",
+      "$F = \\dfrac{1200 \\cdot 0{,}2}{1{,}2} = 200$ N",
+      "Kuchdan 6 marta yutuq"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "question",
+     "title": "Atrofga qarang",
+     "points": [
+      "Qaychi, ombur, tarozi, eshik, belkurak — qaysi biri richag?",
+      "Tanamizdagi richaglarga misol keltiring"
+     ],
+     "formula": "",
+     "note": "Hammasi richag; bilak, jag‘, oyoq panjasi.",
+     "visual": null
+    },
+    {
+     "kind": "summary",
+     "title": "Xulosa",
+     "points": [
+      "Richag: $F_1d_1 = F_2d_2$",
+      "Qo‘zg‘aluvchan blok 2 marta yutuq beradi",
+      "Hech bir mexanizm ishdan yutuq bermaydi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    }
+   ],
+   "worksheet": [
+    {
+     "kind": "calc",
+     "title": "Richag",
+     "intro": "",
+     "items": [
+      {
+       "task": "$F_1 = 300$ N, $d_1 = 0{,}1$ m, $d_2 = 0{,}5$ m. $F_2 = ?$",
+       "answer": "60 N"
+      },
+      {
+       "task": "Yelkalar 0,2 m va 1 m. Kuchdan yutuq?",
+       "answer": "5 marta"
+      },
+      {
+       "task": "500 N yukni 100 N kuch bilan ko‘tarish uchun yelkalar nisbati?",
+       "answer": "1 : 5"
+      }
+     ]
+    },
+    {
+     "kind": "calc",
+     "title": "Bloklar va chig‘ir",
+     "intro": "",
+     "items": [
+      {
+       "task": "Qo‘zg‘aluvchan blok bilan 600 N yukni ko‘tarish kuchi (blok vaznsiz)?",
+       "answer": "300 N"
+      },
+      {
+       "task": "Yukni 3 m ko‘tarish uchun qo‘zg‘aluvchan blokda arqon qancha tortiladi?",
+       "answer": "6 m"
+      },
+      {
+       "task": "Chig‘ir: $R = 0{,}4$ m, $r = 0{,}1$ m, yuk 200 N. Kuch?",
+       "answer": "50 N"
+      }
+     ]
+    },
+    {
+     "kind": "truefalse",
+     "title": "To‘g‘ri yoki noto‘g‘ri?",
+     "intro": "",
+     "items": [
+      {
+       "task": "Qo‘zg‘almas blok kuchdan 2 marta yutuq beradi.",
+       "answer": "",
+       "truth": false
+      },
+      {
+       "task": "Richag ishdan yutuq bermaydi.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Qaychi — richagga misol.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Qo‘zg‘aluvchan blokda yo‘ldan 2 marta yutamiz.",
+       "answer": "",
+       "truth": false
+      }
+     ]
+    },
+    {
+     "kind": "life",
+     "title": "Hayotiy masalalar",
+     "intro": "",
+     "items": [
+      {
+       "task": "Qo‘l aravachasi: yuk 600 N, o‘qdan 0,3 m; dasta o‘qdan 1,2 m. Ko‘tarish kuchi?",
+       "answer": "150 N"
+      },
+      {
+       "task": "Quduq chig‘iri: dasta 0,5 m, val 0,1 m, chelak 120 N. Kuch?",
+       "answer": "24 N"
+      },
+      {
+       "task": "Qo‘zg‘aluvchan blok bilan 400 N yuk 220 N kuch bilan ko‘tarildi. FIK?",
+       "answer": "≈ 91 %"
+      }
+     ]
+    },
+    {
+     "kind": "match",
+     "title": "Juftini toping",
+     "intro": "",
+     "items": [
+      {
+       "task": "Qaychi",
+       "answer": "Richag"
+      },
+      {
+       "task": "Bayroq ustuni tepasidagi g‘ildirak",
+       "answer": "Qo‘zg‘almas blok"
+      },
+      {
+       "task": "Ko‘tarma kran ilgagi",
+       "answer": "Qo‘zg‘aluvchan blok"
+      },
+      {
+       "task": "Quduq dastasi",
+       "answer": "Chig‘ir"
+      }
+     ]
+    },
+    {
+     "kind": "create",
+     "title": "Mustaqil ijod",
+     "intro": "",
+     "items": [
+      {
+       "task": "Uyingizdan uchta oddiy mexanizm toping va qaysi turga kirishini yozing.",
+       "answer": ""
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "q": "Richag muvozanati",
+     "a": "$F_1d_1 = F_2d_2$"
+    },
+    {
+     "q": "Qo‘zg‘almas blok",
+     "a": "Yo‘nalishni o‘zgartiradi"
+    },
+    {
+     "q": "Qo‘zg‘aluvchan blok yutug‘i",
+     "a": "2 marta"
+    },
+    {
+     "q": "Chig‘ir yutug‘i",
+     "a": "$R/r$"
+    },
+    {
+     "q": "Oltin qoida",
+     "a": "Ishdan yutuq yo‘q"
+    },
+    {
+     "q": "Bloklar tizimi",
+     "a": "Polispast"
+    },
+    {
+     "q": "Richagning tayanch nuqtasi atrofida",
+     "a": "Aylanadi"
+    },
+    {
+     "q": "Kuchdan yutuq",
+     "a": "Yo‘ldan yutqiziq"
+    }
+   ],
+   "terms": [
+    "richag",
+    "blok",
+    "polispast",
+    "mexanizm",
+    "yelka",
+    "tayanch",
+    "yutuq",
+    "arqon",
+    "moment",
+    "qaychi"
+   ],
+   "questions": [
+    {
+     "text": "Richagning muvozanat sharti?",
+     "options": [
+      "$F_1d_1 = F_2d_2$",
+      "$F_1/d_1 = F_2/d_2$",
+      "$F_1 + d_1 = F_2 + d_2$",
+      "$F_1 = F_2$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Qo‘zg‘almas blok nimadan yutuq beradi?",
+     "options": [
+      "Hech nimadan, faqat kuch yo‘nalishini o‘zgartiradi",
+      "Kuchdan 2 marta",
+      "Yo‘ldan 2 marta",
+      "Ishdan"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Qo‘zg‘aluvchan blok kuchdan necha marta yutuq beradi?",
+     "options": [
+      "2 marta",
+      "4 marta",
+      "1 marta",
+      "3 marta"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Richag yelkalari 0,5 m va 2 m. Kuchdan yutuq?",
+     "options": [
+      "4 marta",
+      "2,5 marta",
+      "1 marta",
+      "0,25 marta"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$F_1 = 200$ N, $d_1 = 0{,}3$ m, $d_2 = 1{,}5$ m. $F_2$?",
+     "options": [
+      "40 N",
+      "1000 N",
+      "90 N",
+      "60 N"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Qo‘zg‘aluvchan blok bilan 500 N yukni ko‘tarish uchun kuch (ishqalanishsiz, blok vaznsiz)?",
+     "options": [
+      "250 N",
+      "500 N",
+      "1000 N",
+      "125 N"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Qo‘zg‘aluvchan blokda yuk 2 m ko‘tarildi. Arqonning erkin uchi qancha siljiydi?",
+     "options": [
+      "4 m",
+      "2 m",
+      "1 m",
+      "8 m"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Mexanikaning oltin qoidasi?",
+     "options": [
+      "Kuchdan necha marta yutilsa, yo‘ldan shuncha yutqiziladi",
+      "Kuch doimo saqlanadi",
+      "FIK 100 %",
+      "Yo‘l doimo saqlanadi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Chig‘ir: $R = 0{,}6$ m, $r = 0{,}15$ m. Kuchdan yutuq?",
+     "options": [
+      "4 marta",
+      "0,25 marta",
+      "9 marta",
+      "0,75 marta"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "«Menga tayanch nuqtasi bering, Yerni ko‘taraman» so‘zlari kimga tegishli?",
+     "options": [
+      "Arximed",
+      "Nyuton",
+      "Galiley",
+      "Paskal"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Qaysi biri richag emas?",
+     "options": [
+      "Pandus",
+      "Qaychi",
+      "Ombur",
+      "Pallali tarozi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Ikki qo‘zg‘aluvchan blokli polispast kuchdan necha marta yutuq beradi?",
+     "options": [
+      "4 marta",
+      "2 marta",
+      "8 marta",
+      "3 marta"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Richag bilan 900 N yuk 0,1 m ko‘tarildi, kuch qo‘yilgan uchi 0,6 m tushdi. Kuch (ishqalanishsiz)?",
+     "options": [
+      "150 N",
+      "5400 N",
+      "90 N",
+      "540 N"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Qo‘zg‘aluvchan blok bilan 300 N yuk 180 N kuch bilan ko‘tarildi. FIK?",
+     "options": [
+      "≈ 83 %",
+      "60 %",
+      "120 %",
+      "50 %"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Pallali tarozi qanday richag?",
+     "options": [
+      "Teng yelkali",
+      "Uzun yelkali",
+      "Bir yelkali",
+      "Richag emas"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Velosiped pedali va tishli g‘ildiragi qaysi mexanizm?",
+     "options": [
+      "Chig‘ir",
+      "Qiya tekislik",
+      "Qo‘zg‘almas blok",
+      "Pona"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Oddiy mexanizmlarning real FIK i…",
+     "options": [
+      "100 % dan kichik",
+      "100 % ga teng",
+      "100 % dan katta",
+      "nolga teng"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Blok og‘irligi 20 N bo‘lgan qo‘zg‘aluvchan blok bilan 380 N yukni ko‘tarish kuchi?",
+     "options": [
+      "200 N",
+      "190 N",
+      "400 N",
+      "180 N"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Eshikni oshiq-moshiq yonidan itarish nega qiyin?",
+     "options": [
+      "Kuch yelkasi kichik",
+      "Eshik og‘irlashadi",
+      "Ishqalanish ortadi",
+      "Kuch yo‘qoladi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Inson bilagi qanday mexanizm?",
+     "options": [
+      "Richag",
+      "Blok",
+      "Chig‘ir",
+      "Qiya tekislik"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Richag bilan 60 J foydali ish bajarildi, to‘liq ish 75 J. FIK?",
+     "options": [
+      "80 %",
+      "125 %",
+      "15 %",
+      "45 %"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Kuchdan 3 marta yutuq beruvchi richagda yuk 5 sm ko‘tarilishi uchun kuch qo‘yilgan uchi qancha siljiydi?",
+     "options": [
+      "15 sm",
+      "5 sm",
+      "1,7 sm",
+      "8 sm"
+     ],
+     "answer": 0,
+     "explanation": ""
+    }
+   ]
+  },
+  "15": {
+   "slides": [
+    {
+     "kind": "title",
+     "title": "Masalalar yechish",
+     "points": [
+      "Fizika · 10-sinf",
+      "Kuch momenti, muvozanat va oddiy mexanizmlarga doir masalalar"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "formula",
+     "title": "Eslab olamiz",
+     "points": [
+      "Kuch momenti: $M = Fd$",
+      "Momentlar qoidasi: $F_1d_1 = F_2d_2$",
+      "Massa markazi: $x_c = \\dfrac{m_1x_1 + m_2x_2}{m_1 + m_2}$"
+     ],
+     "formula": "\\sum M = 0, \\quad \\sum \\vec{F} = 0",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "example",
+     "title": "1-masala: to‘sin",
+     "points": [
+      "4 m uzunlikdagi yengil to‘sin uchlaridan tayanchlarga qo‘yilgan, chap uchidan 1 m da 800 N yuk",
+      "O‘ng tayanch: $N_2 \\cdot 4 = 800 \\cdot 1 \\Rightarrow N_2 = 200$ N",
+      "Chap tayanch: $N_1 = 800 - 200 = 600$ N"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "Chap tayanch",
+       "O‘ng tayanch",
+       "Yuk"
+      ],
+      "values": [
+       600,
+       200,
+       800
+      ],
+      "unit": "N",
+      "caption": "Yuk yaqin turgan tayanchga ko‘proq kuch tushadi"
+     }
+    },
+    {
+     "kind": "example",
+     "title": "2-masala: richag",
+     "points": [
+      "Richag uzunligi 1,5 m, uchlariga 20 N va 40 N yuklar osilgan",
+      "$20 \\cdot x = 40 \\cdot (1{,}5 - x)$",
+      "$x = 1$ m: tayanch yengil yukdan 1 m masofada"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "20*x",
+        "label": "chap moment"
+       },
+       {
+        "fn": "40*(1.5-x)",
+        "label": "o‘ng moment"
+       }
+      ],
+      "x": [
+       0,
+       1.5
+      ],
+      "xlabel": "x, m",
+      "ylabel": "M, N·m",
+      "caption": "Chiziqlar kesishgan nuqta tayanch o‘rnini beradi"
+     }
+    },
+    {
+     "kind": "example",
+     "title": "3-masala: blok",
+     "points": [
+      "Qo‘zg‘aluvchan blok (og‘irligi 40 N) bilan 360 N yuk ko‘tarilmoqda",
+      "$F = (360 + 40)/2 = 200$ N",
+      "$\\eta = \\dfrac{360 \\cdot h}{200 \\cdot 2h} = 90\\%$"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "question",
+     "title": "O‘zingiz yeching",
+     "points": [
+      "Arg‘imchoq: 25 kg bola o‘qdan 2 m da, 50 kg bola qayerda o‘tirishi kerak?",
+      "Chig‘ir $R = 0{,}5$ m, $r = 0{,}1$ m. 300 N yukni ko‘tarish kuchi?"
+     ],
+     "formula": "",
+     "note": "Javoblar: 1 m; 60 N.",
+     "visual": null
+    },
+    {
+     "kind": "summary",
+     "title": "Xulosa",
+     "points": [
+      "Aylanish o‘qini qulay tanlang: noma’lum kuch o‘qdan o‘tsin",
+      "Momentlar tenglamasi + kuchlar tenglamasi",
+      "Mexanizm og‘irligi va ishqalanish FIK ni kamaytiradi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    }
+   ],
+   "worksheet": [
+    {
+     "kind": "calc",
+     "title": "Momentlar",
+     "intro": "",
+     "items": [
+      {
+       "task": "$F = 50$ N, $d = 0{,}6$ m. $M = ?$",
+       "answer": "30 N·m"
+      },
+      {
+       "task": "Richag: 80 N kuch 0,5 m da. 0,2 m dagi kuch?",
+       "answer": "200 N"
+      },
+      {
+       "task": "3 kg ($x = 1$ m) va 1 kg ($x = 5$ m). Massa markazi?",
+       "answer": "2 m"
+      }
+     ]
+    },
+    {
+     "kind": "calc",
+     "title": "To‘sin va tayanchlar",
+     "intro": "",
+     "items": [
+      {
+       "task": "6 m yengil to‘sin o‘rtasida 900 N yuk. Har bir tayanchga tushadigan kuch?",
+       "answer": "450 N"
+      },
+      {
+       "task": "Shu to‘sinda yuk chap uchdan 2 m da. O‘ng tayanch kuchi?",
+       "answer": "300 N"
+      },
+      {
+       "task": "5 m bir jinsli 200 N to‘sin bir uchidan ko‘tarilmoqda. Ko‘tarish kuchi?",
+       "answer": "100 N"
+      }
+     ]
+    },
+    {
+     "kind": "truefalse",
+     "title": "To‘g‘ri yoki noto‘g‘ri?",
+     "intro": "",
+     "items": [
+      {
+       "task": "Yuk tayanchga yaqin bo‘lsa, o‘sha tayanchga ko‘proq kuch tushadi.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Muvozanatda faqat kuchlar yig‘indisi nolga teng bo‘lishi yetarli.",
+       "answer": "",
+       "truth": false
+      },
+      {
+       "task": "Blok og‘irligi FIK ni kamaytiradi.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Richag yelkalari teng bo‘lsa, kuchdan 2 marta yutamiz.",
+       "answer": "",
+       "truth": false
+      }
+     ]
+    },
+    {
+     "kind": "life",
+     "title": "Hayotiy masalalar",
+     "intro": "",
+     "items": [
+      {
+       "task": "Ikki kishi 3 m uzunlikdagi xodada 600 N yuk ko‘tarmoqda, yuk birinchi kishidan 1 m da. Har biriga tushadigan kuch?",
+       "answer": "400 N va 200 N"
+      },
+      {
+       "task": "Belkurak: qo‘llar orasi 0,5 m, tuproq (50 N) pastki qo‘ldan 0,25 m narida. Yuqori qo‘l kuchi?",
+       "answer": "25 N"
+      },
+      {
+       "task": "Kran strelasida 2 t yuk o‘qdan 10 m da. 5 m dagi posangi massasi?",
+       "answer": "4 t"
+      }
+     ]
+    },
+    {
+     "kind": "logic",
+     "title": "Mantiqiy savollar",
+     "intro": "",
+     "items": [
+      {
+       "task": "Nima uchun yuk mashinasi baland ortilganda burilishda ag‘darilishi mumkin?",
+       "answer": "Massa markazi ko‘tariladi, turg‘unlik kamayadi"
+      },
+      {
+       "task": "Qo‘zg‘almas va qo‘zg‘aluvchan blokni birga ishlatishdan maqsad?",
+       "answer": "Kuchdan yutish va qulay yo‘nalishda tortish"
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "q": "Momentlar qoidasi",
+     "a": "$F_1d_1 = F_2d_2$"
+    },
+    {
+     "q": "O‘rtadagi yuk",
+     "a": "Tayanchlarga teng bo‘linadi"
+    },
+    {
+     "q": "Posangi",
+     "a": "Muvozanatlovchi yuk"
+    },
+    {
+     "q": "Blokli FIK",
+     "a": "$P/(2F)$"
+    },
+    {
+     "q": "Massa markazi",
+     "a": "$\\dfrac{m_1x_1+m_2x_2}{m_1+m_2}$"
+    },
+    {
+     "q": "Muvozanat shartlari soni",
+     "a": "Ikkita"
+    },
+    {
+     "q": "Moment birligi",
+     "a": "N·m"
+    },
+    {
+     "q": "Chig‘ir qoidasi",
+     "a": "$FR = Pr$"
+    }
+   ],
+   "terms": [
+    "moment",
+    "richag",
+    "tayanch",
+    "muvozanat",
+    "blok",
+    "posangi",
+    "yelka",
+    "masala",
+    "kran",
+    "markaz"
+   ],
+   "questions": [
+    {
+     "text": "$F = 25$ N, $d = 0{,}8$ m. Kuch momenti?",
+     "options": [
+      "20 N·m",
+      "31 N·m",
+      "25,8 N·m",
+      "3,2 N·m"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Richag: 120 N kuch 0,3 m yelkada. 0,9 m yelkadagi muvozanatlovchi kuch?",
+     "options": [
+      "40 N",
+      "360 N",
+      "108 N",
+      "30 N"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "4 m yengil to‘sin o‘rtasida 1000 N yuk. Bir tayanchga tushadigan kuch?",
+     "options": [
+      "500 N",
+      "1000 N",
+      "250 N",
+      "2000 N"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "5 m yengil to‘sinda yuk 500 N chap uchdan 1 m da. O‘ng tayanch kuchi?",
+     "options": [
+      "100 N",
+      "400 N",
+      "250 N",
+      "500 N"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Shu holda (5 m to‘sin, 500 N yuk chap uchdan 1 m da) chap tayanch kuchi?",
+     "options": [
+      "400 N",
+      "100 N",
+      "250 N",
+      "500 N"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "2 kg ($x = 0$) va 2 kg ($x = 6$ m). Massa markazi?",
+     "options": [
+      "3 m",
+      "6 m",
+      "0",
+      "2 m"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "4 kg ($x = 0$) va 1 kg ($x = 10$ m). Massa markazi?",
+     "options": [
+      "2 m",
+      "5 m",
+      "8 m",
+      "2,5 m"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Arg‘imchoq: 20 kg bola 3 m da. 60 kg kattalar qayerda o‘tirishi kerak?",
+     "options": [
+      "1 m",
+      "9 m",
+      "3 m",
+      "0,5 m"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Qo‘zg‘aluvchan blok (20 N) bilan 180 N yukni ko‘tarish kuchi?",
+     "options": [
+      "100 N",
+      "90 N",
+      "200 N",
+      "80 N"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Yuqoridagi blokning FIK ($P = 180$ N, $F = 100$ N)?",
+     "options": [
+      "90 %",
+      "180 %",
+      "55 %",
+      "80 %"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Chig‘ir: $R = 0{,}5$ m, $r = 0{,}1$ m, yuk 400 N. Kuch?",
+     "options": [
+      "80 N",
+      "2000 N",
+      "40 N",
+      "200 N"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "3 m bir jinsli 300 N to‘sin bir uchidan ko‘tarilmoqda. Kuch?",
+     "options": [
+      "150 N",
+      "300 N",
+      "100 N",
+      "900 N"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Momentlar tenglamasida o‘qni qayerdan tanlash qulay?",
+     "options": [
+      "Noma’lum kuch qo‘yilgan nuqtadan",
+      "Faqat massa markazidan",
+      "Faqat jism uchidan",
+      "Farqi yo‘q, natija o‘zgaradi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Kuchdan 4 marta yutuq beradigan richagda 800 N yukni ko‘tarish kuchi?",
+     "options": [
+      "200 N",
+      "3200 N",
+      "400 N",
+      "804 N"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Richagda 150 N kuch 0,8 m yo‘l bosib, 500 N yukni 0,2 m ko‘tardi. FIK?",
+     "options": [
+      "≈ 83 %",
+      "120 %",
+      "30 %",
+      "60 %"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Kran: 3 t yuk 8 m da. 6 m dagi posangi massasi?",
+     "options": [
+      "4 t",
+      "2,25 t",
+      "3 t",
+      "24 t"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Massa markazi pasaysa, jism turg‘unligi…",
+     "options": [
+      "ortadi",
+      "kamayadi",
+      "o‘zgarmaydi",
+      "yo‘qoladi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Uch kuch momenti: +12 N·m, −5 N·m va −7 N·m. Jism…",
+     "options": [
+      "muvozanatda",
+      "soat strelkasi bo‘yicha aylanadi",
+      "soat strelkasiga qarshi aylanadi",
+      "ilgarilanma tezlanadi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Ombur dastasi 12 sm, jag‘i 2 sm. 30 N siqish kuchi jag‘da qancha kuch beradi?",
+     "options": [
+      "180 N",
+      "5 N",
+      "60 N",
+      "360 N"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Yengil sterjen uchlariga 10 N va 30 N yuklar osilgan, uzunlik 2 m. Tayanch 10 N yukdan qancha masofada?",
+     "options": [
+      "1,5 m",
+      "0,5 m",
+      "1 m",
+      "0,67 m"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Polispast kuchdan 6 marta yutuq beradi. Yukni 1 m ko‘tarish uchun arqon qancha tortiladi?",
+     "options": [
+      "6 m",
+      "1 m",
+      "3 m",
+      "12 m"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "1200 N yuk kuchdan 4 marta yutuq beruvchi mexanizm bilan 400 N kuch sarflab ko‘tarildi. FIK?",
+     "options": [
+      "75 %",
+      "100 %",
+      "33 %",
+      "133 %"
+     ],
+     "answer": 0,
+     "explanation": ""
+    }
+   ]
+  },
+  "18": {
+   "slides": [
+    {
+     "kind": "title",
+     "title": "Mexanik tebranishlar",
+     "points": [
+      "Fizika · 10-sinf",
+      "Arg‘imchoq, soat mayatnigi, gitara tori — ularni nima birlashtiradi?"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "Tebranish nima?",
+     "points": [
+      "Vaqt o‘tishi bilan takrorlanuvchi harakat",
+      "Erkin tebranish: tizim muvozanatdan chiqarilgach o‘z holicha tebranadi",
+      "Majburiy tebranish: tashqi davriy kuch ta’sirida"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "scene",
+      "name": "pendulum",
+      "caption": "Mayatnik muvozanat holati atrofida tebranadi"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Tebranish kattaliklari",
+     "points": [
+      "Amplituda $A$ — muvozanatdan eng katta chetlanish",
+      "Davr $T$ — bitta to‘liq tebranish vaqti",
+      "Chastota $\\nu = 1/T$ (Hz), siklik chastota $\\omega = 2\\pi\\nu$"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "2*sin(x)",
+        "label": "A = 2"
+       },
+       {
+        "fn": "sin(2*x)",
+        "label": "chastota 2 marta katta"
+       }
+      ],
+      "x": [
+       0,
+       12.57
+      ],
+      "xlabel": "t",
+      "ylabel": "x",
+      "caption": "Amplituda va chastota grafikda"
+     }
+    },
+    {
+     "kind": "formula",
+     "title": "Garmonik tebranish tenglamasi",
+     "points": [
+      "Chetlanish sinus yoki kosinus qonuni bo‘yicha o‘zgaradi",
+      "$\\omega t + \\varphi_0$ — tebranish fazasi",
+      "Tezlik amplitudasi $A\\omega$, tezlanish amplitudasi $A\\omega^2$"
+     ],
+     "formula": "x = A\\cos(\\omega t + \\varphi_0)",
+     "note": "",
+     "visual": {
+      "type": "scene",
+      "name": "unitcircle",
+      "caption": "Aylana bo‘ylab tekis harakat proyeksiyasi garmonik tebranish beradi"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Chetlanish, tezlik, tezlanish",
+     "points": [
+      "Chetda: chetlanish va tezlanish maksimal, tezlik nol",
+      "Muvozanat nuqtasida: tezlik maksimal, tezlanish nol",
+      "Tezlanish doimo muvozanat holatiga yo‘nalgan: $a = -\\omega^2 x$"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "cos(x)",
+        "label": "x(t)"
+       },
+       {
+        "fn": "-sin(x)",
+        "label": "v(t)"
+       },
+       {
+        "fn": "-cos(x)",
+        "label": "a(t)"
+       }
+      ],
+      "x": [
+       0,
+       12.57
+      ],
+      "xlabel": "t",
+      "ylabel": "",
+      "caption": "Uchta kattalik fazalari bilan farq qiladi"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Energiya va so‘nish",
+     "points": [
+      "Kinetik va potensial energiya bir-biriga aylanadi",
+      "To‘liq energiya $E \\sim A^2$",
+      "Ishqalanish tufayli tebranish so‘nadi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "exp(-0.2*x)*cos(3*x)",
+        "label": "so‘nuvchi tebranish"
+       }
+      ],
+      "x": [
+       0,
+       15
+      ],
+      "xlabel": "t",
+      "ylabel": "x",
+      "caption": "Amplituda vaqt o‘tishi bilan kamayadi"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Rezonans",
+     "points": [
+      "Majburiy kuch chastotasi xususiy chastotaga teng bo‘lsa, amplituda keskin ortadi",
+      "Foydali: musiqa asboblari, radio",
+      "Zararli: ko‘priklar, binolar, dvigatel titrashi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "1/((1-x^2)^2+0.04*x^2)^0.5",
+        "label": "amplituda"
+       }
+      ],
+      "x": [
+       0,
+       2.5
+      ],
+      "xlabel": "ν/ν₀",
+      "ylabel": "A",
+      "caption": "Rezonans egri chizig‘i: cho‘qqi xususiy chastotada"
+     }
+    },
+    {
+     "kind": "summary",
+     "title": "Xulosa",
+     "points": [
+      "$T = 1/\\nu$, $\\omega = 2\\pi/T$",
+      "$x = A\\cos(\\omega t + \\varphi_0)$",
+      "Rezonans: chastotalar tenglashganda amplituda ortadi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    }
+   ],
+   "worksheet": [
+    {
+     "kind": "calc",
+     "title": "Hisoblang",
+     "intro": "",
+     "items": [
+      {
+       "task": "Jism 20 s da 40 marta tebrandi. Davr va chastota?",
+       "answer": "0,5 s; 2 Hz"
+      },
+      {
+       "task": "$\\nu = 5$ Hz. Siklik chastota?",
+       "answer": "$10\\pi \\approx 31{,}4$ rad/s"
+      },
+      {
+       "task": "$T = 0{,}2$ s. 1 minutdagi tebranishlar soni?",
+       "answer": "300"
+      }
+     ]
+    },
+    {
+     "kind": "find",
+     "title": "Tenglamadan toping",
+     "intro": "$x = 0{,}05\\cos(4\\pi t)$ (SI)",
+     "items": [
+      {
+       "task": "$x = 0{,}05\\cos(4\\pi t)$. Amplituda?",
+       "answer": "0,05 m"
+      },
+      {
+       "task": "Shu tenglamada chastota?",
+       "answer": "2 Hz"
+      },
+      {
+       "task": "Shu tenglamada davr?",
+       "answer": "0,5 s"
+      }
+     ]
+    },
+    {
+     "kind": "truefalse",
+     "title": "To‘g‘ri yoki noto‘g‘ri?",
+     "intro": "",
+     "items": [
+      {
+       "task": "Muvozanat nuqtasidan o‘tayotganda tezlik maksimal.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Davr ortsa, chastota ham ortadi.",
+       "answer": "",
+       "truth": false
+      },
+      {
+       "task": "Amplituda 2 marta ortsa, energiya 4 marta ortadi.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Rezonans faqat zararli hodisa.",
+       "answer": "",
+       "truth": false
+      }
+     ]
+    },
+    {
+     "kind": "life",
+     "title": "Hayotiy masalalar",
+     "intro": "",
+     "items": [
+      {
+       "task": "Yurak 1 minutda 75 marta uradi. Davri?",
+       "answer": "0,8 s"
+      },
+      {
+       "task": "Nima uchun askarlar ko‘prikdan saf tortib, bir maromda o‘tmaydi?",
+       "answer": "Rezonans yuz berib, ko‘prik buzilishi mumkin"
+      },
+      {
+       "task": "Arg‘imchoqni qachon itarish kerak, amplituda ortishi uchun?",
+       "answer": "Uning xususiy chastotasi bilan bir maromda"
+      }
+     ]
+    },
+    {
+     "kind": "draw",
+     "title": "Chizing",
+     "intro": "",
+     "items": [
+      {
+       "task": "Amplitudasi 3 sm, davri 2 s bo‘lgan tebranishning $x(t)$ grafigini 4 s uchun chizing.",
+       "answer": "Ikki to‘liq kosinusoida"
+      }
+     ]
+    },
+    {
+     "kind": "match",
+     "title": "Juftini toping",
+     "intro": "",
+     "items": [
+      {
+       "task": "Amplituda",
+       "answer": "Eng katta chetlanish"
+      },
+      {
+       "task": "Davr",
+       "answer": "Bir tebranish vaqti"
+      },
+      {
+       "task": "Chastota",
+       "answer": "1 s dagi tebranishlar soni"
+      },
+      {
+       "task": "Rezonans",
+       "answer": "Amplitudaning keskin ortishi"
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "q": "Eng katta chetlanish",
+     "a": "Amplituda"
+    },
+    {
+     "q": "Bir tebranish vaqti",
+     "a": "Davr"
+    },
+    {
+     "q": "Chastota birligi",
+     "a": "Gers"
+    },
+    {
+     "q": "$\\nu$ va $T$",
+     "a": "$\\nu = 1/T$"
+    },
+    {
+     "q": "Siklik chastota",
+     "a": "$\\omega = 2\\pi\\nu$"
+    },
+    {
+     "q": "Garmonik tebranish",
+     "a": "$x = A\\cos\\omega t$"
+    },
+    {
+     "q": "Amplitudaning keskin ortishi",
+     "a": "Rezonans"
+    },
+    {
+     "q": "Ishqalanish tufayli",
+     "a": "So‘nuvchi tebranish"
+    }
+   ],
+   "terms": [
+    "tebranish",
+    "amplituda",
+    "davr",
+    "chastota",
+    "rezonans",
+    "faza",
+    "mayatnik",
+    "gers",
+    "garmonik",
+    "energiya"
+   ],
+   "questions": [
+    {
+     "text": "Tebranish davri nima?",
+     "options": [
+      "Bitta to‘liq tebranish vaqti",
+      "1 s dagi tebranishlar soni",
+      "Eng katta chetlanish",
+      "Tebranish fazasi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Chastota birligi?",
+     "options": [
+      "Gers",
+      "Sekund",
+      "Metr",
+      "Radian"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Davr 0,25 s. Chastota?",
+     "options": [
+      "4 Hz",
+      "0,25 Hz",
+      "2,5 Hz",
+      "40 Hz"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Jism 10 s da 50 marta tebrandi. Davr?",
+     "options": [
+      "0,2 s",
+      "5 s",
+      "500 s",
+      "2 s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Amplituda nima?",
+     "options": [
+      "Muvozanat holatidan eng katta chetlanish",
+      "Tebranishlar soni",
+      "Tebranish vaqti",
+      "Tebranish tezligi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Siklik chastota formulasi?",
+     "options": [
+      "$\\omega = 2\\pi\\nu$",
+      "$\\omega = \\nu/2\\pi$",
+      "$\\omega = 2\\pi T$",
+      "$\\omega = 1/\\nu$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$x = 0{,}1\\cos(2\\pi t)$. Amplituda?",
+     "options": [
+      "0,1 m",
+      "$2\\pi$ m",
+      "1 m",
+      "0,2 m"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$x = 0{,}1\\cos(2\\pi t)$. Davr?",
+     "options": [
+      "1 s",
+      "$2\\pi$ s",
+      "0,1 s",
+      "0,5 s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$x = 0{,}2\\cos(10\\pi t)$. Chastota?",
+     "options": [
+      "5 Hz",
+      "10 Hz",
+      "$10\\pi$ Hz",
+      "0,2 Hz"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Tebranayotgan jism tezligi qayerda maksimal?",
+     "options": [
+      "Muvozanat nuqtasida",
+      "Chetki nuqtalarda",
+      "Hamma joyda bir xil",
+      "Amplitudaning yarmida"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Tebranayotgan jism tezlanishi qayerda maksimal?",
+     "options": [
+      "Chetki nuqtalarda",
+      "Muvozanat nuqtasida",
+      "Hamma joyda bir xil",
+      "Hech qayerda"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Bir davr ichida jism qancha yo‘l bosadi?",
+     "options": [
+      "$4A$",
+      "$2A$",
+      "$A$",
+      "0"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Bir davr ichida jismning ko‘chishi?",
+     "options": [
+      "0",
+      "$4A$",
+      "$2A$",
+      "$A$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Amplituda 3 marta ortsa, tebranish energiyasi…",
+     "options": [
+      "9 marta ortadi",
+      "3 marta ortadi",
+      "o‘zgarmaydi",
+      "6 marta ortadi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Rezonans qachon yuz beradi?",
+     "options": [
+      "Majburiy kuch chastotasi xususiy chastotaga teng bo‘lganda",
+      "Amplituda nolga teng bo‘lganda",
+      "Ishqalanish katta bo‘lganda",
+      "Davr cheksiz bo‘lganda"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Tashqi davriy kuch ta’sirida yuz beradigan tebranish?",
+     "options": [
+      "Majburiy",
+      "Erkin",
+      "So‘nuvchi",
+      "Avtotebranish"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "So‘nuvchi tebranishda nima kamayadi?",
+     "options": [
+      "Amplituda",
+      "Massa",
+      "Bikrlik",
+      "Erkin tushish tezlanishi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Garmonik tebranishda tezlik amplitudasi?",
+     "options": [
+      "$A\\omega$",
+      "$A/\\omega$",
+      "$A\\omega^2$",
+      "$A^2\\omega$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$A = 0{,}1$ m, $\\omega = 20$ rad/s. Maksimal tezlik?",
+     "options": [
+      "2 m/s",
+      "200 m/s",
+      "0,005 m/s",
+      "40 m/s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$A = 0{,}1$ m, $\\omega = 20$ rad/s. Maksimal tezlanish?",
+     "options": [
+      "40 m/s²",
+      "2 m/s²",
+      "400 m/s²",
+      "0,2 m/s²"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Chastota 2 marta ortsa, davr…",
+     "options": [
+      "2 marta kamayadi",
+      "2 marta ortadi",
+      "4 marta kamayadi",
+      "o‘zgarmaydi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Muvozanat nuqtasidan chetki nuqtagacha borish vaqti?",
+     "options": [
+      "$T/4$",
+      "$T/2$",
+      "$T$",
+      "$T/8$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Garmonik tebranishda tezlanish va chetlanish bog‘lanishi?",
+     "options": [
+      "$a = -\\omega^2 x$",
+      "$a = \\omega x$",
+      "$a = -\\omega x^2$",
+      "$a = x/\\omega^2$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    }
+   ]
+  },
+  "19": {
+   "slides": [
+    {
+     "kind": "title",
+     "title": "Prujinali va matematik mayatniklar",
+     "points": [
+      "Fizika · 10-sinf",
+      "Soat mayatnigining davri nimaga bog‘liq: massagami, uzunlikkami?"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "Prujinali mayatnik",
+     "points": [
+      "Bikrligi $k$ prujinaga mahkamlangan $m$ massali yuk",
+      "Qaytaruvchi kuch: $F = -kx$ (Guk qonuni)",
+      "Davr amplitudaga bog‘liq emas"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "scene",
+      "name": "spring",
+      "caption": "Yuk prujinada garmonik tebranadi"
+     }
+    },
+    {
+     "kind": "formula",
+     "title": "Prujinali mayatnik davri",
+     "points": [
+      "Massa ortsa, davr ortadi",
+      "Prujina bikrroq bo‘lsa, davr kamayadi",
+      "$\\omega = \\sqrt{k/m}$"
+     ],
+     "formula": "T = 2\\pi\\sqrt{\\dfrac{m}{k}}",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "6.283*(x/100)^0.5",
+        "label": "T(m), k = 100 N/m"
+       }
+      ],
+      "x": [
+       0,
+       4
+      ],
+      "xlabel": "m, kg",
+      "ylabel": "T, s",
+      "caption": "Davr massaning kvadrat ildiziga proporsional"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Matematik mayatnik",
+     "points": [
+      "Vaznsiz, cho‘zilmas ipga osilgan moddiy nuqta",
+      "Kichik burchaklarda (taxminan $10^\\circ$ gacha) tebranish garmonik",
+      "Davr massaga va amplitudaga bog‘liq emas"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "scene",
+      "name": "pendulum",
+      "caption": "Ipga osilgan sharcha — matematik mayatnik modeli"
+     }
+    },
+    {
+     "kind": "formula",
+     "title": "Matematik mayatnik davri",
+     "points": [
+      "Ip uzunroq bo‘lsa, davr katta",
+      "$g$ katta bo‘lsa, davr kichik: Oyda mayatnik sekinroq tebranadi",
+      "Bu formuladan $g$ ni o‘lchashda foydalaniladi"
+     ],
+     "formula": "T = 2\\pi\\sqrt{\\dfrac{l}{g}}",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "6.283*(x/9.8)^0.5",
+        "label": "Yerda"
+       },
+       {
+        "fn": "6.283*(x/1.6)^0.5",
+        "label": "Oyda"
+       }
+      ],
+      "x": [
+       0,
+       4
+      ],
+      "xlabel": "l, m",
+      "ylabel": "T, s",
+      "caption": "Bir xil uzunlikda Oyda davr taxminan 2,5 marta katta"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Energiya almashinuvi",
+     "points": [
+      "Chetda: potensial energiya maksimal, kinetik nol",
+      "Muvozanat nuqtasida: kinetik maksimal",
+      "Prujinali: $\\dfrac{kA^2}{2} = \\dfrac{mv_{max}^2}{2}$"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "cos(x)^2",
+        "label": "potensial"
+       },
+       {
+        "fn": "sin(x)^2",
+        "label": "kinetik"
+       }
+      ],
+      "x": [
+       0,
+       6.283
+      ],
+      "xlabel": "t",
+      "ylabel": "E",
+      "caption": "Energiyalar yig‘indisi o‘zgarmaydi"
+     }
+    },
+    {
+     "kind": "example",
+     "title": "Masala",
+     "points": [
+      "$m = 0{,}4$ kg, $k = 40$ N/m: $T = 2\\pi\\sqrt{0{,}01} \\approx 0{,}63$ s",
+      "$l = 1$ m, $g = 9{,}8\\ \\text{m/s}^2$: $T \\approx 2$ s",
+      "«Sekund mayatnigi» uzunligi taxminan 1 m"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "summary",
+     "title": "Xulosa",
+     "points": [
+      "$T = 2\\pi\\sqrt{m/k}$ — prujinali",
+      "$T = 2\\pi\\sqrt{l/g}$ — matematik",
+      "Ikkalasida ham davr amplitudaga bog‘liq emas"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    }
+   ],
+   "worksheet": [
+    {
+     "kind": "calc",
+     "title": "Prujinali mayatnik",
+     "intro": "",
+     "items": [
+      {
+       "task": "$m = 1$ kg, $k = 100$ N/m. Davr?",
+       "answer": "$\\approx 0{,}63$ s"
+      },
+      {
+       "task": "$m = 0{,}1$ kg, $k = 10$ N/m. Siklik chastota?",
+       "answer": "10 rad/s"
+      },
+      {
+       "task": "$k = 200$ N/m, $A = 0{,}1$ m. To‘liq energiya?",
+       "answer": "1 J"
+      }
+     ]
+    },
+    {
+     "kind": "calc",
+     "title": "Matematik mayatnik",
+     "intro": "",
+     "items": [
+      {
+       "task": "$l = 2{,}5$ m, $g = 10\\ \\text{m/s}^2$. Davr?",
+       "answer": "$\\approx 3{,}14$ s"
+      },
+      {
+       "task": "$T = 2$ s, $g = 9{,}8\\ \\text{m/s}^2$. Uzunlik?",
+       "answer": "$\\approx 1$ m"
+      },
+      {
+       "task": "Uzunlik 4 marta ortsa, davr qanday o‘zgaradi?",
+       "answer": "2 marta ortadi"
+      }
+     ]
+    },
+    {
+     "kind": "truefalse",
+     "title": "To‘g‘ri yoki noto‘g‘ri?",
+     "intro": "",
+     "items": [
+      {
+       "task": "Matematik mayatnik davri yuk massasiga bog‘liq.",
+       "answer": "",
+       "truth": false
+      },
+      {
+       "task": "Prujina bikrligi ortsa, davr kamayadi.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Oyda matematik mayatnik sekinroq tebranadi.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Prujinali mayatnik davri $g$ ga bog‘liq.",
+       "answer": "",
+       "truth": false
+      }
+     ]
+    },
+    {
+     "kind": "life",
+     "title": "Hayotiy masalalar",
+     "intro": "",
+     "items": [
+      {
+       "task": "Mayatnikli soat tog‘ga olib chiqilsa, oldinga ketadimi, orqada qoladimi?",
+       "answer": "Orqada qoladi: $g$ kamayadi, davr ortadi"
+      },
+      {
+       "task": "Yozda metall mayatnik uzayadi. Soat qanday yuradi?",
+       "answer": "Sekinlashadi"
+      },
+      {
+       "task": "Avtomobil ressorlari: yuk ortilganda tebranish davri qanday o‘zgaradi?",
+       "answer": "Ortadi"
+      }
+     ]
+    },
+    {
+     "kind": "find",
+     "title": "Yetishmayotganini toping",
+     "intro": "",
+     "items": [
+      {
+       "task": "$T = 0{,}628$ s, $m = 0{,}5$ kg. $k = ?$",
+       "answer": "50 N/m"
+      },
+      {
+       "task": "$T = 1$ s, $k = 40$ N/m. $m = ?$ ($\\pi^2 \\approx 10$)",
+       "answer": "1 kg"
+      },
+      {
+       "task": "$l = 0{,}4$ m, $T = 1{,}256$ s. $g = ?$",
+       "answer": "10 m/s²"
+      }
+     ]
+    },
+    {
+     "kind": "logic",
+     "title": "Mantiqiy savollar",
+     "intro": "",
+     "items": [
+      {
+       "task": "Vaznsizlikda qaysi mayatnik ishlaydi?",
+       "answer": "Prujinali; matematik mayatnik ishlamaydi"
+      },
+      {
+       "task": "Massa 4 marta, bikrlik ham 4 marta ortdi. Davr?",
+       "answer": "O‘zgarmaydi"
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "q": "Prujinali mayatnik davri",
+     "a": "$2\\pi\\sqrt{m/k}$"
+    },
+    {
+     "q": "Matematik mayatnik davri",
+     "a": "$2\\pi\\sqrt{l/g}$"
+    },
+    {
+     "q": "Guk qonuni",
+     "a": "$F = -kx$"
+    },
+    {
+     "q": "Bikrlik birligi",
+     "a": "N/m"
+    },
+    {
+     "q": "Prujina energiyasi",
+     "a": "$kx^2/2$"
+    },
+    {
+     "q": "Sekund mayatnigi uzunligi",
+     "a": "≈ 1 m"
+    },
+    {
+     "q": "Vaznsizlikda ishlaydi",
+     "a": "Prujinali mayatnik"
+    },
+    {
+     "q": "Davr bog‘liq emas",
+     "a": "Amplitudaga"
+    }
+   ],
+   "terms": [
+    "mayatnik",
+    "prujina",
+    "bikrlik",
+    "davr",
+    "uzunlik",
+    "tebranish",
+    "amplituda",
+    "energiya",
+    "soat",
+    "massa"
+   ],
+   "questions": [
+    {
+     "text": "Prujinali mayatnik davri formulasi?",
+     "options": [
+      "$T = 2\\pi\\sqrt{m/k}$",
+      "$T = 2\\pi\\sqrt{k/m}$",
+      "$T = 2\\pi\\sqrt{l/g}$",
+      "$T = 2\\pi mk$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Matematik mayatnik davri formulasi?",
+     "options": [
+      "$T = 2\\pi\\sqrt{l/g}$",
+      "$T = 2\\pi\\sqrt{g/l}$",
+      "$T = 2\\pi\\sqrt{m/k}$",
+      "$T = 2\\pi lg$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Matematik mayatnik davri nimaga bog‘liq emas?",
+     "options": [
+      "Yuk massasiga",
+      "Ip uzunligiga",
+      "Erkin tushish tezlanishiga",
+      "Sayyoraga"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Ip uzunligi 4 marta ortsa, matematik mayatnik davri…",
+     "options": [
+      "2 marta ortadi",
+      "4 marta ortadi",
+      "2 marta kamayadi",
+      "o‘zgarmaydi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Yuk massasi 9 marta ortsa, prujinali mayatnik davri…",
+     "options": [
+      "3 marta ortadi",
+      "9 marta ortadi",
+      "3 marta kamayadi",
+      "o‘zgarmaydi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Bikrlik 4 marta ortsa, prujinali mayatnik davri…",
+     "options": [
+      "2 marta kamayadi",
+      "2 marta ortadi",
+      "4 marta kamayadi",
+      "o‘zgarmaydi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$m = 0{,}25$ kg, $k = 100$ N/m. Siklik chastota?",
+     "options": [
+      "20 rad/s",
+      "400 rad/s",
+      "25 rad/s",
+      "0,05 rad/s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$l = 10$ m, $g = 10\\ \\text{m/s}^2$. Davr?",
+     "options": [
+      "≈ 6,28 s",
+      "1 s",
+      "≈ 3,14 s",
+      "10 s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$m = 4$ kg, $k = 100$ N/m. Davr?",
+     "options": [
+      "≈ 1,26 s",
+      "≈ 0,2 s",
+      "≈ 31 s",
+      "5 s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Oyda ($g$ taxminan 6 marta kichik) matematik mayatnik davri…",
+     "options": [
+      "≈ 2,45 marta ortadi",
+      "6 marta ortadi",
+      "6 marta kamayadi",
+      "o‘zgarmaydi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Oyda prujinali mayatnik davri…",
+     "options": [
+      "o‘zgarmaydi",
+      "ortadi",
+      "kamayadi",
+      "nolga teng bo‘ladi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Bikrlik birligi?",
+     "options": [
+      "N/m",
+      "N·m",
+      "kg/s",
+      "J"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Guk qonuni?",
+     "options": [
+      "$F = -kx$",
+      "$F = ma$",
+      "$F = \\mu N$",
+      "$F = mg$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$k = 400$ N/m, $A = 0{,}05$ m. Tebranish energiyasi?",
+     "options": [
+      "0,5 J",
+      "10 J",
+      "1 J",
+      "20 J"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$k = 100$ N/m, $A = 0{,}1$ m, $m = 1$ kg. Maksimal tezlik?",
+     "options": [
+      "1 m/s",
+      "10 m/s",
+      "0,1 m/s",
+      "100 m/s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Matematik mayatnik eng pastki nuqtada qaysi energiyaga ega?",
+     "options": [
+      "Maksimal kinetik",
+      "Maksimal potensial",
+      "Nol",
+      "Faqat ichki"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Mayatnik 0,2 m balandlikka ko‘tarilib qo‘yib yuborildi. Pastdagi tezlik? ($g = 10$)",
+     "options": [
+      "2 m/s",
+      "4 m/s",
+      "0,2 m/s",
+      "1 m/s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Matematik mayatnik formulasi qaysi burchaklarda o‘rinli?",
+     "options": [
+      "Kichik burchaklarda",
+      "Faqat $90^\\circ$ da",
+      "Har qanday burchakda",
+      "Faqat $45^\\circ$ da"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Mayatnikli soat issiqda nega orqada qoladi?",
+     "options": [
+      "Mayatnik uzayadi, davr ortadi",
+      "Mayatnik qisqaradi",
+      "Massa ortadi",
+      "$g$ ortadi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Vaznsizlikda matematik mayatnik…",
+     "options": [
+      "tebranmaydi",
+      "tezroq tebranadi",
+      "sekinroq tebranadi",
+      "o‘zgarishsiz tebranadi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Prujinaga osilgan yuk uni 2,5 sm cho‘zdi. Shu tizimning tebranish davri? ($g = 10$)",
+     "options": [
+      "≈ 0,31 s",
+      "≈ 3,1 s",
+      "0,025 s",
+      "≈ 1 s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Mayatnik yordamida $g$ ni topish formulasi?",
+     "options": [
+      "$g = 4\\pi^2 l/T^2$",
+      "$g = 2\\pi l/T$",
+      "$g = T^2/(4\\pi^2 l)$",
+      "$g = l/T$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Matematik mayatnik 1 minutda 30 marta tebrandi. Uzunligi taxminan? ($g \\approx \\pi^2$)",
+     "options": [
+      "1 m",
+      "0,25 m",
+      "4 m",
+      "2 m"
+     ],
+     "answer": 0,
+     "explanation": ""
+    }
+   ]
   }
  }
 }
