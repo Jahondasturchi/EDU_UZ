@@ -1,0 +1,2690 @@
+{
+ "subject": "biologiya",
+ "grade": 10,
+ "language": "uz",
+ "lessons": {
+  "1": {
+   "slides": [
+    {
+     "kind": "title",
+     "title": "Biologiya fan sifatida",
+     "points": [
+      "Biologiya · 10-sinf",
+      "Bakteriyadan ko‘k kitgacha — hayotni nima birlashtiradi?"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "Biologiya nimani o‘rganadi?",
+     "points": [
+      "Bios — hayot, logos — ta’limot: hayot haqidagi fan",
+      "Tirik organizmlarning tuzilishi, hayot faoliyati, ko‘payishi, rivojlanishi va muhit bilan aloqasi",
+      "Atamani 1802-yilda J. B. Lamark va G. Treviranus kiritgan"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "Biologiya fanlari tizimi",
+     "points": [
+      "O‘rganish obyektiga ko‘ra: botanika, zoologiya, mikrobiologiya, mikologiya",
+      "Tuzilish va funksiyaga ko‘ra: anatomiya, fiziologiya, sitologiya, gistologiya",
+      "Umumiy qonuniyatlar: genetika, ekologiya, evolyutsion ta’limot, molekulyar biologiya"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "Hayvonlar",
+       "O‘simliklar",
+       "Zamburug‘lar",
+       "Bir hujayralilar",
+       "Bakteriyalar"
+      ],
+      "values": [
+       1500,
+       350,
+       150,
+       80,
+       10
+      ],
+      "unit": "ming tur",
+      "caption": "Fanga ma’lum turlar soni (taxminan)"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Tiriklikning xossalari",
+     "points": [
+      "Hujayraviy tuzilish, moddalar va energiya almashinuvi",
+      "O‘sish, rivojlanish, ko‘payish, irsiyat va o‘zgaruvchanlik",
+      "Ta’sirlanish, o‘z-o‘zini boshqarish (gomeostaz), moslanish"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "scene",
+      "name": "molecules",
+      "caption": "Tirik tizimda moddalar to‘xtovsiz almashinadi"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Hayotning tuzilish darajalari",
+     "points": [
+      "Molekula → hujayra → to‘qima → organ → organizm",
+      "Populyatsiya-tur → biogeotsenoz (ekotizim) → biosfera",
+      "Har bir daraja o‘z qonuniyatlariga ega"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "Molekula",
+       "Hujayra",
+       "Organizm",
+       "Populyatsiya",
+       "Ekotizim",
+       "Biosfera"
+      ],
+      "values": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "unit": "",
+      "caption": "Tuzilish darajalari oddiydan murakkabga"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Tadqiqot usullari",
+     "points": [
+      "Kuzatish va tavsiflash, taqqoslash",
+      "Tajriba (eksperiment), modellashtirish",
+      "Tarixiy usul; mikroskopiya, sentrifugalash, DNK tahlili"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "2^x",
+        "label": "bakteriyalar soni"
+       }
+      ],
+      "x": [
+       0,
+       8
+      ],
+      "xlabel": "bo‘linishlar",
+      "ylabel": "hujayralar",
+      "caption": "Tajriba natijasi: bakteriyalar har bo‘linishda ikki barobar ko‘payadi"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Biologiyaning ahamiyati",
+     "points": [
+      "Tibbiyot: vaksinalar, antibiotiklar, gen terapiyasi",
+      "Qishloq xo‘jaligi: seleksiya, biotexnologiya",
+      "Tabiatni muhofaza qilish, bionika"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "summary",
+     "title": "Xulosa",
+     "points": [
+      "Biologiya — hayot haqidagi fanlar tizimi",
+      "Tiriklik xossalari: almashinuv, ko‘payish, irsiyat, ta’sirlanish",
+      "Darajalar: molekuladan biosferagacha"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    }
+   ],
+   "worksheet": [
+    {
+     "kind": "match",
+     "title": "Fan va o‘rganish obyekti",
+     "intro": "",
+     "items": [
+      {
+       "task": "Sitologiya",
+       "answer": "Hujayra"
+      },
+      {
+       "task": "Genetika",
+       "answer": "Irsiyat va o‘zgaruvchanlik"
+      },
+      {
+       "task": "Ekologiya",
+       "answer": "Organizm va muhit aloqasi"
+      },
+      {
+       "task": "Mikologiya",
+       "answer": "Zamburug‘lar"
+      }
+     ]
+    },
+    {
+     "kind": "truefalse",
+     "title": "To‘g‘ri yoki noto‘g‘ri?",
+     "intro": "",
+     "items": [
+      {
+       "task": "Barcha tirik organizmlar hujayradan tuzilgan (viruslar bundan mustasno).",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Biosfera — hayotning eng quyi darajasi.",
+       "answer": "",
+       "truth": false
+      },
+      {
+       "task": "Gomeostaz — ichki muhit doimiyligini saqlash.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Botanika hayvonlarni o‘rganadi.",
+       "answer": "",
+       "truth": false
+      }
+     ]
+    },
+    {
+     "kind": "find",
+     "title": "Tartibga keltiring",
+     "intro": "",
+     "items": [
+      {
+       "task": "Organ, hujayra, organizm, to‘qima, molekula — oddiydan murakkabga",
+       "answer": "Molekula, hujayra, to‘qima, organ, organizm"
+      },
+      {
+       "task": "Biosfera, populyatsiya, ekotizim — kichikdan kattaga",
+       "answer": "Populyatsiya, ekotizim, biosfera"
+      }
+     ]
+    },
+    {
+     "kind": "life",
+     "title": "Hayotiy savollar",
+     "intro": "",
+     "items": [
+      {
+       "task": "Kristall o‘sadi, lekin tirik emas. Nega?",
+       "answer": "Moddalar almashinuvi, ko‘payish, irsiyat yo‘q"
+      },
+      {
+       "task": "Biologiya yutuqlaridan kundalik hayotda foydalanilgan uchta misol keltiring.",
+       "answer": "Vaksina, antibiotik, yangi navlar…"
+      },
+      {
+       "task": "Nega virusni «tirik va notirik chegarasida» deyishadi?",
+       "answer": "Hujayrasiz, faqat xo‘jayin hujayrada ko‘payadi"
+      }
+     ]
+    },
+    {
+     "kind": "create",
+     "title": "Mustaqil ijod",
+     "intro": "",
+     "items": [
+      {
+       "task": "O‘zingiz tanlagan organizm misolida hayotning barcha tuzilish darajalarini sxemada ko‘rsating.",
+       "answer": ""
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "q": "Hayot haqidagi fan",
+     "a": "Biologiya"
+    },
+    {
+     "q": "Hujayrani o‘rganadi",
+     "a": "Sitologiya"
+    },
+    {
+     "q": "Irsiyatni o‘rganadi",
+     "a": "Genetika"
+    },
+    {
+     "q": "Ichki muhit doimiyligi",
+     "a": "Gomeostaz"
+    },
+    {
+     "q": "O‘simliklar haqidagi fan",
+     "a": "Botanika"
+    },
+    {
+     "q": "Eng yuqori daraja",
+     "a": "Biosfera"
+    },
+    {
+     "q": "To‘qimalarni o‘rganadi",
+     "a": "Gistologiya"
+    },
+    {
+     "q": "Tajriba",
+     "a": "Eksperiment"
+    }
+   ],
+   "terms": [
+    "biologiya",
+    "hujayra",
+    "genetika",
+    "ekologiya",
+    "organizm",
+    "biosfera",
+    "gomeostaz",
+    "botanika",
+    "zoologiya",
+    "irsiyat"
+   ],
+   "questions": [
+    {
+     "text": "Biologiya nimani o‘rganadi?",
+     "options": [
+      "Hayot va tirik organizmlarni",
+      "Jismlar harakatini",
+      "Moddalar tarkibini",
+      "Yer qobig‘ini"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "«Biologiya» atamasini kim kiritgan?",
+     "options": [
+      "Lamark va Treviranus",
+      "Darvin",
+      "Mendel",
+      "Linney"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Hujayrani o‘rganuvchi fan?",
+     "options": [
+      "Sitologiya",
+      "Gistologiya",
+      "Anatomiya",
+      "Ekologiya"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "To‘qimalarni o‘rganuvchi fan?",
+     "options": [
+      "Gistologiya",
+      "Sitologiya",
+      "Genetika",
+      "Mikologiya"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Irsiyat va o‘zgaruvchanlikni o‘rganuvchi fan?",
+     "options": [
+      "Genetika",
+      "Ekologiya",
+      "Fiziologiya",
+      "Botanika"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Zamburug‘larni o‘rganuvchi fan?",
+     "options": [
+      "Mikologiya",
+      "Mikrobiologiya",
+      "Botanika",
+      "Zoologiya"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Organizm va muhit munosabatini o‘rganuvchi fan?",
+     "options": [
+      "Ekologiya",
+      "Genetika",
+      "Anatomiya",
+      "Sitologiya"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Ichki muhit doimiyligini saqlash?",
+     "options": [
+      "Gomeostaz",
+      "Metabolizm",
+      "Regeneratsiya",
+      "Adaptatsiya"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Hayotning eng yuqori tuzilish darajasi?",
+     "options": [
+      "Biosfera",
+      "Organizm",
+      "Ekotizim",
+      "Populyatsiya"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Hayotning eng quyi tuzilish darajasi?",
+     "options": [
+      "Molekula",
+      "Hujayra",
+      "To‘qima",
+      "Organ"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Tiriklikning xossasi emas?",
+     "options": [
+      "Kristallanish",
+      "Ko‘payish",
+      "Ta’sirlanish",
+      "Moddalar almashinuvi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "To‘g‘ri ketma-ketlik?",
+     "options": [
+      "Hujayra → to‘qima → organ → organizm",
+      "To‘qima → hujayra → organ → organizm",
+      "Organ → to‘qima → hujayra → organizm",
+      "Hujayra → organ → to‘qima → organizm"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Organizmlar funksiyalarini o‘rganuvchi fan?",
+     "options": [
+      "Fiziologiya",
+      "Anatomiya",
+      "Sistematika",
+      "Paleontologiya"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Biologiyaning asosiy tadqiqot usuli bo‘lgan tajriba?",
+     "options": [
+      "Eksperiment",
+      "Kuzatish",
+      "Tavsiflash",
+      "Taqqoslash"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Bir turga mansub, bir hududda yashovchi organizmlar guruhi?",
+     "options": [
+      "Populyatsiya",
+      "Ekotizim",
+      "Biosfera",
+      "To‘qima"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Qazilma organizmlarni o‘rganuvchi fan?",
+     "options": [
+      "Paleontologiya",
+      "Embriologiya",
+      "Etologiya",
+      "Ornitologiya"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Hayvonlar xulq-atvorini o‘rganuvchi fan?",
+     "options": [
+      "Etologiya",
+      "Entomologiya",
+      "Ixtiologiya",
+      "Sitologiya"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Tirik tabiatdagi tuzilmalardan texnikada foydalanishni o‘rganuvchi soha?",
+     "options": [
+      "Bionika",
+      "Biokimyo",
+      "Biofizika",
+      "Biometriya"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Organizmning avlodlarga belgilarini o‘tkazish xossasi?",
+     "options": [
+      "Irsiyat",
+      "O‘zgaruvchanlik",
+      "Ta’sirlanish",
+      "O‘sish"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Fanga ma’lum turlar ichida eng ko‘pi?",
+     "options": [
+      "Hayvonlar (hasharotlar)",
+      "O‘simliklar",
+      "Zamburug‘lar",
+      "Bakteriyalar"
+     ],
+     "answer": 0,
+     "explanation": ""
+    }
+   ]
+  },
+  "3": {
+   "slides": [
+    {
+     "kind": "title",
+     "title": "Tirik organizmlarning kimyoviy tarkibi",
+     "points": [
+      "Biologiya · 10-sinf",
+      "Tanamizning 98 foizi atigi to‘rtta elementdan iborat"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "Kimyoviy elementlar",
+     "points": [
+      "Makroelementlar (98 %): O, C, H, N — organogenlar",
+      "Boshqa makroelementlar: Ca, P, K, S, Na, Cl, Mg, Fe",
+      "Mikroelementlar (0,01 % dan kam): Zn, Cu, I, F, Mn, Co"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "O",
+       "C",
+       "H",
+       "N",
+       "Boshqalar"
+      ],
+      "values": [
+       65,
+       18,
+       10,
+       3,
+       4
+      ],
+      "unit": "%",
+      "caption": "Inson tanasining element tarkibi (massa bo‘yicha)"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Elementlarning ahamiyati",
+     "points": [
+      "Fe — gemoglobin tarkibida, kislorod tashiydi",
+      "Ca — suyak va tish; I — qalqonsimon bez gormonlari",
+      "Mg — xlorofill tarkibida; K, Na — nerv impulsi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "Anorganik moddalar: suv",
+     "points": [
+      "Hujayra massasining 70–80 % i",
+      "Universal erituvchi, reaksiyalar muhiti va ishtirokchisi",
+      "Issiqlik sig‘imi katta: haroratni barqaror saqlaydi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "Meduza",
+       "Miya",
+       "Mushak",
+       "Suyak",
+       "Tish emali"
+      ],
+      "values": [
+       95,
+       85,
+       75,
+       22,
+       10
+      ],
+      "unit": "%",
+      "caption": "Turli to‘qimalardagi suv miqdori"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Mineral tuzlar",
+     "points": [
+      "Ionlar holida: $\\text{K}^+$, $\\text{Na}^+$, $\\text{Ca}^{2+}$, $\\text{Cl}^-$, $\\text{HCO}_3^-$",
+      "Bufer tizimlar pH ni doimiy saqlaydi (qonda 7,4)",
+      "Erimaydigan tuzlar: suyakdagi kalsiy fosfat, chig‘anoqdagi $\\text{CaCO}_3$"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "7.4+0.3*sin(x)*exp(-0.3*x)",
+        "label": "qon pH"
+       }
+      ],
+      "x": [
+       0,
+       12
+      ],
+      "xlabel": "vaqt",
+      "ylabel": "pH",
+      "caption": "Bufer tizimi pH tebranishlarini so‘ndiradi",
+      "y": [
+       7,
+       7.8
+      ]
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Organik moddalar",
+     "points": [
+      "Oqsillar (10–20 %): qurilish, fermentlar",
+      "Uglevodlar (0,2–2 %) va lipidlar (1–5 %): energiya",
+      "Nuklein kislotalar (1–2 %): irsiy axborot; ATF"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "Suv",
+       "Oqsillar",
+       "Lipidlar",
+       "Uglevodlar",
+       "Nuklein k.",
+       "Tuzlar"
+      ],
+      "values": [
+       75,
+       15,
+       3,
+       2,
+       2,
+       1
+      ],
+      "unit": "%",
+      "caption": "Hujayraning o‘rtacha kimyoviy tarkibi"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Monomer va polimer",
+     "points": [
+      "Biopolimerlar monomerlardan tuzilgan",
+      "Oqsil — aminokislotalar, polisaxarid — monosaxaridlar",
+      "Nuklein kislota — nukleotidlar"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "scene",
+      "name": "molecules",
+      "caption": "Kichik molekulalar birikib, yirik polimer hosil qiladi"
+     }
+    },
+    {
+     "kind": "summary",
+     "title": "Xulosa",
+     "points": [
+      "O, C, H, N — asosiy elementlar",
+      "Suv — hujayraning asosiy moddasi",
+      "Organik moddalar: oqsil, uglevod, lipid, nuklein kislota"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    }
+   ],
+   "worksheet": [
+    {
+     "kind": "match",
+     "title": "Element va vazifasi",
+     "intro": "",
+     "items": [
+      {
+       "task": "Fe",
+       "answer": "Gemoglobin"
+      },
+      {
+       "task": "Ca",
+       "answer": "Suyak va tishlar"
+      },
+      {
+       "task": "I",
+       "answer": "Qalqonsimon bez gormoni"
+      },
+      {
+       "task": "Mg",
+       "answer": "Xlorofill"
+      }
+     ]
+    },
+    {
+     "kind": "truefalse",
+     "title": "To‘g‘ri yoki noto‘g‘ri?",
+     "intro": "",
+     "items": [
+      {
+       "task": "Hujayrada eng ko‘p modda — suv.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Yod makroelement hisoblanadi.",
+       "answer": "",
+       "truth": false
+      },
+      {
+       "task": "Oqsillarning monomeri — aminokislotalar.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Suv faqat erituvchi, reaksiyalarda qatnashmaydi.",
+       "answer": "",
+       "truth": false
+      }
+     ]
+    },
+    {
+     "kind": "calc",
+     "title": "Hisoblang",
+     "intro": "",
+     "items": [
+      {
+       "task": "60 kg odam tanasida taxminan qancha kislorod bor (65 %)?",
+       "answer": "39 kg"
+      },
+      {
+       "task": "Hujayra massasining 75 % i suv. 200 g to‘qimada qancha suv?",
+       "answer": "150 g"
+      },
+      {
+       "task": "70 kg odamda uglerod (18 %)?",
+       "answer": "12,6 kg"
+      }
+     ]
+    },
+    {
+     "kind": "life",
+     "title": "Hayotiy savollar",
+     "intro": "",
+     "items": [
+      {
+       "task": "Yod yetishmasa qanday kasallik rivojlanadi?",
+       "answer": "Buqoq (qalqonsimon bez kattalashishi)"
+      },
+      {
+       "task": "Temir yetishmasligi nimaga olib keladi?",
+       "answer": "Kamqonlik (anemiya)"
+      },
+      {
+       "task": "Nega terlash tanani sovitadi?",
+       "answer": "Suv bug‘langanda ko‘p issiqlik oladi"
+      }
+     ]
+    },
+    {
+     "kind": "find",
+     "title": "Guruhlarga ajrating",
+     "intro": "",
+     "items": [
+      {
+       "task": "O, Zn, C, I, N, Cu, H — makro va mikroelementlar",
+       "answer": "Makro: O, C, N, H; mikro: Zn, I, Cu"
+      },
+      {
+       "task": "Suv, oqsil, tuz, yog‘, glyukoza — organik va anorganik",
+       "answer": "Anorganik: suv, tuz; organik: oqsil, yog‘, glyukoza"
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "q": "Organogen elementlar",
+     "a": "O, C, H, N"
+    },
+    {
+     "q": "Hujayraning asosiy moddasi",
+     "a": "Suv"
+    },
+    {
+     "q": "Gemoglobin tarkibidagi metall",
+     "a": "Temir"
+    },
+    {
+     "q": "Xlorofill tarkibidagi metall",
+     "a": "Magniy"
+    },
+    {
+     "q": "Oqsil monomeri",
+     "a": "Aminokislota"
+    },
+    {
+     "q": "Nuklein kislota monomeri",
+     "a": "Nukleotid"
+    },
+    {
+     "q": "Qon pH",
+     "a": "≈ 7,4"
+    },
+    {
+     "q": "Yod yetishmasligi",
+     "a": "Buqoq"
+    }
+   ],
+   "terms": [
+    "element",
+    "suv",
+    "oqsil",
+    "lipid",
+    "uglevod",
+    "monomer",
+    "polimer",
+    "temir",
+    "kalsiy",
+    "bufer"
+   ],
+   "questions": [
+    {
+     "text": "Tirik organizmlarda eng ko‘p uchraydigan to‘rt element?",
+     "options": [
+      "O, C, H, N",
+      "Fe, Ca, K, Na",
+      "C, S, P, Cl",
+      "H, He, Li, Be"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Hujayrada eng ko‘p bo‘lgan modda?",
+     "options": [
+      "Suv",
+      "Oqsil",
+      "Yog‘",
+      "Uglevod"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Gemoglobin tarkibiga kiruvchi element?",
+     "options": [
+      "Temir",
+      "Magniy",
+      "Kalsiy",
+      "Yod"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Xlorofill tarkibiga kiruvchi element?",
+     "options": [
+      "Magniy",
+      "Temir",
+      "Mis",
+      "Rux"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Qalqonsimon bez gormonlari tarkibidagi element?",
+     "options": [
+      "Yod",
+      "Ftor",
+      "Kalsiy",
+      "Natriy"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Suyak to‘qimasida ko‘p bo‘lgan element?",
+     "options": [
+      "Kalsiy",
+      "Kaliy",
+      "Temir",
+      "Oltingugurt"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Mikroelementga misol?",
+     "options": [
+      "Rux",
+      "Kislorod",
+      "Uglerod",
+      "Azot"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Oqsillarning monomeri?",
+     "options": [
+      "Aminokislota",
+      "Glyukoza",
+      "Nukleotid",
+      "Yog‘ kislota"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Nuklein kislotalarning monomeri?",
+     "options": [
+      "Nukleotid",
+      "Aminokislota",
+      "Monosaxarid",
+      "Glitserin"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Hujayra massasining taxminan necha foizi suv?",
+     "options": [
+      "70–80 %",
+      "10–20 %",
+      "40–50 %",
+      "95–99 %"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Qon pH ko‘rsatkichi?",
+     "options": [
+      "≈ 7,4",
+      "≈ 2",
+      "≈ 9",
+      "≈ 5,5"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "pH doimiyligini ta’minlovchi tizimlar?",
+     "options": [
+      "Bufer tizimlar",
+      "Fermentlar",
+      "Gormonlar",
+      "Vitaminlar"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Hujayradagi organik moddalardan eng ko‘pi?",
+     "options": [
+      "Oqsillar",
+      "Uglevodlar",
+      "Lipidlar",
+      "Nuklein kislotalar"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Temir yetishmasligi nimaga olib keladi?",
+     "options": [
+      "Kamqonlik",
+      "Buqoq",
+      "Raxit",
+      "Singa"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Suvning qaysi xossasi tana haroratini barqaror saqlaydi?",
+     "options": [
+      "Katta issiqlik sig‘imi",
+      "Rangsizligi",
+      "Kichik zichligi",
+      "Hidsizligi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Nerv impulsi o‘tkazilishida qaysi ionlar muhim?",
+     "options": [
+      "$\\text{K}^+$ va $\\text{Na}^+$",
+      "$\\text{Fe}^{2+}$",
+      "$\\text{I}^-$",
+      "$\\text{Zn}^{2+}$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Irsiy axborotni saqlovchi modda?",
+     "options": [
+      "Nuklein kislota",
+      "Oqsil",
+      "Lipid",
+      "Uglevod"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Molluska chig‘anog‘ining asosiy moddasi?",
+     "options": [
+      "$\\text{CaCO}_3$",
+      "$\\text{NaCl}$",
+      "$\\text{SiO}_2$",
+      "$\\text{Ca}_3(\\text{PO}_4)_2$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Qaysi organizm tanasida suv eng ko‘p?",
+     "options": [
+      "Meduza",
+      "Odam",
+      "Hasharot",
+      "Daraxt urug‘i"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Biopolimer emas?",
+     "options": [
+      "Glyukoza",
+      "Oqsil",
+      "Kraxmal",
+      "DNK"
+     ],
+     "answer": 0,
+     "explanation": ""
+    }
+   ]
+  },
+  "5": {
+   "slides": [
+    {
+     "kind": "title",
+     "title": "Uglevodlar",
+     "points": [
+      "Biologiya · 10-sinf",
+      "Non, shakar, paxta, qog‘oz — barchasi uglevod"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "Umumiy tavsif",
+     "points": [
+      "Umumiy formulasi $\\text{C}_n(\\text{H}_2\\text{O})_m$",
+      "O‘simlik hujayrasi quruq massasining 70–90 % i, hayvon hujayrasida 1–5 %",
+      "Fotosintez jarayonida hosil bo‘ladi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "O‘simlik hujayrasi",
+       "Hayvon hujayrasi"
+      ],
+      "values": [
+       80,
+       3
+      ],
+      "unit": "%",
+      "caption": "Quruq massadagi uglevodlar ulushi"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Monosaxaridlar",
+     "points": [
+      "Oddiy shakarlar, gidrolizlanmaydi, shirin, suvda eriydi",
+      "Geksozalar $\\text{C}_6\\text{H}_{12}\\text{O}_6$: glyukoza, fruktoza, galaktoza",
+      "Pentozalar: riboza (RNK), dezoksiriboza (DNK)"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "scene",
+      "name": "molecules",
+      "caption": "Glyukoza — hujayraning asosiy «yoqilg‘isi»"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Disaxaridlar",
+     "points": [
+      "Ikki monosaxarid qoldig‘idan iborat, $\\text{C}_{12}\\text{H}_{22}\\text{O}_{11}$",
+      "Saxaroza = glyukoza + fruktoza (lavlagi, shakarqamish)",
+      "Laktoza = glyukoza + galaktoza (sut); maltoza = glyukoza + glyukoza"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "Polisaxaridlar",
+     "points": [
+      "Ko‘p monosaxarid qoldiqlaridan tuzilgan polimerlar, shirin emas",
+      "Kraxmal — o‘simlikda zaxira, glikogen — hayvon va zamburug‘da zaxira",
+      "Sellyuloza — o‘simlik hujayra devori, xitin — hasharotlar qoplami"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "Kartoshka",
+       "Bug‘doy",
+       "Guruch",
+       "Makkajo‘xori"
+      ],
+      "values": [
+       18,
+       65,
+       78,
+       70
+      ],
+      "unit": "%",
+      "caption": "Mahsulotlardagi kraxmal miqdori"
+     }
+    },
+    {
+     "kind": "formula",
+     "title": "Vazifalari",
+     "points": [
+      "Energetik: 1 g uglevod parchalanganda 17,6 kJ energiya",
+      "Qurilish: sellyuloza, xitin; zaxira: kraxmal, glikogen",
+      "Himoya va retseptor vazifalari"
+     ],
+     "formula": "\\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\text{O}_2 \\rightarrow 6\\text{CO}_2 + 6\\text{H}_2\\text{O} + \\text{energiya}",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "Uglevod",
+       "Oqsil",
+       "Yog‘"
+      ],
+      "values": [
+       17.6,
+       17.6,
+       38.9
+      ],
+      "unit": "kJ/g",
+      "caption": "1 g modda parchalanganda ajraladigan energiya"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Qondagi glyukoza",
+     "points": [
+      "Me’yor: 3,3–5,5 mmol/l (0,1 % atrofida)",
+      "Insulin qand miqdorini pasaytiradi, glyukagon oshiradi",
+      "Insulin yetishmasa — qandli diabet"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "4.5+3*exp(-((x-1)^2))",
+        "label": "ovqatdan keyin"
+       },
+       {
+        "fn": "5.5",
+        "label": "me’yorning yuqori chegarasi"
+       }
+      ],
+      "x": [
+       0,
+       5
+      ],
+      "xlabel": "soat",
+      "ylabel": "mmol/l",
+      "caption": "Ovqatdan so‘ng qonda glyukoza ko‘tarilib, yana me’yorga qaytadi",
+      "y": [
+       3,
+       8
+      ]
+     }
+    },
+    {
+     "kind": "summary",
+     "title": "Xulosa",
+     "points": [
+      "Mono-, di- va polisaxaridlar",
+      "Asosiy vazifa — energiya: 17,6 kJ/g",
+      "Kraxmal va glikogen — zaxira, sellyuloza — qurilish"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    }
+   ],
+   "worksheet": [
+    {
+     "kind": "find",
+     "title": "Guruhlarga ajrating",
+     "intro": "",
+     "items": [
+      {
+       "task": "Glyukoza, kraxmal, saxaroza, fruktoza, sellyuloza, laktoza, glikogen, riboza",
+       "answer": "Mono: glyukoza, fruktoza, riboza; di: saxaroza, laktoza; poli: kraxmal, sellyuloza, glikogen"
+      }
+     ]
+    },
+    {
+     "kind": "match",
+     "title": "Uglevod va uchrash joyi",
+     "intro": "",
+     "items": [
+      {
+       "task": "Laktoza",
+       "answer": "Sut"
+      },
+      {
+       "task": "Glikogen",
+       "answer": "Jigar va mushak"
+      },
+      {
+       "task": "Sellyuloza",
+       "answer": "O‘simlik hujayra devori"
+      },
+      {
+       "task": "Xitin",
+       "answer": "Hasharotlar qoplami"
+      }
+     ]
+    },
+    {
+     "kind": "truefalse",
+     "title": "To‘g‘ri yoki noto‘g‘ri?",
+     "intro": "",
+     "items": [
+      {
+       "task": "Kraxmal — hayvonlarning zaxira uglevodi.",
+       "answer": "",
+       "truth": false
+      },
+      {
+       "task": "Riboza RNK tarkibiga kiradi.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Polisaxaridlar shirin ta’mga ega.",
+       "answer": "",
+       "truth": false
+      },
+      {
+       "task": "Saxaroza glyukoza va fruktozadan tashkil topgan.",
+       "answer": "",
+       "truth": true
+      }
+     ]
+    },
+    {
+     "kind": "calc",
+     "title": "Hisoblang",
+     "intro": "1 g uglevod — 17,6 kJ",
+     "items": [
+      {
+       "task": "50 g glyukoza to‘la parchalansa, qancha energiya ajraladi?",
+       "answer": "880 kJ"
+      },
+      {
+       "task": "Glyukozaning molyar massasi?",
+       "answer": "180 g/mol"
+      },
+      {
+       "task": "Kuniga 400 g uglevod iste’mol qilinsa, undan qancha energiya olinadi?",
+       "answer": "7040 kJ"
+      }
+     ]
+    },
+    {
+     "kind": "life",
+     "title": "Hayotiy savollar",
+     "intro": "",
+     "items": [
+      {
+       "task": "Nonni uzoq chaynasa, nega shirin ta’m paydo bo‘ladi?",
+       "answer": "So‘lak fermenti kraxmalni shakarga parchalaydi"
+      },
+      {
+       "task": "Sportchilar musobaqa oldidan nega uglevodli ovqat yeydi?",
+       "answer": "Glikogen zaxirasini to‘ldirish, tez energiya uchun"
+      },
+      {
+       "task": "Odam nega sellyulozani hazm qila olmaydi?",
+       "answer": "Sellyulozani parchalovchi ferment yo‘q"
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "q": "Uzum shakari",
+     "a": "Glyukoza"
+    },
+    {
+     "q": "Meva shakari",
+     "a": "Fruktoza"
+    },
+    {
+     "q": "Sut shakari",
+     "a": "Laktoza"
+    },
+    {
+     "q": "O‘simlik zaxira uglevodi",
+     "a": "Kraxmal"
+    },
+    {
+     "q": "Hayvon zaxira uglevodi",
+     "a": "Glikogen"
+    },
+    {
+     "q": "Hujayra devori moddasi",
+     "a": "Sellyuloza"
+    },
+    {
+     "q": "1 g uglevod energiyasi",
+     "a": "17,6 kJ"
+    },
+    {
+     "q": "Qandni pasaytiruvchi gormon",
+     "a": "Insulin"
+    }
+   ],
+   "terms": [
+    "uglevod",
+    "glyukoza",
+    "fruktoza",
+    "kraxmal",
+    "glikogen",
+    "saxaroza",
+    "laktoza",
+    "xitin",
+    "riboza",
+    "insulin"
+   ],
+   "questions": [
+    {
+     "text": "Monosaxaridga misol?",
+     "options": [
+      "Glyukoza",
+      "Saxaroza",
+      "Kraxmal",
+      "Sellyuloza"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Disaxaridga misol?",
+     "options": [
+      "Saxaroza",
+      "Fruktoza",
+      "Glikogen",
+      "Riboza"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Polisaxaridga misol?",
+     "options": [
+      "Kraxmal",
+      "Glyukoza",
+      "Laktoza",
+      "Maltoza"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "O‘simliklarning zaxira uglevodi?",
+     "options": [
+      "Kraxmal",
+      "Glikogen",
+      "Xitin",
+      "Laktoza"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Hayvonlarning zaxira uglevodi?",
+     "options": [
+      "Glikogen",
+      "Kraxmal",
+      "Sellyuloza",
+      "Saxaroza"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "O‘simlik hujayra devorining asosiy moddasi?",
+     "options": [
+      "Sellyuloza",
+      "Xitin",
+      "Glikogen",
+      "Kraxmal"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Hasharotlar tashqi qoplami moddasi?",
+     "options": [
+      "Xitin",
+      "Sellyuloza",
+      "Keratin",
+      "Kraxmal"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "1 g uglevod parchalanganda qancha energiya ajraladi?",
+     "options": [
+      "17,6 kJ",
+      "38,9 kJ",
+      "4,2 kJ",
+      "100 kJ"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Glyukozaning formulasi?",
+     "options": [
+      "$\\text{C}_6\\text{H}_{12}\\text{O}_6$",
+      "$\\text{C}_{12}\\text{H}_{22}\\text{O}_{11}$",
+      "$\\text{C}_5\\text{H}_{10}\\text{O}_5$",
+      "$\\text{C}_2\\text{H}_5\\text{OH}$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "RNK tarkibidagi uglevod?",
+     "options": [
+      "Riboza",
+      "Dezoksiriboza",
+      "Glyukoza",
+      "Fruktoza"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "DNK tarkibidagi uglevod?",
+     "options": [
+      "Dezoksiriboza",
+      "Riboza",
+      "Galaktoza",
+      "Maltoza"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Saxaroza qaysi monosaxaridlardan iborat?",
+     "options": [
+      "Glyukoza va fruktoza",
+      "Glyukoza va galaktoza",
+      "Ikki glyukoza",
+      "Fruktoza va galaktoza"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Sut shakari?",
+     "options": [
+      "Laktoza",
+      "Maltoza",
+      "Saxaroza",
+      "Fruktoza"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Qondagi glyukozani pasaytiruvchi gormon?",
+     "options": [
+      "Insulin",
+      "Glyukagon",
+      "Adrenalin",
+      "Tiroksin"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Uglevodlar qaysi jarayonda hosil bo‘ladi?",
+     "options": [
+      "Fotosintez",
+      "Nafas olish",
+      "Bijg‘ish",
+      "Transkripsiya"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Glikogen asosan qayerda to‘planadi?",
+     "options": [
+      "Jigar va mushaklarda",
+      "Suyaklarda",
+      "Terida",
+      "Qonda"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Kraxmalning monomeri?",
+     "options": [
+      "Glyukoza",
+      "Fruktoza",
+      "Aminokislota",
+      "Riboza"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Uglevodlarning asosiy vazifasi?",
+     "options": [
+      "Energetik",
+      "Katalitik",
+      "Irsiy axborot saqlash",
+      "Transport"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Insulin yetishmasa qaysi kasallik rivojlanadi?",
+     "options": [
+      "Qandli diabet",
+      "Buqoq",
+      "Raxit",
+      "Kamqonlik"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Qaysi uglevod suvda erimaydi?",
+     "options": [
+      "Sellyuloza",
+      "Glyukoza",
+      "Fruktoza",
+      "Saxaroza"
+     ],
+     "answer": 0,
+     "explanation": ""
+    }
+   ]
+  },
+  "6": {
+   "slides": [
+    {
+     "kind": "title",
+     "title": "Lipidlar",
+     "points": [
+      "Biologiya · 10-sinf",
+      "Tuya o‘rkachida suv emas, yog‘ saqlaydi. Nega?"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "Umumiy tavsif",
+     "points": [
+      "Suvda erimaydigan (gidrofob), organik erituvchilarda eriydigan moddalar",
+      "Yog‘lar — glitserin va uch yog‘ kislotasi qoldig‘idan iborat (triglitseridlar)",
+      "Hujayrada 1–5 %, yog‘ to‘qimasida 90 % gacha"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "scene",
+      "name": "molecules",
+      "caption": "Yog‘ molekulalari suvdan qochadi va tomchi hosil qiladi"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Lipidlar turlari",
+     "points": [
+      "Yog‘lar: qattiq (hayvon, to‘yingan kislotalar) va suyuq (o‘simlik moylari, to‘yinmagan)",
+      "Fosfolipidlar — hujayra membranasi asosi",
+      "Steroidlar: xolesterin, jinsiy gormonlar, D vitamini; mumlar"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "Kungaboqar",
+       "Yong‘oq",
+       "Pista",
+       "Soya",
+       "Bug‘doy"
+      ],
+      "values": [
+       50,
+       65,
+       55,
+       20,
+       2
+      ],
+      "unit": "%",
+      "caption": "Urug‘lardagi yog‘ miqdori"
+     }
+    },
+    {
+     "kind": "formula",
+     "title": "Energetik vazifa",
+     "points": [
+      "1 g yog‘ parchalanganda 38,9 kJ energiya — uglevoddan 2 barobar ko‘p",
+      "1 g yog‘ oksidlanganda taxminan 1,1 g suv hosil bo‘ladi",
+      "Shuning uchun tuya va qishda uxlovchi hayvonlar yog‘ to‘playdi"
+     ],
+     "formula": "1\\ \\text{g yog‘} \\rightarrow 38{,}9\\ \\text{kJ} + 1{,}1\\ \\text{g suv}",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "Uglevod",
+       "Oqsil",
+       "Yog‘"
+      ],
+      "values": [
+       17.6,
+       17.6,
+       38.9
+      ],
+      "unit": "kJ/g",
+      "caption": "Yog‘ — eng «quvvatli» zaxira"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Qurilish vazifasi: membrana",
+     "points": [
+      "Fosfolipid molekulasining gidrofil «boshi» va gidrofob «dumlari» bor",
+      "Suvda ikki qavat (bilipid qatlam) hosil qiladi",
+      "Barcha hujayra membranalarining asosi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "Boshqa vazifalari",
+     "points": [
+      "Himoya va issiqlik izolyatsiyasi: teri osti yog‘i (kit, tyulen)",
+      "Boshqaruv: steroid gormonlar",
+      "Suv qochirish: qushlar pati, barg yuzasidagi mum; A, D, E, K vitaminlarini eritadi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "20+17*exp(-0.5*x)",
+        "label": "yog‘ qatlamisiz"
+       },
+       {
+        "fn": "20+17*exp(-0.1*x)",
+        "label": "yog‘ qatlami bilan"
+       }
+      ],
+      "x": [
+       0,
+       10
+      ],
+      "xlabel": "vaqt",
+      "ylabel": "°C",
+      "caption": "Yog‘ qatlami tananing sovishini sekinlashtiradi"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Salomatlik",
+     "points": [
+      "Ortiqcha to‘yingan yog‘ va xolesterin — tomir kasalliklari xavfi",
+      "O‘simlik moylari va baliq yog‘idagi to‘yinmagan kislotalar foydali",
+      "Kunlik me’yor: taxminan 70–100 g"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "summary",
+     "title": "Xulosa",
+     "points": [
+      "Lipidlar gidrofob",
+      "Energiya: 38,9 kJ/g",
+      "Fosfolipidlar — membrana asosi; steroidlar — gormonlar"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    }
+   ],
+   "worksheet": [
+    {
+     "kind": "match",
+     "title": "Lipid va vazifasi",
+     "intro": "",
+     "items": [
+      {
+       "task": "Fosfolipid",
+       "answer": "Membrana asosi"
+      },
+      {
+       "task": "Teri osti yog‘i",
+       "answer": "Issiqlik izolyatsiyasi"
+      },
+      {
+       "task": "Steroid",
+       "answer": "Gormon"
+      },
+      {
+       "task": "Mum",
+       "answer": "Suv qochirish"
+      }
+     ]
+    },
+    {
+     "kind": "truefalse",
+     "title": "To‘g‘ri yoki noto‘g‘ri?",
+     "intro": "",
+     "items": [
+      {
+       "task": "Lipidlar suvda yaxshi eriydi.",
+       "answer": "",
+       "truth": false
+      },
+      {
+       "task": "1 g yog‘ 1 g uglevoddan ko‘p energiya beradi.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "O‘simlik moylari to‘yinmagan yog‘ kislotalariga boy.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Xolesterin uglevodlarga kiradi.",
+       "answer": "",
+       "truth": false
+      }
+     ]
+    },
+    {
+     "kind": "calc",
+     "title": "Hisoblang",
+     "intro": "1 g yog‘ — 38,9 kJ va ≈ 1,1 g suv",
+     "items": [
+      {
+       "task": "20 g yog‘ to‘la parchalansa, qancha energiya ajraladi?",
+       "answer": "778 kJ"
+      },
+      {
+       "task": "Tuya o‘rkachidagi 40 kg yog‘ oksidlansa, qancha suv hosil bo‘ladi?",
+       "answer": "≈ 44 kg"
+      },
+      {
+       "task": "389 kJ energiya olish uchun qancha yog‘ kerak?",
+       "answer": "10 g"
+      }
+     ]
+    },
+    {
+     "kind": "life",
+     "title": "Hayotiy savollar",
+     "intro": "",
+     "items": [
+      {
+       "task": "Nega o‘rdak suvda ho‘l bo‘lmaydi?",
+       "answer": "Patlari yog‘ bezi moyi bilan qoplangan"
+      },
+      {
+       "task": "Ayiq qishki uyquda nima hisobiga yashaydi?",
+       "answer": "To‘plangan yog‘ zaxirasi"
+      },
+      {
+       "task": "Nega A va D vitaminlarni yog‘li ovqat bilan qabul qilish tavsiya etiladi?",
+       "answer": "Ular yog‘da eriydi"
+      }
+     ]
+    },
+    {
+     "kind": "logic",
+     "title": "Mantiqiy savollar",
+     "intro": "",
+     "items": [
+      {
+       "task": "Nega shimol hayvonlarida yog‘ qatlami qalin?",
+       "answer": "Issiqlikni saqlaydi va energiya zaxirasi"
+      },
+      {
+       "task": "Nega zaxira uchun uglevoddan ko‘ra yog‘ qulay?",
+       "answer": "Massa birligiga ikki barobar ko‘p energiya"
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "q": "1 g yog‘ energiyasi",
+     "a": "38,9 kJ"
+    },
+    {
+     "q": "Yog‘ tarkibi",
+     "a": "Glitserin + yog‘ kislotalari"
+    },
+    {
+     "q": "Membrana asosi",
+     "a": "Fosfolipidlar"
+    },
+    {
+     "q": "Suvdan qo‘rqadigan",
+     "a": "Gidrofob"
+    },
+    {
+     "q": "Suvni sevuvchi",
+     "a": "Gidrofil"
+    },
+    {
+     "q": "Steroidga misol",
+     "a": "Xolesterin"
+    },
+    {
+     "q": "Yog‘da eriydigan vitaminlar",
+     "a": "A, D, E, K"
+    },
+    {
+     "q": "Suyuq yog‘lar manbai",
+     "a": "O‘simliklar"
+    }
+   ],
+   "terms": [
+    "lipid",
+    "glitserin",
+    "fosfolipid",
+    "xolesterin",
+    "steroid",
+    "membrana",
+    "gidrofob",
+    "energiya",
+    "mum",
+    "vitamin"
+   ],
+   "questions": [
+    {
+     "text": "Lipidlarning umumiy xossasi?",
+     "options": [
+      "Suvda erimaydi",
+      "Suvda yaxshi eriydi",
+      "Shirin ta’mli",
+      "Polimer"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Yog‘ molekulasi nimalardan tuzilgan?",
+     "options": [
+      "Glitserin va yog‘ kislotalari",
+      "Aminokislotalar",
+      "Glyukoza qoldiqlari",
+      "Nukleotidlar"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "1 g yog‘ parchalanganda qancha energiya ajraladi?",
+     "options": [
+      "38,9 kJ",
+      "17,6 kJ",
+      "4,2 kJ",
+      "50 kJ"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Hujayra membranasining asosini nima tashkil qiladi?",
+     "options": [
+      "Fosfolipidlar",
+      "Triglitseridlar",
+      "Mumlar",
+      "Kraxmal"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Steroidlarga misol?",
+     "options": [
+      "Xolesterin",
+      "Kraxmal",
+      "Glitserin",
+      "Insulin"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Suvni yoqtirmaydigan moddalar?",
+     "options": [
+      "Gidrofob",
+      "Gidrofil",
+      "Amfoter",
+      "Polyar"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Yog‘da eriydigan vitaminlar?",
+     "options": [
+      "A, D, E, K",
+      "B va C",
+      "faqat C",
+      "B guruhi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Teri osti yog‘ qatlamining asosiy vazifasi?",
+     "options": [
+      "Issiqlik izolyatsiyasi va zaxira",
+      "Katalitik",
+      "Irsiy axborot",
+      "Kislorod tashish"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Tuya o‘rkachidagi yog‘ nima manbai?",
+     "options": [
+      "Energiya va suv",
+      "Faqat oqsil",
+      "Kislorod",
+      "Mineral tuzlar"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Suyuq yog‘lar asosan qaysi kislotalardan iborat?",
+     "options": [
+      "To‘yinmagan yog‘ kislotalari",
+      "To‘yingan yog‘ kislotalari",
+      "Aminokislotalar",
+      "Nuklein kislotalar"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Qattiq yog‘lar ko‘proq qayerda uchraydi?",
+     "options": [
+      "Hayvonlarda",
+      "O‘simlik urug‘larida",
+      "Bakteriyalarda",
+      "Suv o‘tlarida"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Barg yuzasini qoplab, suv bug‘lanishini kamaytiruvchi lipid?",
+     "options": [
+      "Mum",
+      "Fosfolipid",
+      "Xolesterin",
+      "Triglitserid"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Fosfolipidning gidrofil qismi?",
+     "options": [
+      "«Boshi»",
+      "«Dumlari»",
+      "Butun molekula",
+      "Hech qaysi qismi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Membranada fosfolipidlar necha qavat hosil qiladi?",
+     "options": [
+      "Ikki",
+      "Bir",
+      "Uch",
+      "To‘rt"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Jinsiy gormonlar qaysi lipidlarga kiradi?",
+     "options": [
+      "Steroidlar",
+      "Mumlar",
+      "Fosfolipidlar",
+      "Triglitseridlar"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "1 g yog‘ oksidlanganda taxminan qancha suv hosil bo‘ladi?",
+     "options": [
+      "1,1 g",
+      "0,1 g",
+      "5 g",
+      "10 g"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Yog‘ uglevodga nisbatan necha marta ko‘p energiya beradi?",
+     "options": [
+      "Taxminan 2 marta",
+      "10 marta",
+      "Bir xil",
+      "0,5 marta"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Lipidlar qaysi erituvchida eriydi?",
+     "options": [
+      "Benzin, efir",
+      "Suv",
+      "Tuz eritmasi",
+      "Kislota eritmasi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Ortiqcha xolesterin nimaga olib kelishi mumkin?",
+     "options": [
+      "Tomir kasalliklariga",
+      "Buqoqqa",
+      "Raxitga",
+      "Kamqonlikka"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Qushlar patini suvdan himoya qiluvchi modda?",
+     "options": [
+      "Yog‘ bezi moyi",
+      "Keratin",
+      "Xitin",
+      "Sellyuloza"
+     ],
+     "answer": 0,
+     "explanation": ""
+    }
+   ]
+  },
+  "7": {
+   "slides": [
+    {
+     "kind": "title",
+     "title": "Oqsillar",
+     "points": [
+      "Biologiya · 10-sinf",
+      "Soch, tirnoq, mushak, ferment, antitana — barchasi oqsil"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "Oqsil nima?",
+     "points": [
+      "Aminokislota qoldiqlaridan tuzilgan biopolimerlar",
+      "Tarkibi: C, H, O, N, ko‘pincha S",
+      "Hujayra quruq massasining 50–80 % i"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "Oqsillar",
+       "Lipidlar",
+       "Uglevodlar",
+       "Nuklein k.",
+       "Boshqa"
+      ],
+      "values": [
+       60,
+       15,
+       10,
+       8,
+       7
+      ],
+      "unit": "%",
+      "caption": "Hayvon hujayrasi quruq massasi tarkibi (taxminan)"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Aminokislotalar",
+     "points": [
+      "Oqsillar tarkibida 20 xil aminokislota uchraydi",
+      "Har birida aminoguruh $-\\text{NH}_2$, karboksil $-\\text{COOH}$ va radikal R bor",
+      "Almashtirib bo‘lmaydigan aminokislotalar faqat ovqat bilan olinadi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "scene",
+      "name": "molecules",
+      "caption": "Aminokislotalar zanjirga ulanib oqsil hosil qiladi"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Peptid bog‘",
+     "points": [
+      "Bir aminokislotaning $-\\text{COOH}$ va ikkinchisining $-\\text{NH}_2$ guruhi orasida hosil bo‘ladi",
+      "Bunda suv molekulasi ajraladi",
+      "$n$ ta aminokislotadan $n - 1$ ta peptid bog‘"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "x-1",
+        "label": "peptid bog‘lar soni"
+       }
+      ],
+      "x": [
+       2,
+       20
+      ],
+      "xlabel": "aminokislotalar",
+      "ylabel": "bog‘lar",
+      "caption": "Aminokislotalar soni ortsa, peptid bog‘lar ham shuncha ortadi"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Oqsilning tuzilish darajalari",
+     "points": [
+      "Birlamchi: aminokislotalar ketma-ketligi (peptid bog‘)",
+      "Ikkilamchi: spiral yoki qatlam (vodorod bog‘lar)",
+      "Uchlamchi: globula; to‘rtlamchi: bir necha zanjir birikmasi (gemoglobin)"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "sin(3*x)",
+        "label": "α-spiral proyeksiyasi"
+       }
+      ],
+      "x": [
+       0,
+       12.57
+      ],
+      "xlabel": "",
+      "ylabel": "",
+      "caption": "Ikkilamchi tuzilish: zanjir spiral bo‘lib o‘raladi"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Denaturatsiya",
+     "points": [
+      "Oqsil tabiiy tuzilishining buzilishi: harorat, kislota, ishqor, og‘ir metallar ta’sirida",
+      "Birlamchi tuzilish saqlansa, qaytar bo‘lishi mumkin (renaturatsiya)",
+      "Tuxum pishirilganda oqsil qaytmas denaturatsiyaga uchraydi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "exp(-((x-37)^2)/60)",
+        "label": "ferment faolligi"
+       }
+      ],
+      "x": [
+       10,
+       60
+      ],
+      "xlabel": "°C",
+      "ylabel": "faollik",
+      "caption": "Ferment 37 °C atrofida eng faol, qizdirilganda denaturatsiyalanadi"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Vazifalari",
+     "points": [
+      "Katalitik: fermentlar; qurilish: kollagen, keratin",
+      "Transport: gemoglobin; himoya: antitanalar",
+      "Boshqaruv: insulin; harakat: aktin, miozin; energetik: 17,6 kJ/g"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "summary",
+     "title": "Xulosa",
+     "points": [
+      "Oqsil — aminokislotalar polimeri, 20 xil aminokislota",
+      "To‘rt tuzilish darajasi",
+      "Asosiy vazifalar: katalitik, qurilish, transport, himoya"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    }
+   ],
+   "worksheet": [
+    {
+     "kind": "match",
+     "title": "Oqsil va vazifasi",
+     "intro": "",
+     "items": [
+      {
+       "task": "Gemoglobin",
+       "answer": "Kislorod tashish"
+      },
+      {
+       "task": "Insulin",
+       "answer": "Qandni boshqarish"
+      },
+      {
+       "task": "Keratin",
+       "answer": "Soch va tirnoq"
+      },
+      {
+       "task": "Pepsin",
+       "answer": "Ferment (hazm)"
+      }
+     ]
+    },
+    {
+     "kind": "truefalse",
+     "title": "To‘g‘ri yoki noto‘g‘ri?",
+     "intro": "",
+     "items": [
+      {
+       "task": "Oqsillar tarkibida 20 xil aminokislota uchraydi.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Birlamchi tuzilish vodorod bog‘lar bilan ushlab turiladi.",
+       "answer": "",
+       "truth": false
+      },
+      {
+       "task": "Tuxum pishirilganda oqsil denaturatsiyaga uchraydi.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Barcha fermentlar uglevoddir.",
+       "answer": "",
+       "truth": false
+      }
+     ]
+    },
+    {
+     "kind": "calc",
+     "title": "Hisoblang",
+     "intro": "",
+     "items": [
+      {
+       "task": "51 ta aminokislotali insulin zanjirlarida (bitta zanjir deb olsak) peptid bog‘lar soni?",
+       "answer": "50"
+      },
+      {
+       "task": "100 ta aminokislotadan oqsil hosil bo‘lganda nechta suv molekulasi ajraladi?",
+       "answer": "99"
+      },
+      {
+       "task": "Aminokislotaning o‘rtacha massasi 110. 300 ta aminokislotali oqsil massasi taxminan?",
+       "answer": "33 000"
+      }
+     ]
+    },
+    {
+     "kind": "find",
+     "title": "Tuzilish darajasini aniqlang",
+     "intro": "",
+     "items": [
+      {
+       "task": "Aminokislotalar ketma-ketligi",
+       "answer": "Birlamchi"
+      },
+      {
+       "task": "α-spiral",
+       "answer": "Ikkilamchi"
+      },
+      {
+       "task": "Globula",
+       "answer": "Uchlamchi"
+      },
+      {
+       "task": "Gemoglobinning 4 zanjiri",
+       "answer": "To‘rtlamchi"
+      }
+     ]
+    },
+    {
+     "kind": "life",
+     "title": "Hayotiy savollar",
+     "intro": "",
+     "items": [
+      {
+       "task": "Yuqori haroratda (41 °C dan ortiq) isitma nega xavfli?",
+       "answer": "Oqsillar, fermentlar denaturatsiyalanadi"
+      },
+      {
+       "task": "Nega o‘sayotgan bolaga oqsilli ovqat ko‘proq kerak?",
+       "answer": "Oqsil — qurilish materiali"
+      },
+      {
+       "task": "Qaysi mahsulotlar oqsilga boy?",
+       "answer": "Go‘sht, baliq, tuxum, sut, dukkaklilar"
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "q": "Oqsil monomeri",
+     "a": "Aminokislota"
+    },
+    {
+     "q": "Aminokislotalar turi",
+     "a": "20 ta"
+    },
+    {
+     "q": "Aminokislotalar orasidagi bog‘",
+     "a": "Peptid bog‘"
+    },
+    {
+     "q": "Tuzilish buzilishi",
+     "a": "Denaturatsiya"
+    },
+    {
+     "q": "Biologik katalizator",
+     "a": "Ferment"
+    },
+    {
+     "q": "Kislorod tashuvchi oqsil",
+     "a": "Gemoglobin"
+    },
+    {
+     "q": "Himoya oqsillari",
+     "a": "Antitanalar"
+    },
+    {
+     "q": "Globula",
+     "a": "Uchlamchi tuzilish"
+    }
+   ],
+   "terms": [
+    "oqsil",
+    "aminokislota",
+    "peptid",
+    "ferment",
+    "gemoglobin",
+    "denaturatsiya",
+    "globula",
+    "spiral",
+    "keratin",
+    "kollagen"
+   ],
+   "questions": [
+    {
+     "text": "Oqsillarning monomeri?",
+     "options": [
+      "Aminokislota",
+      "Nukleotid",
+      "Glyukoza",
+      "Glitserin"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Oqsillar tarkibida necha xil aminokislota uchraydi?",
+     "options": [
+      "20",
+      "4",
+      "64",
+      "10"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Aminokislotalar orasidagi bog‘?",
+     "options": [
+      "Peptid",
+      "Vodorod",
+      "Ion",
+      "Glikozid"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Oqsilning birlamchi tuzilishi?",
+     "options": [
+      "Aminokislotalar ketma-ketligi",
+      "Spiral",
+      "Globula",
+      "Bir necha zanjir birikmasi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Ikkilamchi tuzilishni qaysi bog‘lar ushlab turadi?",
+     "options": [
+      "Vodorod bog‘lar",
+      "Peptid bog‘lar",
+      "Ion bog‘lar",
+      "Metall bog‘lar"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Globula oqsilning qaysi tuzilishi?",
+     "options": [
+      "Uchlamchi",
+      "Birlamchi",
+      "Ikkilamchi",
+      "To‘rtlamchi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "To‘rtlamchi tuzilishga ega oqsil?",
+     "options": [
+      "Gemoglobin",
+      "Mioglobin",
+      "Lizotsim",
+      "Ribonukleaza"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Oqsil tabiiy tuzilishining buzilishi?",
+     "options": [
+      "Denaturatsiya",
+      "Renaturatsiya",
+      "Replikatsiya",
+      "Translyatsiya"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Biologik katalizatorlar?",
+     "options": [
+      "Fermentlar",
+      "Gormonlar",
+      "Vitaminlar",
+      "Antitanalar"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Kislorod tashuvchi oqsil?",
+     "options": [
+      "Gemoglobin",
+      "Kollagen",
+      "Keratin",
+      "Aktin"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Soch va tirnoq oqsili?",
+     "options": [
+      "Keratin",
+      "Kollagen",
+      "Miozin",
+      "Albumin"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Himoya vazifasini bajaruvchi oqsillar?",
+     "options": [
+      "Antitanalar",
+      "Fermentlar",
+      "Aktin va miozin",
+      "Kollagen"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Mushak qisqarishini ta’minlovchi oqsillar?",
+     "options": [
+      "Aktin va miozin",
+      "Keratin va kollagen",
+      "Insulin va glyukagon",
+      "Gemoglobin va mioglobin"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "1 g oqsil parchalanganda qancha energiya ajraladi?",
+     "options": [
+      "17,6 kJ",
+      "38,9 kJ",
+      "4,2 kJ",
+      "25 kJ"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Aminokislotada qaysi funksional guruhlar bor?",
+     "options": [
+      "$-\\text{NH}_2$ va $-\\text{COOH}$",
+      "$-\\text{OH}$ va $-\\text{CHO}$",
+      "faqat $-\\text{COOH}$",
+      "$-\\text{NO}_2$ va $-\\text{OH}$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "50 ta aminokislotadan iborat zanjirda nechta peptid bog‘ bor?",
+     "options": [
+      "49",
+      "50",
+      "51",
+      "25"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Oqsil tarkibida uglevodlarda bo‘lmagan qaysi element doimo bor?",
+     "options": [
+      "Azot",
+      "Uglerod",
+      "Kislorod",
+      "Vodorod"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Organizmda sintezlanmaydigan aminokislotalar?",
+     "options": [
+      "Almashtirib bo‘lmaydigan",
+      "Almashtiriladigan",
+      "Nordon",
+      "Siklik"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Qandni boshqaruvchi oqsil gormon?",
+     "options": [
+      "Insulin",
+      "Pepsin",
+      "Kollagen",
+      "Tripsin"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Denaturatsiyada odatda qaysi tuzilish saqlanib qoladi?",
+     "options": [
+      "Birlamchi",
+      "Uchlamchi",
+      "To‘rtlamchi",
+      "Ikkilamchi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    }
+   ]
+  }
+ }
+}
