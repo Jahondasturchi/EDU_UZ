@@ -8869,6 +8869,3308 @@
      "explanation": ""
     }
    ]
+  },
+  "21": {
+   "slides": [
+    {
+     "kind": "title",
+     "title": "Mexanik to‘lqinlar",
+     "points": [
+      "Fizika · 10-sinf",
+      "Suvga tosh tashlansa, to‘lqin tarqaladi. Suvning o‘zi ham oqib ketadimi?"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "To‘lqin nima?",
+     "points": [
+      "Tebranishlarning muhitda vaqt o‘tishi bilan tarqalishi",
+      "To‘lqin modda emas, energiya ko‘chiradi",
+      "Mexanik to‘lqin tarqalishi uchun elastik muhit kerak"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "scene",
+      "name": "wave",
+      "caption": "Zarralar joyida tebranadi, to‘lqin esa oldinga siljiydi"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Ko‘ndalang va bo‘ylama to‘lqinlar",
+     "points": [
+      "Ko‘ndalang: zarralar tarqalish yo‘nalishiga tik tebranadi (arqon, tor)",
+      "Bo‘ylama: zarralar tarqalish yo‘nalishi bo‘ylab tebranadi (tovush, prujina)",
+      "Ko‘ndalang to‘lqin faqat qattiq jismlarda, bo‘ylama — barcha muhitlarda tarqaladi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "sin(x)",
+        "label": "ko‘ndalang to‘lqin shakli"
+       }
+      ],
+      "x": [
+       0,
+       12.57
+      ],
+      "xlabel": "x",
+      "ylabel": "y",
+      "caption": "Do‘nglik va botiqliklar almashinadi"
+     }
+    },
+    {
+     "kind": "formula",
+     "title": "To‘lqin uzunligi va tezligi",
+     "points": [
+      "To‘lqin uzunligi $\\lambda$ — bir davrda bosib o‘tilgan masofa",
+      "Qo‘shni ikki do‘nglik orasidagi masofa",
+      "Tezlik muhitga bog‘liq, chastota — manbaga"
+     ],
+     "formula": "v = \\dfrac{\\lambda}{T} = \\lambda\\nu",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "sin(x)",
+        "label": "λ = 6,28"
+       },
+       {
+        "fn": "sin(2*x)",
+        "label": "λ = 3,14: chastota 2 marta katta"
+       }
+      ],
+      "x": [
+       0,
+       12.57
+      ],
+      "xlabel": "x, m",
+      "ylabel": "y",
+      "caption": "Bir xil tezlikda chastota ortsa, to‘lqin uzunligi qisqaradi"
+     }
+    },
+    {
+     "kind": "formula",
+     "title": "Yuguruvchi to‘lqin tenglamasi",
+     "points": [
+      "Har bir nuqta manbadan $x/v$ vaqt kechikib tebranadi",
+      "$k = 2\\pi/\\lambda$ — to‘lqin soni",
+      "Tenglama ham vaqtga, ham koordinataga bog‘liq"
+     ],
+     "formula": "y = A\\sin(\\omega t - kx)",
+     "note": "",
+     "visual": {
+      "type": "surface",
+      "fn": "sin(x-y)",
+      "range": [
+       0,
+       6.28
+      ],
+      "caption": "To‘lqinning koordinata (x) va vaqt (y) bo‘yicha manzarasi"
+     }
+    },
+    {
+     "kind": "example",
+     "title": "Masala",
+     "points": [
+      "Qayiq to‘lqinda 10 s da 5 marta tebrandi, qo‘shni do‘ngliklar orasi 3 m",
+      "$T = 2$ s, $\\lambda = 3$ m",
+      "$v = \\lambda/T = 1{,}5$ m/s"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "Havo",
+       "Suv",
+       "Po‘lat"
+      ],
+      "values": [
+       340,
+       1500,
+       5000
+      ],
+      "unit": "m/s",
+      "caption": "Tovush to‘lqinining turli muhitlardagi tezligi"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "To‘lqin hodisalari",
+     "points": [
+      "Qaytish: to‘siqdan orqaga qaytadi (aks sado)",
+      "Interferensiya: to‘lqinlar qo‘shilib, kuchayadi yoki susayadi",
+      "Difraksiya: to‘siqni aylanib o‘tadi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "summary",
+     "title": "Xulosa",
+     "points": [
+      "To‘lqin — tebranishning muhitda tarqalishi",
+      "$v = \\lambda\\nu$",
+      "Ko‘ndalang va bo‘ylama to‘lqinlar"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    }
+   ],
+   "worksheet": [
+    {
+     "kind": "calc",
+     "title": "Hisoblang",
+     "intro": "",
+     "items": [
+      {
+       "task": "$\\lambda = 2$ m, $\\nu = 5$ Hz. Tezlik?",
+       "answer": "10 m/s"
+      },
+      {
+       "task": "$v = 340$ m/s, $\\nu = 170$ Hz. To‘lqin uzunligi?",
+       "answer": "2 m"
+      },
+      {
+       "task": "$v = 12$ m/s, $\\lambda = 3$ m. Davr?",
+       "answer": "0,25 s"
+      }
+     ]
+    },
+    {
+     "kind": "find",
+     "title": "Grafikdan toping",
+     "intro": "",
+     "items": [
+      {
+       "task": "Qo‘shni do‘nglik va botiqlik orasi 0,5 m. $\\lambda = ?$",
+       "answer": "1 m"
+      },
+      {
+       "task": "To‘lqin 4 s da 20 m tarqaldi, $T = 0{,}5$ s. $\\lambda = ?$",
+       "answer": "2,5 m"
+      },
+      {
+       "task": "$y = 0{,}02\\sin(10\\pi t - \\pi x)$. To‘lqin uzunligi?",
+       "answer": "2 m"
+      }
+     ]
+    },
+    {
+     "kind": "truefalse",
+     "title": "To‘g‘ri yoki noto‘g‘ri?",
+     "intro": "",
+     "items": [
+      {
+       "task": "To‘lqin moddani ko‘chiradi.",
+       "answer": "",
+       "truth": false
+      },
+      {
+       "task": "Tovush — bo‘ylama to‘lqin.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Mexanik to‘lqin vakuumda tarqaladi.",
+       "answer": "",
+       "truth": false
+      },
+      {
+       "task": "To‘lqin boshqa muhitga o‘tganda chastotasi o‘zgarmaydi.",
+       "answer": "",
+       "truth": true
+      }
+     ]
+    },
+    {
+     "kind": "life",
+     "title": "Hayotiy masalalar",
+     "intro": "",
+     "items": [
+      {
+       "task": "Baliqchi po‘kagi 20 s da 40 marta tebrandi, do‘ngliklar orasi 1,2 m. To‘lqin tezligi?",
+       "answer": "2,4 m/s"
+      },
+      {
+       "task": "Zilzilada bo‘ylama to‘lqin 8 km/s, ko‘ndalang 4 km/s. 80 km uzoqlikka ular qancha farq bilan yetadi?",
+       "answer": "10 s"
+      },
+      {
+       "task": "Stadiondagi «to‘lqin»da tomoshabinlar qanday harakat qiladi?",
+       "answer": "Joyida turib-o‘tiradi: ko‘ndalang to‘lqin modeli"
+      }
+     ]
+    },
+    {
+     "kind": "draw",
+     "title": "Chizing",
+     "intro": "",
+     "items": [
+      {
+       "task": "Amplitudasi 2 sm, to‘lqin uzunligi 4 sm bo‘lgan ko‘ndalang to‘lqinni chizing va $\\lambda$, $A$ ni belgilang.",
+       "answer": ""
+      }
+     ]
+    },
+    {
+     "kind": "match",
+     "title": "Juftini toping",
+     "intro": "",
+     "items": [
+      {
+       "task": "Arqondagi to‘lqin",
+       "answer": "Ko‘ndalang"
+      },
+      {
+       "task": "Tovush",
+       "answer": "Bo‘ylama"
+      },
+      {
+       "task": "Aks sado",
+       "answer": "Qaytish"
+      },
+      {
+       "task": "To‘siqni aylanib o‘tish",
+       "answer": "Difraksiya"
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "q": "Tebranishning muhitda tarqalishi",
+     "a": "To‘lqin"
+    },
+    {
+     "q": "To‘lqin tezligi",
+     "a": "$v = \\lambda\\nu$"
+    },
+    {
+     "q": "Qo‘shni do‘ngliklar orasi",
+     "a": "To‘lqin uzunligi"
+    },
+    {
+     "q": "Tarqalishga tik tebranish",
+     "a": "Ko‘ndalang to‘lqin"
+    },
+    {
+     "q": "Tarqalish bo‘ylab tebranish",
+     "a": "Bo‘ylama to‘lqin"
+    },
+    {
+     "q": "To‘lqin nimani ko‘chiradi?",
+     "a": "Energiyani"
+    },
+    {
+     "q": "To‘siqni aylanib o‘tish",
+     "a": "Difraksiya"
+    },
+    {
+     "q": "To‘lqinlarning qo‘shilishi",
+     "a": "Interferensiya"
+    }
+   ],
+   "terms": [
+    "tolqin",
+    "uzunlik",
+    "chastota",
+    "muhit",
+    "difraksiya",
+    "tezlik",
+    "amplituda",
+    "energiya",
+    "tebranish",
+    "davr"
+   ],
+   "questions": [
+    {
+     "text": "Mexanik to‘lqin nima?",
+     "options": [
+      "Tebranishlarning elastik muhitda tarqalishi",
+      "Moddaning oqishi",
+      "Jismning aylanishi",
+      "Zaryadlar harakati"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "To‘lqin tezligi formulasi?",
+     "options": [
+      "$v = \\lambda\\nu$",
+      "$v = \\lambda/\\nu$",
+      "$v = \\nu/\\lambda$",
+      "$v = \\lambda T$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "To‘lqin uzunligi nima?",
+     "options": [
+      "To‘lqin bir davrda bosib o‘tgan masofa",
+      "Amplitudaning ikki barobari",
+      "1 s da bosilgan masofa",
+      "Tebranishlar soni"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\lambda = 4$ m, $\\nu = 2{,}5$ Hz. Tezlik?",
+     "options": [
+      "10 m/s",
+      "1,6 m/s",
+      "6,5 m/s",
+      "0,625 m/s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$v = 330$ m/s, $\\nu = 110$ Hz. To‘lqin uzunligi?",
+     "options": [
+      "3 m",
+      "0,33 m",
+      "36300 m",
+      "220 m"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$v = 20$ m/s, $\\lambda = 5$ m. Chastota?",
+     "options": [
+      "4 Hz",
+      "100 Hz",
+      "0,25 Hz",
+      "25 Hz"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Zarralar tarqalish yo‘nalishiga tik tebranadigan to‘lqin?",
+     "options": [
+      "Ko‘ndalang",
+      "Bo‘ylama",
+      "Turg‘un",
+      "Sferik"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Tovush to‘lqini qanday to‘lqin (havoda)?",
+     "options": [
+      "Bo‘ylama",
+      "Ko‘ndalang",
+      "Elektromagnit",
+      "Sirt"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Ko‘ndalang mexanik to‘lqin qaysi muhitda tarqaladi?",
+     "options": [
+      "Qattiq jismlarda",
+      "Gazlarda",
+      "Vakuumda",
+      "Faqat suyuqlik ichida"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Mexanik to‘lqin vakuumda tarqaladimi?",
+     "options": [
+      "Yo‘q",
+      "Ha",
+      "Faqat ko‘ndalang",
+      "Faqat bo‘ylama"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "To‘lqin nimani ko‘chiradi?",
+     "options": [
+      "Energiyani",
+      "Moddani",
+      "Massani",
+      "Zaryadni"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "To‘lqin bir muhitdan boshqasiga o‘tganda nima o‘zgarmaydi?",
+     "options": [
+      "Chastota",
+      "Tezlik",
+      "To‘lqin uzunligi",
+      "Tezlik va to‘lqin uzunligi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Qo‘shni do‘nglik va botiqlik orasidagi masofa 2 m. To‘lqin uzunligi?",
+     "options": [
+      "4 m",
+      "2 m",
+      "1 m",
+      "8 m"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "To‘lqin 5 s da 30 m masofaga tarqaldi. Tezligi?",
+     "options": [
+      "6 m/s",
+      "150 m/s",
+      "35 m/s",
+      "0,17 m/s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Po‘kak 10 s da 20 marta tebrandi, to‘lqin tezligi 3 m/s. To‘lqin uzunligi?",
+     "options": [
+      "1,5 m",
+      "6 m",
+      "0,67 m",
+      "60 m"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Chastota 2 marta ortsa (tezlik o‘zgarmas), to‘lqin uzunligi…",
+     "options": [
+      "2 marta kamayadi",
+      "2 marta ortadi",
+      "o‘zgarmaydi",
+      "4 marta kamayadi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "To‘lqinning to‘siqni aylanib o‘tishi?",
+     "options": [
+      "Difraksiya",
+      "Interferensiya",
+      "Qaytish",
+      "Sinish"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Ikki to‘lqin qo‘shilib kuchayishi yoki susayishi?",
+     "options": [
+      "Interferensiya",
+      "Difraksiya",
+      "Dispersiya",
+      "Rezonans"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "To‘lqin soni formulasi?",
+     "options": [
+      "$k = 2\\pi/\\lambda$",
+      "$k = \\lambda/2\\pi$",
+      "$k = 2\\pi\\lambda$",
+      "$k = 1/T$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$y = 0{,}1\\sin(4\\pi t - 2\\pi x)$. To‘lqin tezligi?",
+     "options": [
+      "2 m/s",
+      "0,5 m/s",
+      "8 m/s",
+      "$2\\pi$ m/s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Bir xil fazada tebranuvchi eng yaqin ikki nuqta orasidagi masofa?",
+     "options": [
+      "$\\lambda$",
+      "$\\lambda/2$",
+      "$2\\lambda$",
+      "$\\lambda/4$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Qarama-qarshi fazada tebranuvchi eng yaqin ikki nuqta orasidagi masofa?",
+     "options": [
+      "$\\lambda/2$",
+      "$\\lambda$",
+      "$\\lambda/4$",
+      "$2\\lambda$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    }
+   ]
+  },
+  "22": {
+   "slides": [
+    {
+     "kind": "title",
+     "title": "Tovush to‘lqinlari",
+     "points": [
+      "Fizika · 10-sinf",
+      "Nega chaqmoq avval ko‘rinadi, keyin gumburlaydi?"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "Tovush nima?",
+     "points": [
+      "Elastik muhitda tarqaluvchi bo‘ylama mexanik to‘lqin",
+      "Inson qulog‘i 16 Hz dan 20 000 Hz gacha eshitadi",
+      "16 Hz dan past — infratovush, 20 kHz dan yuqori — ultratovush"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "Infratovush",
+       "Eshitiladigan",
+       "Ultratovush"
+      ],
+      "values": [
+       16,
+       20000,
+       100000
+      ],
+      "unit": "Hz",
+      "caption": "Chastota diapazonlarining yuqori chegaralari"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Tovush tezligi",
+     "points": [
+      "Havoda (20 °C): taxminan 340 m/s",
+      "Suvda: taxminan 1500 m/s, po‘latda: taxminan 5000 m/s",
+      "Vakuumda tovush tarqalmaydi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "Havo",
+       "Suv",
+       "Po‘lat"
+      ],
+      "values": [
+       340,
+       1500,
+       5000
+      ],
+      "unit": "m/s",
+      "caption": "Muhit zichroq va elastikroq bo‘lsa, tovush tezroq tarqaladi"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Tovush xarakteristikalari",
+     "points": [
+      "Balandlik (ton) — chastotaga bog‘liq",
+      "Qattiqlik — amplitudaga bog‘liq, detsibelda (dB) o‘lchanadi",
+      "Tembr — qo‘shimcha tonlar (obertonlar) tarkibiga bog‘liq"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "sin(x)",
+        "label": "past ton"
+       },
+       {
+        "fn": "sin(3*x)",
+        "label": "baland ton"
+       },
+       {
+        "fn": "2*sin(x)",
+        "label": "qattiqroq tovush"
+       }
+      ],
+      "x": [
+       0,
+       12.57
+      ],
+      "xlabel": "t",
+      "ylabel": "p",
+      "caption": "Chastota tonni, amplituda qattiqlikni belgilaydi"
+     }
+    },
+    {
+     "kind": "formula",
+     "title": "Aks sado va exolokatsiya",
+     "points": [
+      "Tovush to‘siqdan qaytadi",
+      "Borib-kelish vaqti $t$ bo‘lsa, to‘siqqacha masofa:",
+      "Ko‘rshapalak, delfin, exolot, UZI shu usulda ishlaydi"
+     ],
+     "formula": "s = \\dfrac{vt}{2}",
+     "note": "",
+     "visual": {
+      "type": "scene",
+      "name": "wave",
+      "caption": "To‘lqin to‘siqqa borib, orqaga qaytadi"
+     }
+    },
+    {
+     "kind": "example",
+     "title": "Masala",
+     "points": [
+      "Chaqmoq chaqqach 6 s dan keyin gumburladi",
+      "$s = vt = 340 \\cdot 6 = 2040$ m",
+      "Exolot signali 0,4 s da qaytdi: chuqurlik $= 1500 \\cdot 0{,}4/2 = 300$ m"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "Shovqin va salomatlik",
+     "points": [
+      "Shivirlash ≈ 20 dB, suhbat ≈ 60 dB, konsert ≈ 110 dB",
+      "85 dB dan yuqori uzoq ta’sir eshitishga zarar",
+      "130 dB — og‘riq chegarasi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "Shivir",
+       "Suhbat",
+       "Ko‘cha",
+       "Konsert",
+       "Reaktiv"
+      ],
+      "values": [
+       20,
+       60,
+       80,
+       110,
+       140
+      ],
+      "unit": "dB",
+      "caption": "Tovush qattiqligi darajalari"
+     }
+    },
+    {
+     "kind": "summary",
+     "title": "Xulosa",
+     "points": [
+      "Tovush — bo‘ylama to‘lqin, 16 Hz – 20 kHz",
+      "Ton — chastota, qattiqlik — amplituda",
+      "Aks sado: $s = vt/2$"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    }
+   ],
+   "worksheet": [
+    {
+     "kind": "calc",
+     "title": "Hisoblang",
+     "intro": "Havoda $v = 340$ m/s",
+     "items": [
+      {
+       "task": "$\\nu = 680$ Hz, $v = 340$ m/s. To‘lqin uzunligi?",
+       "answer": "0,5 m"
+      },
+      {
+       "task": "Aks sado 3 s dan keyin eshitildi. To‘siqqacha masofa?",
+       "answer": "510 m"
+      },
+      {
+       "task": "Suvda $\\nu = 500$ Hz tovush to‘lqin uzunligi? ($v = 1500$ m/s)",
+       "answer": "3 m"
+      }
+     ]
+    },
+    {
+     "kind": "find",
+     "title": "Yetishmayotganini toping",
+     "intro": "",
+     "items": [
+      {
+       "task": "$\\lambda = 17$ m, havoda. $\\nu = ?$",
+       "answer": "20 Hz"
+      },
+      {
+       "task": "Exolot: chuqurlik 750 m. Signal qancha vaqtda qaytadi?",
+       "answer": "1 s"
+      },
+      {
+       "task": "Tovush 1020 m ni 3 s da bosdi. Tezlik?",
+       "answer": "340 m/s"
+      }
+     ]
+    },
+    {
+     "kind": "truefalse",
+     "title": "To‘g‘ri yoki noto‘g‘ri?",
+     "intro": "",
+     "items": [
+      {
+       "task": "Tovush suvda havodagidan tezroq tarqaladi.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Oyda ikki kosmonavt bir-birini shlemsiz eshita oladi.",
+       "answer": "",
+       "truth": false
+      },
+      {
+       "task": "Chastota qancha katta bo‘lsa, ton shuncha baland.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Ultratovushni inson eshitadi.",
+       "answer": "",
+       "truth": false
+      }
+     ]
+    },
+    {
+     "kind": "life",
+     "title": "Hayotiy masalalar",
+     "intro": "",
+     "items": [
+      {
+       "task": "Chaqmoqdan 9 s keyin momaqaldiroq eshitildi. Chaqmoq qancha uzoqda?",
+       "answer": "≈ 3 km"
+      },
+      {
+       "task": "Nega bo‘sh xonada ovoz jaranglaydi?",
+       "answer": "Tovush devorlardan qaytadi, yutuvchi buyumlar yo‘q"
+      },
+      {
+       "task": "Ko‘rshapalak 0,02 s da qaytgan signalni tutdi. O‘ljagacha masofa?",
+       "answer": "3,4 m"
+      }
+     ]
+    },
+    {
+     "kind": "logic",
+     "title": "Mantiqiy savollar",
+     "intro": "",
+     "items": [
+      {
+       "task": "Temir yo‘l relsiga quloq tutilsa, poyezd nega oldinroq eshitiladi?",
+       "answer": "Po‘latda tovush tezligi ancha katta"
+      },
+      {
+       "task": "Erkak va ayol ovozi nimasi bilan farq qiladi?",
+       "answer": "Chastotasi bilan: ayol ovozi balandroq tonli"
+      }
+     ]
+    },
+    {
+     "kind": "match",
+     "title": "Juftini toping",
+     "intro": "",
+     "items": [
+      {
+       "task": "Ton",
+       "answer": "Chastota"
+      },
+      {
+       "task": "Qattiqlik",
+       "answer": "Amplituda"
+      },
+      {
+       "task": "Tembr",
+       "answer": "Obertonlar"
+      },
+      {
+       "task": "Aks sado",
+       "answer": "Qaytish"
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "q": "Eshitish diapazoni",
+     "a": "16 Hz – 20 kHz"
+    },
+    {
+     "q": "Havoda tovush tezligi",
+     "a": "≈ 340 m/s"
+    },
+    {
+     "q": "20 kHz dan yuqori",
+     "a": "Ultratovush"
+    },
+    {
+     "q": "16 Hz dan past",
+     "a": "Infratovush"
+    },
+    {
+     "q": "Ton nimaga bog‘liq?",
+     "a": "Chastotaga"
+    },
+    {
+     "q": "Qattiqlik birligi",
+     "a": "Detsibel"
+    },
+    {
+     "q": "Qaytgan tovush",
+     "a": "Aks sado"
+    },
+    {
+     "q": "Suvda tovush tezligi",
+     "a": "≈ 1500 m/s"
+    }
+   ],
+   "terms": [
+    "tovush",
+    "ultratovush",
+    "infratovush",
+    "detsibel",
+    "tembr",
+    "chastota",
+    "shovqin",
+    "exolot",
+    "amplituda",
+    "quloq"
+   ],
+   "questions": [
+    {
+     "text": "Tovush qanday to‘lqin?",
+     "options": [
+      "Bo‘ylama mexanik to‘lqin",
+      "Ko‘ndalang mexanik to‘lqin",
+      "Elektromagnit to‘lqin",
+      "Turg‘un to‘lqin"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Inson qulog‘i qaysi chastotalarni eshitadi?",
+     "options": [
+      "16 Hz – 20 000 Hz",
+      "1 Hz – 16 Hz",
+      "20 kHz – 100 kHz",
+      "0 – 100 Hz"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Havoda tovush tezligi taxminan?",
+     "options": [
+      "340 m/s",
+      "1500 m/s",
+      "3·10⁸ m/s",
+      "34 m/s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Suvda tovush tezligi taxminan?",
+     "options": [
+      "1500 m/s",
+      "340 m/s",
+      "5000 m/s",
+      "150 m/s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Tovush qayerda tarqalmaydi?",
+     "options": [
+      "Vakuumda",
+      "Suvda",
+      "Po‘latda",
+      "Havoda"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Tovush balandligi (toni) nimaga bog‘liq?",
+     "options": [
+      "Chastotaga",
+      "Amplitudaga",
+      "Tezlikka",
+      "Muhit zichligiga"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Tovush qattiqligi nimaga bog‘liq?",
+     "options": [
+      "Amplitudaga",
+      "Chastotaga",
+      "To‘lqin uzunligiga",
+      "Tembrga"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "20 kHz dan yuqori chastotali tovush?",
+     "options": [
+      "Ultratovush",
+      "Infratovush",
+      "Shovqin",
+      "Oberton"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "16 Hz dan past chastotali tovush?",
+     "options": [
+      "Infratovush",
+      "Ultratovush",
+      "Gipertovush",
+      "Ton"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Qattiqlik darajasi birligi?",
+     "options": [
+      "Detsibel",
+      "Gers",
+      "Paskal",
+      "Vatt"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\nu = 170$ Hz, $v = 340$ m/s. To‘lqin uzunligi?",
+     "options": [
+      "2 m",
+      "0,5 m",
+      "510 m",
+      "57800 m"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Aks sado 4 s dan keyin eshitildi. To‘siqqacha masofa? ($v = 340$ m/s)",
+     "options": [
+      "680 m",
+      "1360 m",
+      "340 m",
+      "85 m"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Chaqmoqdan 5 s keyin gumburlash eshitildi. Masofa?",
+     "options": [
+      "1700 m",
+      "850 m",
+      "68 m",
+      "3400 m"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Exolot signali 2 s da qaytdi. Dengiz chuqurligi? ($v = 1500$ m/s)",
+     "options": [
+      "1500 m",
+      "3000 m",
+      "750 m",
+      "6000 m"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Tovush havodan suvga o‘tganda to‘lqin uzunligi…",
+     "options": [
+      "ortadi",
+      "kamayadi",
+      "o‘zgarmaydi",
+      "nolga teng bo‘ladi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Bir xil notani chalgan skripka va pianinoni nima farqlaydi?",
+     "options": [
+      "Tembr",
+      "Chastota",
+      "Tezlik",
+      "Davr"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Ko‘rshapalak mo‘ljal olishda nimadan foydalanadi?",
+     "options": [
+      "Ultratovush exolokatsiyasidan",
+      "Infratovushdan",
+      "Yorug‘likdan",
+      "Radioto‘lqindan"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Og‘riq chegarasi taxminan?",
+     "options": [
+      "130 dB",
+      "60 dB",
+      "20 dB",
+      "85 dB"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Harorat ortsa, havoda tovush tezligi…",
+     "options": [
+      "ortadi",
+      "kamayadi",
+      "o‘zgarmaydi",
+      "nolga tushadi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\lambda = 0{,}34$ m havoda. Chastota?",
+     "options": [
+      "1000 Hz",
+      "115,6 Hz",
+      "340 Hz",
+      "100 Hz"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Tibbiyotda UZI nimaga asoslangan?",
+     "options": [
+      "Ultratovushning to‘qimalardan qaytishiga",
+      "Rentgen nurlariga",
+      "Infratovushga",
+      "Magnit maydonga"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Tovush tezligi qaysi muhitda eng katta?",
+     "options": [
+      "Po‘latda",
+      "Havoda",
+      "Suvda",
+      "Vakuumda"
+     ],
+     "answer": 0,
+     "explanation": ""
+    }
+   ]
+  },
+  "23": {
+   "slides": [
+    {
+     "kind": "title",
+     "title": "Masalalar yechish",
+     "points": [
+      "Fizika · 10-sinf",
+      "Tebranishlar, mayatniklar, to‘lqinlar va tovushga doir masalalar"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "formula",
+     "title": "Kerakli formulalar",
+     "points": [
+      "$T = 1/\\nu$, $\\omega = 2\\pi\\nu$",
+      "$T = 2\\pi\\sqrt{m/k}$, $T = 2\\pi\\sqrt{l/g}$",
+      "$v = \\lambda\\nu$, aks sado: $s = vt/2$"
+     ],
+     "formula": "x = A\\cos(\\omega t + \\varphi_0)",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "cos(x)",
+        "label": "x(t)"
+       }
+      ],
+      "x": [
+       0,
+       12.57
+      ],
+      "xlabel": "t",
+      "ylabel": "x",
+      "caption": "Garmonik tebranish grafigi"
+     }
+    },
+    {
+     "kind": "example",
+     "title": "1-masala",
+     "points": [
+      "$x = 0{,}04\\cos(5\\pi t)$. $A$, $T$, $v_{max}$?",
+      "$A = 0{,}04$ m, $\\omega = 5\\pi$, $T = 2\\pi/\\omega = 0{,}4$ s",
+      "$v_{max} = A\\omega = 0{,}2\\pi \\approx 0{,}63$ m/s"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "0.04*cos(5*3.1416*x)",
+        "label": "x(t), m"
+       }
+      ],
+      "x": [
+       0,
+       0.8
+      ],
+      "xlabel": "t, s",
+      "ylabel": "x, m",
+      "caption": "Ikki to‘liq tebranish 0,8 s da"
+     }
+    },
+    {
+     "kind": "example",
+     "title": "2-masala",
+     "points": [
+      "Mayatnik 1 minutda 30 marta tebrandi. Uzunligi?",
+      "$T = 2$ s, $l = \\dfrac{gT^2}{4\\pi^2}$",
+      "$l \\approx \\dfrac{9{,}8 \\cdot 4}{39{,}5} \\approx 1$ m"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "scene",
+      "name": "pendulum",
+      "caption": "Uzunlik davrni belgilaydi"
+     }
+    },
+    {
+     "kind": "example",
+     "title": "3-masala",
+     "points": [
+      "Tovush $\\nu = 440$ Hz havodan suvga o‘tdi",
+      "Havoda: $\\lambda = 340/440 \\approx 0{,}77$ m",
+      "Suvda: $\\lambda = 1500/440 \\approx 3{,}4$ m, chastota o‘zgarmaydi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "Havoda λ",
+       "Suvda λ"
+      ],
+      "values": [
+       0.77,
+       3.4
+      ],
+      "unit": "m",
+      "caption": "440 Hz tovushning to‘lqin uzunligi"
+     }
+    },
+    {
+     "kind": "question",
+     "title": "O‘zingiz yeching",
+     "points": [
+      "0,2 kg yuk $k = 80$ N/m prujinada. Davr?",
+      "Ovchi o‘q uzgach 2,5 s dan keyin aks sado eshitdi. O‘rmongacha masofa?"
+     ],
+     "formula": "",
+     "note": "Javoblar: ≈ 0,31 s; 425 m.",
+     "visual": null
+    },
+    {
+     "kind": "summary",
+     "title": "Xulosa",
+     "points": [
+      "Tenglamadan $A$, $\\omega$ ni o‘qib oling",
+      "Mayatnik davri massaga bog‘liq emas",
+      "Muhit o‘zgarsa, chastota saqlanadi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    }
+   ],
+   "worksheet": [
+    {
+     "kind": "calc",
+     "title": "Tebranishlar",
+     "intro": "",
+     "items": [
+      {
+       "task": "$x = 0{,}1\\cos(\\pi t)$. Davr?",
+       "answer": "2 s"
+      },
+      {
+       "task": "$m = 0{,}5$ kg, $k = 50$ N/m. $\\omega = ?$",
+       "answer": "10 rad/s"
+      },
+      {
+       "task": "$l = 0{,}9$ m, $g = 10\\ \\text{m/s}^2$. Davr?",
+       "answer": "≈ 1,9 s"
+      }
+     ]
+    },
+    {
+     "kind": "calc",
+     "title": "To‘lqinlar va tovush",
+     "intro": "",
+     "items": [
+      {
+       "task": "$\\nu = 50$ Hz, $\\lambda = 6$ m. Tezlik?",
+       "answer": "300 m/s"
+      },
+      {
+       "task": "Aks sado 1,5 s da qaytdi. Masofa? ($v = 340$ m/s)",
+       "answer": "255 m"
+      },
+      {
+       "task": "$v = 1500$ m/s, $\\lambda = 0{,}03$ m. Chastota?",
+       "answer": "50 kHz"
+      }
+     ]
+    },
+    {
+     "kind": "truefalse",
+     "title": "To‘g‘ri yoki noto‘g‘ri?",
+     "intro": "",
+     "items": [
+      {
+       "task": "Mayatnik uzunligi 4 marta qisqarsa, chastota 2 marta ortadi.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Prujinali mayatnik davri amplitudaga bog‘liq.",
+       "answer": "",
+       "truth": false
+      },
+      {
+       "task": "50 kHz tovush inson uchun eshitilmaydi.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Tovush suvga o‘tganda chastotasi ortadi.",
+       "answer": "",
+       "truth": false
+      }
+     ]
+    },
+    {
+     "kind": "life",
+     "title": "Hayotiy masalalar",
+     "intro": "",
+     "items": [
+      {
+       "task": "Arg‘imchoq arqoni 2,5 m. Bir marta borib-kelish vaqti?",
+       "answer": "≈ 3,1 s"
+      },
+      {
+       "task": "Kema exoloti 0,6 s da signal oldi. Chuqurlik?",
+       "answer": "450 m"
+      },
+      {
+       "task": "Asalari qanoti 1 s da 440 marta qoqadi. Tovush to‘lqin uzunligi?",
+       "answer": "≈ 0,77 m"
+      }
+     ]
+    },
+    {
+     "kind": "create",
+     "title": "Mustaqil ijod",
+     "intro": "",
+     "items": [
+      {
+       "task": "Ip va kichik yukdan mayatnik yasang, 10 ta tebranish vaqtini o‘lchab, davrni va $g$ ni hisoblang.",
+       "answer": ""
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "q": "$\\omega$ va $T$",
+     "a": "$\\omega = 2\\pi/T$"
+    },
+    {
+     "q": "Maksimal tezlik",
+     "a": "$A\\omega$"
+    },
+    {
+     "q": "Mayatnikdan $g$",
+     "a": "$4\\pi^2 l/T^2$"
+    },
+    {
+     "q": "To‘lqin tezligi",
+     "a": "$\\lambda\\nu$"
+    },
+    {
+     "q": "Aks sado masofasi",
+     "a": "$vt/2$"
+    },
+    {
+     "q": "Muhit o‘zgarsa saqlanadi",
+     "a": "Chastota"
+    },
+    {
+     "q": "1 minutda 30 tebranish",
+     "a": "$T = 2$ s"
+    },
+    {
+     "q": "Prujina davri",
+     "a": "$2\\pi\\sqrt{m/k}$"
+    }
+   ],
+   "terms": [
+    "tebranish",
+    "tolqin",
+    "mayatnik",
+    "tovush",
+    "davr",
+    "chastota",
+    "amplituda",
+    "prujina",
+    "masala",
+    "tezlik"
+   ],
+   "questions": [
+    {
+     "text": "$x = 0{,}2\\cos(4\\pi t)$. Davr?",
+     "options": [
+      "0,5 s",
+      "2 s",
+      "4 s",
+      "0,25 s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$x = 0{,}2\\cos(4\\pi t)$. Maksimal tezlik?",
+     "options": [
+      "≈ 2,5 m/s",
+      "0,8 m/s",
+      "≈ 31,6 m/s",
+      "0,2 m/s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Jism 1 minutda 120 marta tebrandi. Chastota?",
+     "options": [
+      "2 Hz",
+      "120 Hz",
+      "0,5 Hz",
+      "60 Hz"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$m = 2$ kg, $k = 200$ N/m. Davr?",
+     "options": [
+      "≈ 0,63 s",
+      "≈ 6,3 s",
+      "0,1 s",
+      "≈ 62,8 s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$l = 1{,}6$ m, $g = 10\\ \\text{m/s}^2$. Davr?",
+     "options": [
+      "≈ 2,5 s",
+      "≈ 1 s",
+      "≈ 0,4 s",
+      "≈ 16 s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Mayatnik uzunligi 9 marta ortsa, chastotasi…",
+     "options": [
+      "3 marta kamayadi",
+      "3 marta ortadi",
+      "9 marta kamayadi",
+      "o‘zgarmaydi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\lambda = 0{,}5$ m, $\\nu = 680$ Hz. Tezlik?",
+     "options": [
+      "340 m/s",
+      "1360 m/s",
+      "680,5 m/s",
+      "170 m/s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "To‘lqin 3 s da 12 m tarqaldi, $\\lambda = 2$ m. Chastota?",
+     "options": [
+      "2 Hz",
+      "8 Hz",
+      "0,5 Hz",
+      "24 Hz"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Aks sado 0,5 s da qaytdi. Masofa? ($v = 340$ m/s)",
+     "options": [
+      "85 m",
+      "170 m",
+      "680 m",
+      "42,5 m"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$k = 50$ N/m, $A = 0{,}2$ m. Tebranish energiyasi?",
+     "options": [
+      "1 J",
+      "10 J",
+      "5 J",
+      "2 J"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$m = 0{,}1$ kg, $v_{max} = 2$ m/s. Tebranish energiyasi?",
+     "options": [
+      "0,2 J",
+      "0,4 J",
+      "0,1 J",
+      "2 J"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Mayatnik $T = 1{,}57$ s, $l = 0{,}6$ m. Sayyoradagi $g$?",
+     "options": [
+      "≈ 9,6 m/s²",
+      "≈ 1,6 m/s²",
+      "≈ 24 m/s²",
+      "≈ 3,7 m/s²"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Tovush 440 Hz havodan suvga o‘tdi. Suvdagi chastotasi?",
+     "options": [
+      "440 Hz",
+      "1941 Hz",
+      "100 Hz",
+      "0"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Ikki nuqta orasi $\\lambda/2$. Ularning fazalar farqi?",
+     "options": [
+      "$\\pi$",
+      "$2\\pi$",
+      "$\\pi/2$",
+      "0"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Amplituda 2 sm. Jism 3 davrda qancha yo‘l bosadi?",
+     "options": [
+      "24 sm",
+      "6 sm",
+      "12 sm",
+      "8 sm"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Prujinaga 0,4 kg o‘rniga 1,6 kg yuk osildi. Davr…",
+     "options": [
+      "2 marta ortadi",
+      "4 marta ortadi",
+      "2 marta kamayadi",
+      "o‘zgarmaydi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Delfin 0,2 s da qaytgan signalni tutdi. Baliqqacha masofa? ($v = 1500$ m/s)",
+     "options": [
+      "150 m",
+      "300 m",
+      "75 m",
+      "7500 m"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\omega = 10$ rad/s, $A = 5$ sm. Maksimal tezlanish?",
+     "options": [
+      "5 m/s²",
+      "0,5 m/s²",
+      "50 m/s²",
+      "500 m/s²"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Kuzatuvchi bolg‘a urilganini ko‘rib, 2 s dan keyin eshitdi. Masofa?",
+     "options": [
+      "680 m",
+      "170 m",
+      "340 m",
+      "1360 m"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$T = 0{,}02$ s tebranish hosil qilgan tovush havoda qanday to‘lqin uzunligiga ega?",
+     "options": [
+      "6,8 m",
+      "17000 m",
+      "0,68 m",
+      "68 m"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Sekund mayatnigi (T = 2 s) Oyda ($g = 1{,}6\\ \\text{m/s}^2$) qanday davr bilan tebranadi?",
+     "options": [
+      "≈ 4,9 s",
+      "2 s",
+      "≈ 0,8 s",
+      "12 s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Rezonansda nima keskin ortadi?",
+     "options": [
+      "Amplituda",
+      "Davr",
+      "Massa",
+      "To‘lqin uzunligi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    }
+   ]
+  },
+  "24": {
+   "slides": [
+    {
+     "kind": "title",
+     "title": "Suyuqlik va gazlar harakati",
+     "points": [
+      "Fizika · 10-sinf",
+      "Nega daryo tor joyda tez oqadi?"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "Oqim turlari",
+     "points": [
+      "Laminar oqim: qatlamlar aralashmasdan, tekis oqadi",
+      "Turbulent oqim: uyurmalar hosil bo‘ladi, qatlamlar aralashadi",
+      "Ideal suyuqlik: siqilmaydi, ichki ishqalanishi yo‘q"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "scene",
+      "name": "molecules",
+      "caption": "Suyuqlik zarralari oqim bo‘ylab harakatlanadi"
+     }
+    },
+    {
+     "kind": "formula",
+     "title": "Uzluksizlik tenglamasi",
+     "points": [
+      "Siqilmas suyuqlikda har bir kesimdan bir xil hajm o‘tadi",
+      "Nay toraysa, tezlik ortadi",
+      "Sarf: $Q = Sv$ (m³/s)"
+     ],
+     "formula": "S_1 v_1 = S_2 v_2",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "10/x",
+        "label": "v(S), Q = 10"
+       }
+      ],
+      "x": [
+       1,
+       10
+      ],
+      "xlabel": "S",
+      "ylabel": "v",
+      "caption": "Kesim yuzi kichraysa, oqim tezligi ortadi"
+     }
+    },
+    {
+     "kind": "formula",
+     "title": "Bernulli tenglamasi",
+     "points": [
+      "Energiya saqlanish qonunining suyuqlik uchun ifodasi",
+      "$p$ — statik bosim, $\\dfrac{\\rho v^2}{2}$ — dinamik bosim, $\\rho g h$ — gidrostatik",
+      "Gorizontal nayda: tezlik katta joyda bosim kichik"
+     ],
+     "formula": "p + \\dfrac{\\rho v^2}{2} + \\rho g h = \\text{const}",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "100-0.5*x^2",
+        "label": "p(v), ρ = 1"
+       }
+      ],
+      "x": [
+       0,
+       12
+      ],
+      "xlabel": "v",
+      "ylabel": "p",
+      "caption": "Tezlik ortgan sari statik bosim kamayadi"
+     }
+    },
+    {
+     "kind": "formula",
+     "title": "Torrichelli formulasi",
+     "points": [
+      "Idish teshigidan oqib chiqayotgan suyuqlik tezligi",
+      "$h$ — teshik ustidagi suyuqlik balandligi",
+      "Xuddi shu balandlikdan erkin tushgan jism tezligiga teng"
+     ],
+     "formula": "v = \\sqrt{2gh}",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "(20*x)^0.5",
+        "label": "v(h), g = 10"
+       }
+      ],
+      "x": [
+       0,
+       5
+      ],
+      "xlabel": "h, m",
+      "ylabel": "v, m/s",
+      "caption": "Chuqurlik ortsa, oqib chiqish tezligi ortadi"
+     }
+    },
+    {
+     "kind": "example",
+     "title": "Masala",
+     "points": [
+      "Nayning keng qismi $S_1 = 20\\ \\text{sm}^2$, $v_1 = 2$ m/s; tor qismi $S_2 = 5\\ \\text{sm}^2$",
+      "$v_2 = \\dfrac{S_1 v_1}{S_2} = 8$ m/s",
+      "Bosim farqi: $\\Delta p = \\dfrac{\\rho(v_2^2 - v_1^2)}{2} = 500 \\cdot 60 = 30$ kPa"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "Keng qism",
+       "Tor qism"
+      ],
+      "values": [
+       2,
+       8
+      ],
+      "unit": "m/s",
+      "caption": "Tor qismda tezlik 4 marta katta"
+     }
+    },
+    {
+     "kind": "question",
+     "title": "O‘ylab ko‘ring",
+     "points": [
+      "Ikki varaq orasiga puflasangiz, ular yaqinlashadimi yoki uzoqlashadimi?",
+      "Tez o‘tayotgan poyezd yonida turish nega xavfli?"
+     ],
+     "formula": "",
+     "note": "Yaqinlashadi; poyezd tomonda bosim past, odamni tortadi.",
+     "visual": null
+    },
+    {
+     "kind": "summary",
+     "title": "Xulosa",
+     "points": [
+      "$S_1v_1 = S_2v_2$",
+      "Tezlik katta joyda bosim kichik (Bernulli)",
+      "$v = \\sqrt{2gh}$ — Torrichelli"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    }
+   ],
+   "worksheet": [
+    {
+     "kind": "calc",
+     "title": "Uzluksizlik tenglamasi",
+     "intro": "",
+     "items": [
+      {
+       "task": "$S_1 = 10\\ \\text{sm}^2$, $v_1 = 3$ m/s, $S_2 = 2\\ \\text{sm}^2$. $v_2 = ?$",
+       "answer": "15 m/s"
+      },
+      {
+       "task": "$S = 0{,}02\\ \\text{m}^2$, $v = 5$ m/s. Sarf?",
+       "answer": "0,1 m³/s"
+      },
+      {
+       "task": "Nay diametri 2 marta kichraydi. Tezlik?",
+       "answer": "4 marta ortadi"
+      }
+     ]
+    },
+    {
+     "kind": "calc",
+     "title": "Bernulli va Torrichelli",
+     "intro": "$g = 10\\ \\text{m/s}^2$, $\\rho = 1000\\ \\text{kg/m}^3$",
+     "items": [
+      {
+       "task": "Teshik suv sathidan 5 m pastda. Oqib chiqish tezligi?",
+       "answer": "10 m/s"
+      },
+      {
+       "task": "Suv, $v_1 = 1$ m/s, $v_2 = 3$ m/s, gorizontal nay. Bosim farqi?",
+       "answer": "4 kPa"
+      },
+      {
+       "task": "$v = 6$ m/s bo‘lishi uchun suv balandligi?",
+       "answer": "1,8 m"
+      }
+     ]
+    },
+    {
+     "kind": "truefalse",
+     "title": "To‘g‘ri yoki noto‘g‘ri?",
+     "intro": "",
+     "items": [
+      {
+       "task": "Nayning tor qismida suyuqlik tezroq oqadi.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Tezlik katta joyda bosim ham katta.",
+       "answer": "",
+       "truth": false
+      },
+      {
+       "task": "Turbulent oqimda uyurmalar hosil bo‘ladi.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Torrichelli formulasida tezlik suyuqlik zichligiga bog‘liq.",
+       "answer": "",
+       "truth": false
+      }
+     ]
+    },
+    {
+     "kind": "life",
+     "title": "Hayotiy masalalar",
+     "intro": "",
+     "items": [
+      {
+       "task": "Shlang uchini barmoq bilan qissak, suv nega uzoqqa otiladi?",
+       "answer": "Kesim kichrayadi, tezlik ortadi"
+      },
+      {
+       "task": "Kuchli shamolda tom nega ko‘tarilib ketadi?",
+       "answer": "Tom ustida tezlik katta, bosim past; ichkaridagi bosim itaradi"
+      },
+      {
+       "task": "Bakdagi kran suv sathidan 0,8 m pastda. Suv qanday tezlikda oqadi?",
+       "answer": "4 m/s"
+      }
+     ]
+    },
+    {
+     "kind": "draw",
+     "title": "Chizing",
+     "intro": "",
+     "items": [
+      {
+       "task": "Torayuvchi nayni chizing, oqim chiziqlarini va qaysi qismda bosim katta ekanini ko‘rsating.",
+       "answer": "Keng qismda bosim katta"
+      }
+     ]
+    },
+    {
+     "kind": "logic",
+     "title": "Mantiqiy savollar",
+     "intro": "",
+     "items": [
+      {
+       "task": "Ikki kema yonma-yon tez suzsa, nega bir-biriga tortiladi?",
+       "answer": "Oralarida suv tezligi katta, bosim past"
+      },
+      {
+       "task": "Daryo chuqur va keng joyda nega sokin oqadi?",
+       "answer": "Kesim katta, tezlik kichik"
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "q": "Uzluksizlik tenglamasi",
+     "a": "$S_1v_1 = S_2v_2$"
+    },
+    {
+     "q": "Tezlik katta joyda",
+     "a": "Bosim kichik"
+    },
+    {
+     "q": "Torrichelli formulasi",
+     "a": "$v = \\sqrt{2gh}$"
+    },
+    {
+     "q": "Dinamik bosim",
+     "a": "$\\rho v^2/2$"
+    },
+    {
+     "q": "Qatlamli tekis oqim",
+     "a": "Laminar"
+    },
+    {
+     "q": "Uyurmali oqim",
+     "a": "Turbulent"
+    },
+    {
+     "q": "Sarf",
+     "a": "$Q = Sv$"
+    },
+    {
+     "q": "Ishqalanishsiz, siqilmas",
+     "a": "Ideal suyuqlik"
+    }
+   ],
+   "terms": [
+    "oqim",
+    "bosim",
+    "tezlik",
+    "laminar",
+    "turbulent",
+    "suyuqlik",
+    "kesim",
+    "sarf",
+    "nay",
+    "zichlik"
+   ],
+   "questions": [
+    {
+     "text": "Uzluksizlik tenglamasi?",
+     "options": [
+      "$S_1v_1 = S_2v_2$",
+      "$S_1/v_1 = S_2/v_2$",
+      "$S_1 + v_1 = S_2 + v_2$",
+      "$p_1v_1 = p_2v_2$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Nay toraygan joyda suyuqlik tezligi…",
+     "options": [
+      "ortadi",
+      "kamayadi",
+      "o‘zgarmaydi",
+      "nolga teng"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Bernulli qonuniga ko‘ra tezlik katta joyda bosim…",
+     "options": [
+      "kichik",
+      "katta",
+      "o‘zgarmaydi",
+      "cheksiz"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$S_1 = 8\\ \\text{sm}^2$, $v_1 = 1$ m/s, $S_2 = 2\\ \\text{sm}^2$. $v_2$?",
+     "options": [
+      "4 m/s",
+      "0,25 m/s",
+      "16 m/s",
+      "2 m/s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Torrichelli formulasi?",
+     "options": [
+      "$v = \\sqrt{2gh}$",
+      "$v = 2gh$",
+      "$v = \\sqrt{gh/2}$",
+      "$v = gh$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Teshik suv sathidan 20 m pastda. Oqib chiqish tezligi? ($g = 10$)",
+     "options": [
+      "20 m/s",
+      "200 m/s",
+      "10 m/s",
+      "400 m/s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Qatlamlar aralashmasdan oqadigan oqim?",
+     "options": [
+      "Laminar",
+      "Turbulent",
+      "Uyurmali",
+      "Statsionar emas"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Dinamik bosim formulasi?",
+     "options": [
+      "$\\rho v^2/2$",
+      "$\\rho gh$",
+      "$\\rho v$",
+      "$mv^2/2$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Suv $v = 4$ m/s. Dinamik bosim? ($\\rho = 1000\\ \\text{kg/m}^3$)",
+     "options": [
+      "8 kPa",
+      "4 kPa",
+      "16 kPa",
+      "2 kPa"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$S = 0{,}01\\ \\text{m}^2$, $v = 2$ m/s. 1 minutda oqib o‘tgan suv hajmi?",
+     "options": [
+      "1,2 m³",
+      "0,02 m³",
+      "12 m³",
+      "0,2 m³"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Nay radiusi 3 marta kichraysa, tezlik…",
+     "options": [
+      "9 marta ortadi",
+      "3 marta ortadi",
+      "9 marta kamayadi",
+      "o‘zgarmaydi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Bernulli tenglamasi qaysi qonunning ifodasi?",
+     "options": [
+      "Energiyaning saqlanish qonuni",
+      "Impulsning saqlanish qonuni",
+      "Massa saqlanish qonuni",
+      "Paskal qonuni"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Uzluksizlik tenglamasi qaysi qonunning ifodasi?",
+     "options": [
+      "Massaning saqlanish qonuni",
+      "Energiyaning saqlanish qonuni",
+      "Nyutonning 3-qonuni",
+      "Arximed qonuni"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Ideal suyuqlik qanday?",
+     "options": [
+      "Siqilmas va ichki ishqalanishsiz",
+      "Juda zich",
+      "Juda qovushqoq",
+      "Faqat gaz holatida"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Ikki varaq orasiga puflansa, ular…",
+     "options": [
+      "yaqinlashadi",
+      "uzoqlashadi",
+      "qimirlamaydi",
+      "yirtiladi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Gidrostatik bosim formulasi?",
+     "options": [
+      "$\\rho gh$",
+      "$\\rho v^2/2$",
+      "$F/v$",
+      "$mg$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Gorizontal nayda suv tezligi 2 m/s dan 4 m/s ga ortdi. Bosim qanchaga kamaydi?",
+     "options": [
+      "6 kPa",
+      "2 kPa",
+      "12 kPa",
+      "8 kPa"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Oqib chiqish tezligi 2 marta ortishi uchun suv balandligi…",
+     "options": [
+      "4 marta ortishi kerak",
+      "2 marta ortishi kerak",
+      "$\\sqrt 2$ marta ortishi kerak",
+      "8 marta ortishi kerak"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Sarfning SI birligi?",
+     "options": [
+      "m³/s",
+      "m/s",
+      "kg/m³",
+      "Pa"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Daryo eni 2 marta toraydi (chuqurlik o‘zgarmas). Oqim tezligi…",
+     "options": [
+      "2 marta ortadi",
+      "2 marta kamayadi",
+      "4 marta ortadi",
+      "o‘zgarmaydi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Uyurmalar hosil bo‘ladigan oqim?",
+     "options": [
+      "Turbulent",
+      "Laminar",
+      "Ideal",
+      "Statik"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Suv bosimi birligi?",
+     "options": [
+      "Paskal",
+      "Nyuton",
+      "Joul",
+      "Vatt"
+     ],
+     "answer": 0,
+     "explanation": ""
+    }
+   ]
+  },
+  "25": {
+   "slides": [
+    {
+     "kind": "title",
+     "title": "Bosimning tezlikka bog‘liqligidan texnikada foydalanish",
+     "points": [
+      "Fizika · 10-sinf",
+      "Og‘ir samolyot havoda qanday ushlab turiladi?"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "content",
+     "title": "Samolyot qanotining ko‘tarish kuchi",
+     "points": [
+      "Qanot shakli: usti qavariq, osti yassiroq",
+      "Qanot ustida havo tezroq oqadi, bosim pastroq",
+      "Bosimlar farqi ko‘tarish kuchini hosil qiladi: $F = \\Delta p \\cdot S$"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "0.6*x^2",
+        "label": "F(v): ko‘tarish kuchi"
+       }
+      ],
+      "x": [
+       0,
+       100
+      ],
+      "xlabel": "v, m/s",
+      "ylabel": "F",
+      "caption": "Ko‘tarish kuchi tezlik kvadratiga proporsional"
+     }
+    },
+    {
+     "kind": "formula",
+     "title": "Ko‘tarish kuchini baholash",
+     "points": [
+      "$v_1$ — qanot ustidagi, $v_2$ — ostidagi havo tezligi",
+      "Havo zichligi $\\rho \\approx 1{,}3\\ \\text{kg/m}^3$",
+      "Uchish uchun $F \\ge mg$"
+     ],
+     "formula": "F = \\dfrac{\\rho (v_1^2 - v_2^2)}{2} \\cdot S",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "Qanot osti",
+       "Qanot usti"
+      ],
+      "values": [
+       101,
+       98
+      ],
+      "unit": "kPa",
+      "caption": "Qanot ustida bosim pastroq"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Purkagich va karbyurator",
+     "points": [
+      "Havo oqimi naycha uchida bosimni pasaytiradi",
+      "Atmosfera bosimi suyuqlikni naychadan yuqoriga itaradi",
+      "Atir purkagich, bo‘yoq pulverizatori, karbyurator shunday ishlaydi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "scene",
+      "name": "molecules",
+      "caption": "Tez oqim suyuqlik tomchilarini ilashtirib ketadi"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Venturi nayi va Pito nayi",
+     "points": [
+      "Venturi nayi: toraygan joydagi bosim pasayishi orqali sarf o‘lchanadi",
+      "Pito nayi: samolyot tezligini dinamik bosim orqali o‘lchaydi",
+      "$v = \\sqrt{2\\Delta p/\\rho}$"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "(2*x/1.3)^0.5",
+        "label": "v(Δp), havo"
+       }
+      ],
+      "x": [
+       0,
+       5000
+      ],
+      "xlabel": "Δp, Pa",
+      "ylabel": "v, m/s",
+      "caption": "Bosim farqidan tezlik aniqlanadi"
+     }
+    },
+    {
+     "kind": "content",
+     "title": "Magnus effekti",
+     "points": [
+      "Aylanib uchayotgan to‘p bir tomonda havoni tezlatadi, ikkinchisida sekinlatadi",
+      "Bosim farqi to‘pni yon tomonga og‘diradi",
+      "Futboldagi «quruq barg» zarbasi, tennisdagi kesma zarba"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "scene",
+      "name": "circular",
+      "caption": "Aylanayotgan to‘p atrofida havo tezligi turlicha"
+     }
+    },
+    {
+     "kind": "example",
+     "title": "Masala",
+     "points": [
+      "Qanot yuzi $S = 50\\ \\text{m}^2$, $v_1 = 80$ m/s, $v_2 = 70$ m/s",
+      "$\\Delta p = \\dfrac{1{,}3(6400 - 4900)}{2} = 975$ Pa",
+      "$F = 975 \\cdot 50 \\approx 49$ kN"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "summary",
+     "title": "Xulosa",
+     "points": [
+      "Ko‘tarish kuchi — bosimlar farqi natijasi",
+      "Purkagich, karbyurator, Venturi va Pito naylari Bernulli qonuniga asoslangan",
+      "Magnus effekti aylanayotgan to‘pni og‘diradi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    }
+   ],
+   "worksheet": [
+    {
+     "kind": "calc",
+     "title": "Hisoblang",
+     "intro": "",
+     "items": [
+      {
+       "task": "$\\Delta p = 800$ Pa, $S = 40\\ \\text{m}^2$. Ko‘tarish kuchi?",
+       "answer": "32 kN"
+      },
+      {
+       "task": "$v_1 = 60$ m/s, $v_2 = 50$ m/s, $\\rho = 1{,}3$. Bosim farqi?",
+       "answer": "715 Pa"
+      },
+      {
+       "task": "Pito nayi $\\Delta p = 650$ Pa ko‘rsatdi. Tezlik? ($\\rho = 1{,}3$)",
+       "answer": "≈ 31,6 m/s"
+      }
+     ]
+    },
+    {
+     "kind": "find",
+     "title": "Yetishmayotganini toping",
+     "intro": "",
+     "items": [
+      {
+       "task": "$F = 60$ kN, $S = 30\\ \\text{m}^2$. $\\Delta p = ?$",
+       "answer": "2 kPa"
+      },
+      {
+       "task": "Samolyot massasi 5 t. Gorizontal uchish uchun ko‘tarish kuchi?",
+       "answer": "50 kN"
+      },
+      {
+       "task": "$\\Delta p = 1$ kPa, massa 4 t. Kamida qanday qanot yuzi kerak?",
+       "answer": "40 m²"
+      }
+     ]
+    },
+    {
+     "kind": "truefalse",
+     "title": "To‘g‘ri yoki noto‘g‘ri?",
+     "intro": "",
+     "items": [
+      {
+       "task": "Qanot ustida havo bosimi ostidagidan kichik.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Purkagichda suyuqlikni nasos ko‘taradi.",
+       "answer": "",
+       "truth": false
+      },
+      {
+       "task": "Tezlik 2 marta ortsa, ko‘tarish kuchi 4 marta ortadi.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Magnus effekti aylanmayotgan to‘pda kuzatiladi.",
+       "answer": "",
+       "truth": false
+      }
+     ]
+    },
+    {
+     "kind": "life",
+     "title": "Hayotiy masalalar",
+     "intro": "",
+     "items": [
+      {
+       "task": "Poyga mashinasidagi antiqanot nima uchun kerak?",
+       "answer": "Mashinani yo‘lga bosadi, tishlashishni oshiradi"
+      },
+      {
+       "task": "Metroda platforma chetidagi chiziqdan nega o‘tmaslik kerak?",
+       "answer": "Poyezd yonida bosim pasayadi, odamni tortadi"
+      },
+      {
+       "task": "Mo‘ridan tutun shamolli kunda nega yaxshi tortiladi?",
+       "answer": "Mo‘ri og‘zida havo tezligi katta, bosim past"
+      }
+     ]
+    },
+    {
+     "kind": "match",
+     "title": "Juftini toping",
+     "intro": "",
+     "items": [
+      {
+       "task": "Samolyot qanoti",
+       "answer": "Ko‘tarish kuchi"
+      },
+      {
+       "task": "Atir idishi",
+       "answer": "Purkagich"
+      },
+      {
+       "task": "Samolyot tezligini o‘lchash",
+       "answer": "Pito nayi"
+      },
+      {
+       "task": "Buralib uchgan to‘p",
+       "answer": "Magnus effekti"
+      }
+     ]
+    },
+    {
+     "kind": "create",
+     "title": "Mustaqil ijod",
+     "intro": "",
+     "items": [
+      {
+       "task": "Qog‘oz varag‘ini lab ostida ushlab, ustidan puflang. Nima kuzatdingiz va nega?",
+       "answer": "Varaq ko‘tariladi: ustida bosim pasayadi"
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "q": "Ko‘tarish kuchi manbai",
+     "a": "Bosimlar farqi"
+    },
+    {
+     "q": "$F$ formulasi",
+     "a": "$\\Delta p \\cdot S$"
+    },
+    {
+     "q": "Sarf o‘lchagich",
+     "a": "Venturi nayi"
+    },
+    {
+     "q": "Tezlik o‘lchagich",
+     "a": "Pito nayi"
+    },
+    {
+     "q": "Aylanuvchi to‘pning og‘ishi",
+     "a": "Magnus effekti"
+    },
+    {
+     "q": "Suyuqlikni sochuvchi asbob",
+     "a": "Purkagich"
+    },
+    {
+     "q": "Havo zichligi",
+     "a": "≈ 1,3 kg/m³"
+    },
+    {
+     "q": "Ko‘tarish kuchi tezlikka",
+     "a": "Kvadratik bog‘liq"
+    }
+   ],
+   "terms": [
+    "qanot",
+    "samolyot",
+    "purkagich",
+    "bosim",
+    "tezlik",
+    "havo",
+    "oqim",
+    "karbyurator",
+    "magnus",
+    "aerodinamika"
+   ],
+   "questions": [
+    {
+     "text": "Samolyot qanotining ko‘tarish kuchi nimadan hosil bo‘ladi?",
+     "options": [
+      "Qanot osti va ustidagi bosimlar farqidan",
+      "Dvigatel tortishidan",
+      "Og‘irlik kuchidan",
+      "Havo zichligining ortishidan"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Qanot ustida havo tezligi ostidagiga nisbatan…",
+     "options": [
+      "katta",
+      "kichik",
+      "teng",
+      "nolga teng"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Qanot ustida bosim ostidagiga nisbatan…",
+     "options": [
+      "kichik",
+      "katta",
+      "teng",
+      "ikki barobar katta"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\Delta p = 500$ Pa, $S = 20\\ \\text{m}^2$. Ko‘tarish kuchi?",
+     "options": [
+      "10 kN",
+      "25 N",
+      "520 N",
+      "100 kN"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Purkagich qaysi qonunga asoslangan?",
+     "options": [
+      "Bernulli qonuniga",
+      "Arximed qonuniga",
+      "Guk qonuniga",
+      "Paskal qonuniga"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Samolyot tezligini o‘lchovchi asbob?",
+     "options": [
+      "Pito nayi",
+      "Barometr",
+      "Areometr",
+      "Dinamometr"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Suyuqlik sarfini o‘lchovchi toraygan nay?",
+     "options": [
+      "Venturi nayi",
+      "Pito nayi",
+      "Torrichelli nayi",
+      "Kapillyar"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Aylanib uchayotgan to‘pning og‘ishi?",
+     "options": [
+      "Magnus effekti",
+      "Doppler effekti",
+      "Rezonans",
+      "Difraksiya"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Tezlik 3 marta ortsa, ko‘tarish kuchi…",
+     "options": [
+      "9 marta ortadi",
+      "3 marta ortadi",
+      "o‘zgarmaydi",
+      "6 marta ortadi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$v_1 = 100$ m/s, $v_2 = 90$ m/s, $\\rho = 1{,}3\\ \\text{kg/m}^3$. Bosim farqi?",
+     "options": [
+      "1235 Pa",
+      "6,5 Pa",
+      "2470 Pa",
+      "130 Pa"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "8 t samolyot gorizontal tekis uchmoqda. Ko‘tarish kuchi? ($g = 10$)",
+     "options": [
+      "80 kN",
+      "8 kN",
+      "800 kN",
+      "0"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Karbyuratorda yoqilg‘i nima hisobiga so‘riladi?",
+     "options": [
+      "Tez havo oqimidagi past bosim hisobiga",
+      "Nasos hisobiga",
+      "Og‘irlik kuchi hisobiga",
+      "Isish hisobiga"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Poyga mashinasidagi antiqanot…",
+     "options": [
+      "mashinani yo‘lga bosadi",
+      "mashinani ko‘taradi",
+      "tormozlaydi",
+      "dvigatelni sovitadi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Pito nayi formulasi?",
+     "options": [
+      "$v = \\sqrt{2\\Delta p/\\rho}$",
+      "$v = \\Delta p/\\rho$",
+      "$v = \\sqrt{2gh\\rho}$",
+      "$v = 2\\Delta p\\rho$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$\\Delta p = 2600$ Pa, $\\rho = 1{,}3\\ \\text{kg/m}^3$. Havo tezligi?",
+     "options": [
+      "≈ 63 m/s",
+      "2000 m/s",
+      "≈ 45 m/s",
+      "4000 m/s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Tez o‘tayotgan poyezd yonidagi odam…",
+     "options": [
+      "poyezd tomon tortiladi",
+      "poyezddan itariladi",
+      "hech narsa sezmaydi",
+      "yuqoriga ko‘tariladi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Kuchli shamolda tomning uchib ketish sababi?",
+     "options": [
+      "Tom ustida bosim pasayadi",
+      "Tom ustida bosim ortadi",
+      "Tom og‘irlashadi",
+      "Havo zichligi ortadi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Samolyot baland tog‘li aerodromdan uchishi uchun nega uzunroq yo‘lak kerak?",
+     "options": [
+      "Havo siyrak, ko‘tarish kuchi kichik",
+      "Havo zich",
+      "Og‘irlik kuchi katta",
+      "Dvigatel kuchliroq ishlaydi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Aerodinamika nimani o‘rganadi?",
+     "options": [
+      "Gazlar harakati va jismlarning gazdagi harakatini",
+      "Suyuqliklar muvozanatini",
+      "Issiqlik hodisalarini",
+      "Tovush tarqalishini"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Qanot yuzi 2 marta ortsa (boshqa shartlar o‘zgarmas), ko‘tarish kuchi…",
+     "options": [
+      "2 marta ortadi",
+      "4 marta ortadi",
+      "o‘zgarmaydi",
+      "2 marta kamayadi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Yonma-yon suzayotgan ikki kema orasida suv bosimi…",
+     "options": [
+      "pasayadi",
+      "ortadi",
+      "o‘zgarmaydi",
+      "atmosfera bosimiga teng"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Futbolda «quruq barg» zarbasi qaysi hodisaga asoslangan?",
+     "options": [
+      "Magnus effektiga",
+      "Rezonansga",
+      "Inersiyaga",
+      "Vaznsizlikka"
+     ],
+     "answer": 0,
+     "explanation": ""
+    }
+   ]
+  },
+  "26": {
+   "slides": [
+    {
+     "kind": "title",
+     "title": "Masalalar yechish",
+     "points": [
+      "Fizika · 10-sinf",
+      "Suyuqlik va gazlar harakatiga doir masalalar"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "formula",
+     "title": "Kerakli formulalar",
+     "points": [
+      "Uzluksizlik: $S_1v_1 = S_2v_2$, sarf $Q = Sv$",
+      "Bernulli: $p + \\dfrac{\\rho v^2}{2} + \\rho gh = \\text{const}$",
+      "Torrichelli: $v = \\sqrt{2gh}$"
+     ],
+     "formula": "\\Delta p = \\dfrac{\\rho (v_2^2 - v_1^2)}{2}",
+     "note": "",
+     "visual": null
+    },
+    {
+     "kind": "example",
+     "title": "1-masala",
+     "points": [
+      "Quvur diametri 10 sm dan 5 sm ga toraydi, $v_1 = 1$ m/s",
+      "Yuz 4 marta kichraydi: $v_2 = 4$ m/s",
+      "$\\Delta p = 500(16 - 1) = 7{,}5$ kPa"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "chart",
+      "labels": [
+       "v₁",
+       "v₂"
+      ],
+      "values": [
+       1,
+       4
+      ],
+      "unit": "m/s",
+      "caption": "Diametr 2 marta kichraysa, tezlik 4 marta ortadi"
+     }
+    },
+    {
+     "kind": "example",
+     "title": "2-masala",
+     "points": [
+      "Bak balandligi 3,2 m, teshik tubida. Suv qanday tezlikda otiladi?",
+      "$v = \\sqrt{2 \\cdot 10 \\cdot 3{,}2} = 8$ m/s",
+      "Teshik yuzi $1\\ \\text{sm}^2$: sarf $Q = 8 \\cdot 10^{-4}\\ \\text{m}^3/\\text{s} = 0{,}8$ l/s"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "plot",
+      "curves": [
+       {
+        "fn": "(20*x)^0.5",
+        "label": "v(h)"
+       }
+      ],
+      "x": [
+       0,
+       4
+      ],
+      "xlabel": "h, m",
+      "ylabel": "v, m/s",
+      "caption": "Suv sathi pasaygan sari oqim tezligi kamayadi"
+     }
+    },
+    {
+     "kind": "example",
+     "title": "3-masala",
+     "points": [
+      "Teshik yerdan 1,25 m balandda, suv sathi teshikdan 0,8 m yuqorida",
+      "$v = \\sqrt{16} = 4$ m/s, tushish vaqti $t = \\sqrt{2 \\cdot 1{,}25/10} = 0{,}5$ s",
+      "Oqim yerga $x = vt = 2$ m uzoqlikda tushadi"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": {
+      "type": "scene",
+      "name": "projectile",
+      "caption": "Teshikdan chiqqan oqim parabola bo‘ylab tushadi"
+     }
+    },
+    {
+     "kind": "question",
+     "title": "O‘zingiz yeching",
+     "points": [
+      "$S_1 = 12\\ \\text{sm}^2$, $v_1 = 0{,}5$ m/s, $S_2 = 3\\ \\text{sm}^2$. $v_2$ va bosim farqi (suv)?",
+      "Qanot: $\\Delta p = 1{,}2$ kPa, $S = 25\\ \\text{m}^2$. Ko‘tarish kuchi?"
+     ],
+     "formula": "",
+     "note": "Javoblar: 2 m/s va 1875 Pa; 30 kN.",
+     "visual": null
+    },
+    {
+     "kind": "summary",
+     "title": "Xulosa",
+     "points": [
+      "Avval uzluksizlik tenglamasidan tezlik topiladi",
+      "Keyin Bernulli tenglamasidan bosim",
+      "Birliklar: sm² ni m² ga aylantiring"
+     ],
+     "formula": "",
+     "note": "",
+     "visual": null
+    }
+   ],
+   "worksheet": [
+    {
+     "kind": "calc",
+     "title": "Uzluksizlik va sarf",
+     "intro": "",
+     "items": [
+      {
+       "task": "$S_1 = 6\\ \\text{sm}^2$, $v_1 = 2$ m/s, $S_2 = 4\\ \\text{sm}^2$. $v_2 = ?$",
+       "answer": "3 m/s"
+      },
+      {
+       "task": "$S = 5\\ \\text{sm}^2$, $v = 4$ m/s. 10 s da oqqan suv hajmi?",
+       "answer": "20 litr"
+      },
+      {
+       "task": "Kran 1 minutda 12 l suv beradi, $S = 1\\ \\text{sm}^2$. Tezlik?",
+       "answer": "2 m/s"
+      }
+     ]
+    },
+    {
+     "kind": "calc",
+     "title": "Bernulli va Torrichelli",
+     "intro": "$\\rho = 1000\\ \\text{kg/m}^3$, $g = 10\\ \\text{m/s}^2$",
+     "items": [
+      {
+       "task": "Suv, $v_1 = 2$ m/s, $v_2 = 6$ m/s. Bosim farqi?",
+       "answer": "16 kPa"
+      },
+      {
+       "task": "$h = 0{,}45$ m. Oqib chiqish tezligi?",
+       "answer": "3 m/s"
+      },
+      {
+       "task": "$\\Delta p = 1{,}5$ kPa, $v_1 = 1$ m/s, suv. $v_2 = ?$",
+       "answer": "2 m/s"
+      }
+     ]
+    },
+    {
+     "kind": "truefalse",
+     "title": "To‘g‘ri yoki noto‘g‘ri?",
+     "intro": "",
+     "items": [
+      {
+       "task": "$1\\ \\text{sm}^2 = 10^{-4}\\ \\text{m}^2$.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "Diametr 2 marta kichraysa, tezlik 2 marta ortadi.",
+       "answer": "",
+       "truth": false
+      },
+      {
+       "task": "Bak sathi pasaysa, oqim tezligi kamayadi.",
+       "answer": "",
+       "truth": true
+      },
+      {
+       "task": "1 litr $= 10^{-3}\\ \\text{m}^3$.",
+       "answer": "",
+       "truth": true
+      }
+     ]
+    },
+    {
+     "kind": "life",
+     "title": "Hayotiy masalalar",
+     "intro": "",
+     "items": [
+      {
+       "task": "O‘t o‘chirish shlangi: $S_1 = 20\\ \\text{sm}^2$, $v_1 = 2$ m/s, uchlik $S_2 = 2\\ \\text{sm}^2$. Suv qanday tezlikda otiladi?",
+       "answer": "20 m/s"
+      },
+      {
+       "task": "Shu oqim tik yuqoriga yo‘naltirilsa, qancha balandlikka yetadi?",
+       "answer": "20 m"
+      },
+      {
+       "task": "Suv minorasi 20 m. Pastdagi krandan suv qanday tezlikda chiqadi (yo‘qotishlarsiz)?",
+       "answer": "20 m/s"
+      }
+     ]
+    },
+    {
+     "kind": "logic",
+     "title": "Mantiqiy savollar",
+     "intro": "",
+     "items": [
+      {
+       "task": "Nega qon tomiri toraygan joyda qon tezroq oqadi?",
+       "answer": "Uzluksizlik tenglamasi: kesim kichik, tezlik katta"
+      },
+      {
+       "task": "Bakning qaysi balandligidagi teshikdan suv eng uzoqqa otiladi?",
+       "answer": "O‘rta balandlikdagi teshikdan"
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "q": "$1\\ \\text{sm}^2$",
+     "a": "$10^{-4}\\ \\text{m}^2$"
+    },
+    {
+     "q": "1 litr",
+     "a": "$10^{-3}\\ \\text{m}^3$"
+    },
+    {
+     "q": "Sarf",
+     "a": "$Q = Sv$"
+    },
+    {
+     "q": "Bosim farqi",
+     "a": "$\\rho(v_2^2 - v_1^2)/2$"
+    },
+    {
+     "q": "Oqib chiqish tezligi",
+     "a": "$\\sqrt{2gh}$"
+    },
+    {
+     "q": "Diametr 2 marta kichik",
+     "a": "Tezlik 4 marta katta"
+    },
+    {
+     "q": "Suv zichligi",
+     "a": "1000 kg/m³"
+    },
+    {
+     "q": "Fontan balandligi",
+     "a": "$v^2/(2g)$"
+    }
+   ],
+   "terms": [
+    "sarf",
+    "bosim",
+    "quvur",
+    "oqim",
+    "tezlik",
+    "fontan",
+    "kesim",
+    "hajm",
+    "litr",
+    "masala"
+   ],
+   "questions": [
+    {
+     "text": "$S_1 = 10\\ \\text{sm}^2$, $v_1 = 2$ m/s, $S_2 = 5\\ \\text{sm}^2$. $v_2$?",
+     "options": [
+      "4 m/s",
+      "1 m/s",
+      "10 m/s",
+      "2,5 m/s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Quvur diametri 3 marta kichraydi. Tezlik…",
+     "options": [
+      "9 marta ortadi",
+      "3 marta ortadi",
+      "6 marta ortadi",
+      "3 marta kamayadi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$S = 2\\ \\text{sm}^2$, $v = 5$ m/s. Sarf?",
+     "options": [
+      "1 l/s",
+      "10 l/s",
+      "0,1 l/s",
+      "2,5 l/s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Suv, $v_1 = 1$ m/s, $v_2 = 5$ m/s, gorizontal nay. Bosim farqi?",
+     "options": [
+      "12 kPa",
+      "2 kPa",
+      "24 kPa",
+      "4 kPa"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$h = 1{,}25$ m. Oqib chiqish tezligi? ($g = 10$)",
+     "options": [
+      "5 m/s",
+      "25 m/s",
+      "12,5 m/s",
+      "2,5 m/s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Oqib chiqish tezligi 10 m/s. Suv balandligi?",
+     "options": [
+      "5 m",
+      "10 m",
+      "50 m",
+      "1 m"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "1 minutda 30 l suv oqdi, $S = 5\\ \\text{sm}^2$. Tezlik?",
+     "options": [
+      "1 m/s",
+      "6 m/s",
+      "0,1 m/s",
+      "60 m/s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$1\\ \\text{sm}^2$ necha $\\text{m}^2$?",
+     "options": [
+      "$10^{-4}$",
+      "$10^{-2}$",
+      "$10^{-6}$",
+      "$10^{-3}$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "1 litr necha $\\text{m}^3$?",
+     "options": [
+      "$10^{-3}$",
+      "$10^{-2}$",
+      "$10^{-6}$",
+      "1"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Suv 8 m/s tezlik bilan tik yuqoriga otildi. Fontan balandligi?",
+     "options": [
+      "3,2 m",
+      "6,4 m",
+      "0,8 m",
+      "32 m"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Teshik yerdan 0,8 m balandda, suv 3 m/s tezlik bilan gorizontal chiqadi. Qancha uzoqqa tushadi?",
+     "options": [
+      "1,2 m",
+      "2,4 m",
+      "0,4 m",
+      "3,8 m"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Qanot: $\\Delta p = 900$ Pa, $S = 30\\ \\text{m}^2$. Ko‘tarish kuchi?",
+     "options": [
+      "27 kN",
+      "30 N",
+      "2,7 kN",
+      "270 kN"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Suv, $\\Delta p = 6$ kPa, $v_1 = 2$ m/s. $v_2$?",
+     "options": [
+      "4 m/s",
+      "6 m/s",
+      "8 m/s",
+      "3,5 m/s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "$Q = 0{,}02\\ \\text{m}^3/\\text{s}$, $v = 4$ m/s. Quvur kesimi?",
+     "options": [
+      "$50\\ \\text{sm}^2$",
+      "$80\\ \\text{sm}^2$",
+      "$5\\ \\text{sm}^2$",
+      "$200\\ \\text{sm}^2$"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Bakdagi suv balandligi 4 marta kamaydi. Oqib chiqish tezligi…",
+     "options": [
+      "2 marta kamayadi",
+      "4 marta kamayadi",
+      "16 marta kamayadi",
+      "o‘zgarmaydi"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Gorizontal nayda keng qismdagi bosim tor qismdagidan…",
+     "options": [
+      "katta",
+      "kichik",
+      "farq qilmaydi",
+      "ikki marta kichik"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Suv 2 m/s tezlik bilan oqmoqda. Dinamik bosim?",
+     "options": [
+      "2 kPa",
+      "1 kPa",
+      "4 kPa",
+      "20 kPa"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "200 l li bochka $S = 2\\ \\text{sm}^2$ shlangdan $v = 2$ m/s tezlikda to‘ldirilmoqda. Vaqt?",
+     "options": [
+      "500 s",
+      "50 s",
+      "200 s",
+      "1000 s"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Shlang uchligi kesimi 10 marta kichik. Suv tezligi uchlikda…",
+     "options": [
+      "10 marta katta",
+      "10 marta kichik",
+      "100 marta katta",
+      "bir xil"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Havo ($\\rho = 1{,}3$) 20 m/s tezlikda. Dinamik bosim?",
+     "options": [
+      "260 Pa",
+      "26 Pa",
+      "520 Pa",
+      "13 Pa"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Uzluksizlik tenglamasi qanday suyuqlik uchun yozilgan?",
+     "options": [
+      "Siqilmas",
+      "Siqiluvchan",
+      "Faqat qovushqoq",
+      "Faqat gaz"
+     ],
+     "answer": 0,
+     "explanation": ""
+    },
+    {
+     "text": "Bernulli tenglamasidagi $\\rho gh$ had nimani ifodalaydi?",
+     "options": [
+      "Gidrostatik bosimni",
+      "Dinamik bosimni",
+      "Statik bosimni",
+      "Sarfni"
+     ],
+     "answer": 0,
+     "explanation": ""
+    }
+   ]
   }
  }
 }
